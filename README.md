@@ -10,16 +10,19 @@ nothing is published and the last good version stays live.
 | Address | Page | Source |
 | --- | --- | --- |
 | `/` | Company home: all our apps | `src/index.njk` (cards from `src/_data/apps.json`) |
-| `/cognitakids/` | Cognita Kids | `src/cognitakids.html` |
+| `/cognitakids/` | Cognita Kids | `src/cognitakids/index.html` |
+| `/cognitakids/privacy/`, `/cognitakids/terms/` | Cognita Kids privacy policy and terms | text in `src/_includes/cognitakids/` |
+| `/buddypoints/` | Buddy Points: Reward Chart (coming soon) | `src/buddypoints/index.html` |
+| `/buddypoints/privacy/`, `/buddypoints/terms/` | Placeholders until its policy and terms are written | `src/buddypoints/` |
 | `/support/` | One contact form for every app (`?app=cognitakids` or `?app=buddypoints` picks the app) | `src/support.html` |
-| `/privacy/` | Cognita Kids privacy policy (also covers this website) | `src/privacy.html` |
-| `/terms/` | Terms and Conditions | `src/terms.html` |
+| `/cognitakids/support/`, `/buddypoints/support/` | Open `/support/` with that app picked | `src/<app>/support.njk` |
+| `/privacy/`, `/terms/` | The Cognita Kids privacy policy and terms (same text as `/cognitakids/…`), with a pointer to Buddy Points | `src/privacy.njk`, `src/terms.njk` |
 | `/thanks/`, `/404.html` | After a form is sent; page not found | `src/thanks.html`, `src/404.html` |
 
-**Never move or remove `/privacy/`, `/terms/`, `/support/` or `/`.** The Cognita Kids app (and every
-build of it people still have), App Store Connect and Apple's review use them. The support form must
-keep reading `?topic=` and `?details=` (the app's "Report a problem" → "Something else"). The publish
-workflow fails if any of these pages is missing.
+**Never move or remove `/privacy/`, `/terms/`, `/support/` or `/`, and keep `/privacy/` and `/terms/`
+showing the Cognita Kids text.** The Cognita Kids app (and every build of it people still have), App
+Store Connect and Apple's review use them. The support form must keep reading `?topic=` and `?details=`
+(the app's "Report a problem" → "Something else"). The publish workflow fails if any page is missing.
 
 Also served as they are, from the repository root: `CNAME`, `favicon.svg`,
 `CognitaKids_CogAT_Grade2_Free_Sample.pdf` and `social/` (used by the social media posting work).
@@ -31,14 +34,17 @@ Also served as they are, from the repository root: `CNAME`, `favicon.svg`,
 - Page bodies are plain HTML after the front matter (`title`, `description`, `permalink`, `brand`).
 - `src/_data/apps.json`: the apps on the home page, and the names in the footer's copyright line.
 
-## Adding an app (e.g. Buddy Points: Reward Chart)
+## Adding or finishing an app
 
-1. `src/_data/brands.json`: add its name, logo and menu; `src/_data/apps.json`: set its `url`.
-2. `src/buddypoints.html` (permalink `/buddypoints/`) and `src/buddypoints-privacy.html`
-   (permalink `/buddypoints/privacy/`), both with `brand: buddypoints`.
-3. Support: add its common questions; the form already offers it. Terms: add its plans.
-4. In App Store Connect use `https://theshepherdstore.com/buddypoints/privacy/` and
-   `https://theshepherdstore.com/support/?app=buddypoints`.
+1. `src/_data/brands.json`: name, logo, menu and footer links; `src/_data/apps.json`: home page card.
+2. A folder `src/<app>/` with its page, privacy policy, terms and support shortcut (`brand: <app>`).
+3. `src/support.html`: add it to "Which app or product?", the `apps` list in the script, and its
+   common questions.
+4. In App Store Connect use `https://theshepherdstore.com/<app>/privacy/` and
+   `https://theshepherdstore.com/support/?app=<app>`.
+
+**Buddy Points before launch:** replace the placeholder privacy policy and terms with the real ones
+(what the app stores and where, purchases, anything sent off the phone), and add its App Store link.
 
 ## Working on it
 
