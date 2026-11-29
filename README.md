@@ -11,7 +11,7 @@ nothing is published and the last good version stays live.
 | --- | --- | --- |
 | `/` | Company home: all our apps | `src/index.njk` (cards from `src/_data/apps.json`) |
 | `/cognitakids/` | Cognita Kids | `src/cognitakids.html` |
-| `/support/` | One contact form for every app (`?app=cognitakids` or `?app=kidspoints` picks the app) | `src/support.html` |
+| `/support/` | One contact form for every app (`?app=cognitakids` or `?app=buddypoints` picks the app) | `src/support.html` |
 | `/privacy/` | Cognita Kids privacy policy (also covers this website) | `src/privacy.html` |
 | `/terms/` | Terms and Conditions | `src/terms.html` |
 | `/thanks/`, `/404.html` | After a form is sent; page not found | `src/thanks.html`, `src/404.html` |
@@ -31,14 +31,14 @@ Also served as they are, from the repository root: `CNAME`, `favicon.svg`,
 - Page bodies are plain HTML after the front matter (`title`, `description`, `permalink`, `brand`).
 - `src/_data/apps.json`: the apps on the home page, and the names in the footer's copyright line.
 
-## Adding an app (e.g. Kids Points)
+## Adding an app (e.g. Buddy Points: Reward Chart)
 
 1. `src/_data/brands.json`: add its name, logo and menu; `src/_data/apps.json`: set its `url`.
-2. `src/kidspoints.html` (permalink `/kidspoints/`) and `src/kidspoints-privacy.html`
-   (permalink `/kidspoints/privacy/`), both with `brand: kidspoints`.
+2. `src/buddypoints.html` (permalink `/buddypoints/`) and `src/buddypoints-privacy.html`
+   (permalink `/buddypoints/privacy/`), both with `brand: buddypoints`.
 3. Support: add its common questions; the form already offers it. Terms: add its plans.
-4. In App Store Connect use `https://theshepherdstore.com/kidspoints/privacy/` and
-   `https://theshepherdstore.com/support/?app=kidspoints`.
+4. In App Store Connect use `https://theshepherdstore.com/buddypoints/privacy/` and
+   `https://theshepherdstore.com/support/?app=buddypoints`.
 
 ## Working on it
 
