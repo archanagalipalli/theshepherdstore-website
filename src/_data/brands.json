@@ -1,0 +1,14 @@
+{
+  "company": {
+    "name": "The Shepherd Store",
+    "home": "/",
+    "logo": "<svg aria-hidden=\"true\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\"><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"9\" fill=\"#14213D\"></rect><path d=\"M16 7.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L16 21.1 10.6 24l1.2-6-4.5-4.2 6.1-.7z\" fill=\"#FFC83D\"></path></svg>",
+    "nav": [["Our apps", "/"], ["Support", "/support/"], ["Privacy", "/privacy/"], ["Terms", "/terms/"]]
+  },
+  "cognitakids": {
+    "name": "Cognita Kids",
+    "home": "/cognitakids/",
+    "logo": "<svg aria-hidden=\"true\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\"><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"9\" fill=\"#FFC83D\"></rect><path d=\"M10 16.5l4 4 8-9\" stroke=\"#14213D\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>",
+    "nav": [["Home", "/cognitakids/"], ["Support", "/support/"], ["Privacy", "/privacy/"], ["Terms", "/terms/"]]
+  }
+}

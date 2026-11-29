@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<style>body{margin:0}a{color:#14213D}a:hover{color:#0B1326}
+.doc h2{font-family:Nunito,sans-serif;font-size:22px;margin:32px 0 8px}.doc p,.doc li{color:#33415C}.doc ul{padding-left:22px}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #14213D; background: #FFFFFF; line-height: 1.55">
+
+<header style="border-bottom: 1px solid #E3E8F0">
+<div style="max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+{% set b = brands[brand or "company"] %}<a href="{{ b.home }}" style="font-family: Nunito, sans-serif; font-weight: 800; font-size: 26px; text-decoration: none; color: #14213D; display: flex; align-items: center; gap: 10px">
+{{ b.logo | safe }}
+{{ b.name }}
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 500; font-size: 16px">
+{% for item in b.nav %}<a href="{{ item[1] }}" style="text-decoration: none; padding: 10px 0">{{ item[0] }}</a>
+{% endfor %}</nav>
+</div>
+</header>{{ content | safe }}<footer>
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: #4A5878">
+<p style="margin: 0">CogAT® is a registered trademark of its publisher. Cognita Kids is not affiliated with, endorsed by, or sponsored by the publisher of any test.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px">
+<p style="margin: 0">© 2026 The Shepherd Store LLC. {% for a in apps %}{{ a.name }}{% if not loop.last %}{% if loop.revindex0 == 1 %} and {% else %}, {% endif %}{% endif %}{% endfor %} are brands of The Shepherd Store LLC.</p>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px">
+<a href="/support/" style="padding: 10px 0">Support</a>
+<a href="/privacy/" style="padding: 10px 0">Privacy Policy</a>
+<a href="/terms/" style="padding: 10px 0">Terms and Conditions</a>
+</nav>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

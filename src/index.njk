@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: 'The Shepherd Store | Apps and learning tools for families'
+description: 'The Shepherd Store LLC makes apps and learning materials for families, including Cognita Kids and Kids Points.'
+permalink: /
+---
+<main style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px">
+<p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #2A4A8C">The Shepherd Store</p>
+<h1 style="margin: 0 0 16px; font-family: Nunito, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 50px); line-height: 1.12">Apps and learning tools for families</h1>
+<p style="margin: 0 0 40px; font-size: 19px; color: #33415C; max-width: 36em">We make practical tools for parents and children. Each one starts with something our own family needed.</p>
+<h2 style="margin: 0 0 18px; font-family: Nunito, sans-serif; font-weight: 800; font-size: 26px">Our apps</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+{% for a in apps %}<div style="border: 1px solid #E3E8F0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="width: 44px; height: 44px; border-radius: 12px; background: {{ a.color }}" aria-hidden="true"></div>
+<h3 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 800; font-size: 23px">{{ a.name }}</h3>
+<p style="margin: 0; color: #33415C">{{ a.about }}</p>
+<p style="margin: 0; font-weight: 600">{{ a.status }}</p>
+{% if a.url %}<p style="margin: 4px 0 0"><a href="{{ a.url }}" style="font-weight: 600">Learn about {{ a.name }} &rarr;</a></p>{% endif %}
+</div>
+{% endfor %}</div>
+<h2 style="margin: 48px 0 10px; font-family: Nunito, sans-serif; font-weight: 800; font-size: 26px">Contact us</h2>
+<p style="margin: 0; color: #33415C">Questions about any of our apps or printables? <a href="/support/">Send us a note</a>. We reply within 2 business days.</p>
+</main>

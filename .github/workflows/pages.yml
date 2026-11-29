@@ -1,0 +1,50 @@
+# Builds the site with Eleventy and publishes it to GitHub Pages on every push to main.
+# One-time setting: Settings -> Pages -> Build and deployment -> Source: GitHub Actions.
+# If a build fails, nothing is published and the last good version stays live.
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # The addresses the Cognita Kids app and App Store Connect use must always exist.
+      - name: Check the addresses the apps rely on
+        run: |
+          for f in index.html support/index.html privacy/index.html terms/index.html thanks/index.html 404.html cognitakids/index.html CNAME favicon.svg CognitaKids_CogAT_Grade2_Free_Sample.pdf social/index.json; do
+            test -s "_site/$f" || { echo "::error::Missing _site/$f"; exit 1; }
+          done
+          grep -q 'cf-details' _site/support/index.html || { echo "::error::The support form lost the app's details box"; exit 1; }
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
