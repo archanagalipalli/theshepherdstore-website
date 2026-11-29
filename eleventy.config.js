@@ -7,6 +7,8 @@ export default function (eleventyConfig) {
   for (const f of ['CNAME', '.nojekyll', 'favicon.svg', 'CognitaKids_CogAT_Grade2_Free_Sample.pdf', 'social']) {
     eleventyConfig.addPassthroughCopy(f);
   }
+  // Images used by the pages (app icons): src/assets/ -> /assets/.
+  eleventyConfig.addPassthroughCopy({ 'src/assets': 'assets' });
   return {
     dir: { input: 'src', output: '_site' },
     // Page bodies are plain HTML (front matter on top); only the layouts use Nunjucks.

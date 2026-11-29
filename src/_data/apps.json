@@ -4,7 +4,8 @@
     "url": "/cognitakids/",
     "color": "#FFC83D",
     "about": "Practice for the CogAT and other gifted and talented tests, kindergarten through grade 9: printable practice tests, and an app for iPhone and iPad.",
-    "status": "Printables available now. App coming soon."
+    "status": "Printables available now. App coming soon.",
+    "icon": "/assets/cognitakids-icon-128.png"
   },
   {
     "name": "Buddy Points",
