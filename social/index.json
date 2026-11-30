@@ -1,6 +1,7 @@
 {
  "schedules": [
-  "week1/schedule.json"
+  "week1/schedule.json",
+  "week2/schedule.json"
  ],
  "note": "Daily posting task reads every schedule listed here."
 }
