@@ -292,5 +292,31 @@
    "facebook"
   ],
   "media_base": "https://theshepherdstore.com/social/week2/"
+ },
+ {
+  "id": "2026-12-05_app_launch",
+  "date": "2026-12-05",
+  "time_et": "09:05",
+  "type": "carousel",
+  "note": "App launch post, approved by Archana Dec 5 and published right away (not a daily slot).",
+  "files": [
+   "w2app_launch_1.jpg",
+   "w2app_launch_2.jpg",
+   "w2app_launch_3.jpg",
+   "w2app_launch_4.jpg",
+   "w2app_launch_5.jpg"
+  ],
+  "caption": "📱 Cognita Kids is now on the App Store!\n\nGifted test practice for iPhone & iPad, for Kindergarten to Grade 8.\n\n✅ FREE: a full 60-question practice test for every grade, with a score report for parents\n✅ 5 full practice tests per grade + short daily practice, every answer explained\n✅ Read-aloud for little ones, medals and streaks\n✅ No ads. Works offline.\n\nSearch \"Cognita Kids\" on the App Store or tap the link in bio 👆\n\n🖨️ Prefer paper? Printable practice tests for Kindergarten to Grade 9 are in our Etsy shop, CognitaKids (link in bio).\n\nSwipe to see what's inside ➡️\n\nCogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is not affiliated with or endorsed by Riverside Assessments, LLC or Riverside Insights.\n\n#cogat #giftedandtalented #giftedtestprep #kidsapps #educationalapps #testprepforkids #homeschool #cognitakids",
+  "fb_caption": "📱 Cognita Kids is now on the App Store!\n\nGifted test practice for iPhone & iPad, for Kindergarten to Grade 8.\n\n✅ FREE: a full 60-question practice test for every grade, with a score report for parents\n✅ 5 full practice tests per grade + short daily practice, every answer explained\n✅ Read-aloud for little ones, medals and streaks\n✅ No ads. Works offline.\n\nDownload it free: https://apps.apple.com/us/app/cognita-kids-gifted-test-prep/id6838017651\n\n🖨️ Prefer paper? Printable practice tests for Kindergarten to Grade 9 are in our Etsy shop: https://www.etsy.com/shop/CognitaKids\n\nCogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is not affiliated with or endorsed by Riverside Assessments, LLC or Riverside Insights.\n\n#cogat #giftedandtalented #giftedtestprep #kidsapps #educationalapps #testprepforkids #homeschool #cognitakids",
+  "ig": "create_carousel_post",
+  "fb": {
+   "action": "create_photo_post",
+   "file": "w2app_launch_1.jpg"
+  },
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "media_base": "https://theshepherdstore.com/social/week2/"
  }
 ]
