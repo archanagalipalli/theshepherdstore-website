@@ -318,5 +318,27 @@
    "facebook"
   ],
   "media_base": "https://theshepherdstore.com/social/week2/"
+ },
+ {
+  "id": "2026-12-05_app_puzzle",
+  "date": "2026-12-05",
+  "time_et": "09:20",
+  "type": "image",
+  "note": "Extra post Archana asked for Dec 5 (posted right away, not a daily slot). Answer: C (32), each number doubles.",
+  "files": [
+   "w2app_puzzle_doubling.jpg"
+  ],
+  "caption": "📱 Free on the App Store: the Cognita Kids app for iPhone & iPad (link in bio)\n🖨️ Prefer paper? Printable tests K–9 in our Etsy shop, CognitaKids\n\nCan your child solve this? 🧠 2, 4, 8, 16... what comes next?\n\nComment your child's answer (A, B, C or D) below! 👇\n\nThe app has a free 60-question practice test for every grade, K–8. Search \"Cognita Kids\" on the App Store.\n\nCogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is not affiliated with or endorsed by Riverside Assessments, LLC or Riverside Insights.\n\n#cogat #giftedandtalented #giftedtestprep #numberpatterns #brainteasersforkids #kidspuzzles #testprepforkids #cognitakids",
+  "fb_caption": "📱 Free on the App Store: the Cognita Kids app for iPhone & iPad 👉 https://apps.apple.com/us/app/cognita-kids-gifted-test-prep/id6838017651\n🖨️ Prefer paper? Printable tests K–9 in our Etsy shop: https://www.etsy.com/shop/CognitaKids\n\nCan your child solve this? 🧠 2, 4, 8, 16... what comes next?\n\nComment your child's answer (A, B, C or D) below! 👇\n\nThe app has a free 60-question practice test for every grade, K–8.\n\nCogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is not affiliated with or endorsed by Riverside Assessments, LLC or Riverside Insights.\n\n#cogat #giftedandtalented #giftedtestprep #numberpatterns #brainteasersforkids #kidspuzzles #testprepforkids #cognitakids",
+  "ig": "create_image_post",
+  "fb": {
+   "action": "create_photo_post",
+   "file": "w2app_puzzle_doubling.jpg"
+  },
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "media_base": "https://theshepherdstore.com/social/week2/"
  }
 ]
