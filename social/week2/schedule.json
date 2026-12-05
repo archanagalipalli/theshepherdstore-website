@@ -210,8 +210,8 @@
   "media_base": "https://theshepherdstore.com/social/week2/"
  },
  {
-  "id": "2026-12-05_pm",
-  "date": "2026-12-05",
+  "id": "2026-12-07_pm",
+  "date": "2026-12-07",
   "time_et": "18:33",
   "type": "reel",
   "files": [
@@ -228,7 +228,8 @@
    "instagram",
    "facebook"
   ],
-  "media_base": "https://theshepherdstore.com/social/week2/"
+  "media_base": "https://theshepherdstore.com/social/week2/",
+  "note": "Moved from 2026-12-05_pm (Archana asked to hold it on Dec 5 after two extra app posts)."
  },
  {
   "id": "2026-12-06_am",
