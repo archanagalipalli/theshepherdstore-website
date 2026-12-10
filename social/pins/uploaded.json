@@ -1,0 +1,65 @@
+{
+ "note": "Pins already uploaded to Pinterest bulk-create. Keyed by Media URL. Maintained by the daily Pinterest upload task.",
+ "uploaded": [
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin01_free_sample.jpg",
+   "publish_utc": "2026-12-11T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin02_cogat_nnat_olsat.jpg",
+   "publish_utc": "2026-12-12T00:00:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin05_number_series.jpg",
+   "publish_utc": "2026-12-12T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin10_app.jpg",
+   "publish_utc": "2026-12-13T00:00:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin03_whats_on_cogat.jpg",
+   "publish_utc": "2026-12-13T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin06_odd_one_out.jpg",
+   "publish_utc": "2026-12-14T00:00:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin08_nnat.jpg",
+   "publish_utc": "2026-12-14T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin04_10_minutes.jpg",
+   "publish_utc": "2026-12-15T00:00:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin09_cogat_6_9.jpg",
+   "publish_utc": "2026-12-15T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin07_shape_pattern.jpg",
+   "publish_utc": "2026-12-16T00:00:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin11_cogat_k9.jpg",
+   "publish_utc": "2026-12-16T13:30:00",
+   "uploaded_on": "2026-12-10"
+  },
+  {
+   "media_url": "https://theshepherdstore.com/social/pins/batch1/pin12_olsat.jpg",
+   "publish_utc": "2026-12-17T00:00:00",
+   "uploaded_on": "2026-12-10"
+  }
+ ]
+}
