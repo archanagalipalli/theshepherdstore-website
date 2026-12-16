@@ -17,6 +17,7 @@ nothing is published and the last good version stays live.
 | `/support/` | One contact form for every app (`?app=cognitakids` or `?app=buddypoints` picks the app) | `src/support.html` |
 | `/cognitakids/support/`, `/buddypoints/support/` | Open `/support/` with that app picked | `src/<app>/support.njk` |
 | `/privacy/`, `/terms/` | The Cognita Kids privacy policy and terms (same text as `/cognitakids/…`), with a pointer to Buddy Points | `src/privacy.njk`, `src/terms.njk` |
+| `/sampler/`, `/sampler/thanks/` | Sign-up form for the free monthly printable sampler (the link printed in the packets), and its thank-you page. Sign-ups arrive by email through Web3Forms with the subject "Free sampler sign-up" | `src/sampler.html`, `src/sampler-thanks.html` |
 | `/thanks/`, `/404.html` | After a form is sent; page not found | `src/thanks.html`, `src/404.html` |
 
 **Never move or remove `/privacy/`, `/terms/`, `/support/` or `/`, and keep `/privacy/` and `/terms/`
