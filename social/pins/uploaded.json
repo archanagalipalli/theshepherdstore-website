@@ -75,7 +75,8 @@
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin03_whats_on_cogat.jpg",
       "publish_utc": "now",
       "uploaded_on": "2026-12-15",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-16"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin04_10_minutes.jpg",
@@ -87,7 +88,8 @@
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin05_number_series.jpg",
       "publish_utc": "now",
       "uploaded_on": "2026-12-15",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-16"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin06_odd_one_out.jpg",
@@ -105,19 +107,22 @@
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin11_cogat_k9.jpg",
       "publish_utc": "2026-12-16T13:00:00",
       "uploaded_on": "2026-12-15",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-16"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b01_winter_logic_ms.jpg",
       "publish_utc": "2026-12-16T17:00:00",
       "uploaded_on": "2026-12-15",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-16"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b02_chore_bundle.jpg",
       "publish_utc": "2026-12-16T20:00:00",
       "uploaded_on": "2026-12-15",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-16"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/batch1/pin12_olsat.jpg",
