@@ -2,7 +2,7 @@
 layout: base.njk
 brand: cognitakids
 title: 'Free Practice Tests for Kids | Cognita Kids'
-description: 'Free practice tests from Cognita Kids. CogAT-style practice for Kindergarten to Grade 8 is available now. More tests are coming soon.'
+description: 'Free practice tests from Cognita Kids. CogAT-style, NNAT-style and OLSAT-style practice for Kindergarten to Grade 8 is available now.'
 permalink: /free-practice-tests/
 canonical: 'https://theshepherdstore.com/free-practice-tests/'
 ---
@@ -28,15 +28,23 @@ canonical: 'https://theshepherdstore.com/free-practice-tests/'
 {% endfor %}</ul>
 </section>
 
-<section aria-labelledby="soon">
-<h2 id="soon">More tests</h2>
+<section aria-labelledby="nnat">
+<h2 id="nnat">NNAT-style practice</h2>
+<p>{{ nnatSets[0].itemCount }} original picture questions per level, from Kindergarten to Grade 8. <a href="/nnat-practice-test/">Learn what is covered</a> or pick a grade.</p>
 <ul class="cp-cards">
-<li class="cp-soon"><b>NNAT-style practice</b><span class="cp-badge-soon">Coming soon</span></li>
-<li class="cp-soon"><b>OLSAT-style practice</b><span class="cp-badge-soon">Coming soon</span></li>
-</ul>
+{% for g in nnatSets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
+{% endfor %}</ul>
+</section>
+
+<section aria-labelledby="olsat">
+<h2 id="olsat">OLSAT-style practice</h2>
+<p>{{ olsatSets[0].itemCount }} original verbal and nonverbal questions per level, from Kindergarten to Grade 8. <a href="/olsat-practice-test/">Learn what is covered</a> or pick a grade.</p>
+<ul class="cp-cards">
+{% for g in olsatSets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
+{% endfor %}</ul>
 </section>
 
 <section class="cp-notes" aria-label="Notices">
-<p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and OLSAT® are trademarks of their respective owners. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by any test publisher. All questions are original.</p>
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and Naglieri Nonverbal Ability Test® are registered trademarks of NCS Pearson, Inc. or its affiliates. OLSAT® and Otis-Lennon School Ability Test® are registered trademarks of Pearson Education, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC, Riverside Insights or Pearson. All questions are original.</p>
 </section>
 </main>

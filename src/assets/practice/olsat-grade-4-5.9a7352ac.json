@@ -1,0 +1,3032 @@
+{
+  "availability": {
+    "app": true,
+    "print": false,
+    "web": false
+  },
+  "gradeKeys": [
+    "grade-4",
+    "grade-5"
+  ],
+  "gradeLabels": [
+    "Grade 4",
+    "Grade 5"
+  ],
+  "icons": {},
+  "items": [
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "rich"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "proud"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "poor"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "busy"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Wealthy means having a lot of money; poor means having very little money.",
+      "id": "OES-1",
+      "kind": "text",
+      "number": 1,
+      "picture": null,
+      "prompt": "Which word means the OPPOSITE of wealthy?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "guide"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "win"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "start"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "follow"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "To lead is to go first and show the way; to follow is to go behind.",
+      "id": "OES-2",
+      "kind": "text",
+      "number": 2,
+      "picture": null,
+      "prompt": "Which word means the OPPOSITE of lead?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "shorten"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "stretch"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "extend"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "widen"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "To lengthen something is to make it longer; to shorten it is to make it shorter.",
+      "id": "OES-3",
+      "kind": "text",
+      "number": 3,
+      "picture": null,
+      "prompt": "Which word means the OPPOSITE of lengthen?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "divide"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "join"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "combine"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "gather"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "To unite is to bring things together into one; to divide is to split them apart.",
+      "id": "OES-4",
+      "kind": "text",
+      "number": 4,
+      "picture": null,
+      "prompt": "Which word means the OPPOSITE of unite?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "colorful"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "overdue"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "short"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "new"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "A library charges a fine when a book is returned late, or overdue.",
+      "id": "OES-5",
+      "kind": "text",
+      "number": 5,
+      "picture": null,
+      "prompt": "The library book was ____, so Kayla had to pay a small fine when she returned it.",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "sleepy"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "tiny"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "filthy"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "friendly"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Rolling in the mud makes a puppy very dirty, or filthy, so it needs a bath.",
+      "id": "OES-6",
+      "kind": "text",
+      "number": 6,
+      "picture": null,
+      "prompt": "The puppy was so ____ after rolling in the mud that we gave it a bath right away.",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "filled"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "finished"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "washed"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "tipped"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "A glass spills when it is tipped over.",
+      "id": "OES-7",
+      "kind": "text",
+      "number": 7,
+      "picture": null,
+      "prompt": "Max accidentally ____ his glass of juice, and it spilled all over his homework.",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "nervous"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "calm"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "frightened"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "shaky"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "'But' shows a contrast with shaking knees, so on the outside he seemed calm.",
+      "id": "OES-8",
+      "kind": "text",
+      "number": 8,
+      "picture": null,
+      "prompt": "Jordan seemed ____ on stage, but later he admitted that his knees had been shaking the whole time.",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "follow"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "celebrate"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "explain"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "abandon"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "A coming thunderstorm made it unsafe to go on, so they had to give up, or abandon, the plan.",
+      "id": "OES-9",
+      "kind": "text",
+      "number": 9,
+      "picture": null,
+      "prompt": "The hikers had to ____ their plan to reach the top of the mountain, because a thunderstorm was coming.",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "W"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "C"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "P"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "F"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The sentence is 'The busy waiter carried four plates,' so the last word, plates, begins with P.",
+      "id": "OES-10",
+      "kind": "text",
+      "number": 10,
+      "picture": null,
+      "prompt": "If these words were put in order to make the best sentence, with which letter would the LAST word begin?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "plates   waiter   carried   busy   the   four"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "M"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "G"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "N"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The sentence is 'A tiny gray mouse nibbled the cheese,' so the last word, cheese, begins with C.",
+      "id": "OES-11",
+      "kind": "text",
+      "number": 11,
+      "picture": null,
+      "prompt": "If these words were put in order to make the best sentence, with which letter would the LAST word begin?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "tiny   the   gray   cheese   a   mouse   nibbled"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "N"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "B"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The question is 'Where do penguins build their nests?' so the last word, nests, begins with N.",
+      "id": "OES-12",
+      "kind": "text",
+      "number": 12,
+      "picture": null,
+      "prompt": "If these words were put in order to make the best sentence, with which letter would the LAST word begin?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "their   nests   build   where   penguins   do"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "297"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "307"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "317"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "341"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "9 x 36 = 324 eggs, and 324 - 17 = 307.",
+      "id": "OES-13",
+      "kind": "text",
+      "number": 13,
+      "picture": null,
+      "prompt": "A farmer packed 9 cartons with 36 eggs in each carton. He found that 17 of the eggs were cracked. How many eggs were NOT cracked?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "$10.75"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "$14.50"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "$17.75"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "$18.00"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "2 x $7.25 = $14.50, and $14.50 + $3.50 = $18.00.",
+      "id": "OES-14",
+      "kind": "text",
+      "number": 14,
+      "picture": null,
+      "prompt": "A movie ticket costs $7.25 and a box of popcorn costs $3.50. Ben buys 2 tickets and 1 box of popcorn. How much does he spend in all?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "One-eighth of 24 is 3, so there are 3 x 3 = 9 boys and 24 - 9 = 15 girls.",
+      "id": "OES-15",
+      "kind": "text",
+      "number": 15,
+      "picture": null,
+      "prompt": "There are 24 students in a class. Three-eighths of them are boys. How many girls are in the class?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "10:15 a.m."
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "11:15 a.m."
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "11:25 a.m."
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "12:15 p.m."
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "8:35 plus 2 hours is 10:35, and 40 more minutes is 11:15 a.m.",
+      "id": "OES-16",
+      "kind": "text",
+      "number": 16,
+      "picture": null,
+      "prompt": "A bus leaves at 8:35 a.m. The ride takes 2 hours 40 minutes. At what time does the bus arrive?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "$380"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "$390"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "$480"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "$1,620"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "135 x $12 = $1,620, and $2,000 - $1,620 = $380.",
+      "id": "OES-17",
+      "kind": "text",
+      "number": 17,
+      "picture": null,
+      "prompt": "A school wants to raise $2,000. It sells 135 plants for $12 each. How much more money does it need?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "a fence"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "vegetables"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "a scarecrow"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "plants"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "A garden is a place where plants are grown; many gardens have no fence, no vegetables and no scarecrow.",
+      "id": "OES-18",
+      "kind": "text",
+      "number": 18,
+      "picture": null,
+      "prompt": "Which of these does a garden ALWAYS have?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "the ability to fly"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "a nest"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "feathers"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "bright colors"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Every bird has feathers; penguins and ostriches cannot fly, and many birds have no nest or bright colors.",
+      "id": "OES-19",
+      "kind": "text",
+      "number": 19,
+      "picture": null,
+      "prompt": "Which of these does a bird ALWAYS have?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "followers"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "a crown"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "a uniform"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "an office"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A leader is someone whom others follow; most leaders wear no crown or uniform, and many have no office.",
+      "id": "OES-20",
+      "kind": "text",
+      "number": 20,
+      "picture": null,
+      "prompt": "Which of these does a leader ALWAYS have?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "a cave"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "a mountain"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "a person shouting"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "a sound"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "An echo is a sound that bounces back, so it always needs a sound; it can happen in a hallway or a gym, and the sound can be a clap.",
+      "id": "OES-21",
+      "kind": "text",
+      "number": 21,
+      "picture": null,
+      "prompt": "Which of these does an echo ALWAYS need?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "Ivy has more stickers than Kate."
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Kate has the most stickers."
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Jack has the fewest stickers."
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Kate has more stickers than Ivy."
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Ivy has more than Jack and Jack has more than Kate, so Ivy has more than Kate.",
+      "id": "OES-22",
+      "kind": "text",
+      "number": 22,
+      "picture": null,
+      "prompt": "Ivy has more stickers than Jack. Jack has more stickers than Kate. Which statement MUST be true?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "Gina forgot her permission slip."
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Gina did not forget her permission slip."
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Everyone who brought a permission slip went on the field trip."
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Gina enjoyed the field trip."
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Anyone who forgot a slip stayed behind, and Gina went, so she did not forget her slip.",
+      "id": "OES-23",
+      "kind": "text",
+      "number": 23,
+      "picture": null,
+      "prompt": "No one who forgot a permission slip went on the field trip. Gina went on the field trip. Which statement MUST be true?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "Tess had a swimming lesson last Monday."
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Tess had both lessons last Monday."
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Tess had a piano lesson last Monday."
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Tess's swimming teacher was sick last Monday."
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "With the pool closed Tess could not swim, and she always has one of the two lessons, so she had piano.",
+      "id": "OES-24",
+      "kind": "text",
+      "number": 24,
+      "picture": null,
+      "prompt": "Every Monday after school, Tess has either a piano lesson or a swimming lesson, but never both. She has a swimming lesson only when the pool is open. Last Monday the pool was closed. Which statement MUST be true?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "O"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "N"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "P"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across each row the letters go three steps forward in the alphabet (J, M, P), and down each column they go four steps forward (H, L, P).",
+      "id": "OES-25",
+      "kind": "text",
+      "number": 25,
+      "picture": null,
+      "prompt": "Look at how the letters change across each row and down each column. Which letter belongs in the empty box?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "B   E   H",
+        "F   I   L",
+        "J   M   ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "size"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "scale"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "weight"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "dark"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each row shows two opposite words and then what they describe; hot and cold describe temperature, fast and slow describe speed, and heavy and light describe weight.",
+      "id": "OES-26",
+      "kind": "text",
+      "number": 26,
+      "picture": null,
+      "prompt": "Look at how the words change across each row and down each column. Which word belongs in the empty box?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "hot   cold   temperature",
+        "fast   slow   speed",
+        "heavy   light   ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "JLN"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "IKM"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "HJL"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "IJK"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each group skips one letter each time; across each row every letter moves one step forward (GIK, HJL, IKM), and down each column every letter moves three steps forward (CEG, FHJ, IKM).",
+      "id": "OES-27",
+      "kind": "text",
+      "number": 27,
+      "picture": null,
+      "prompt": "Look at how the letter groups change across each row and down each column. Which letter group belongs in the empty box?",
+      "skill": "OV",
+      "spoken": null,
+      "stem": [
+        "ACE   BDF   CEG",
+        "DFH   EGI   FHJ",
+        "GIK   HJL   ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "leopard"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "lion"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "horse"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "bear"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A zebra is covered with stripes, and a leopard is covered with spots.",
+      "id": "OES-28",
+      "kind": "text",
+      "number": 28,
+      "picture": null,
+      "prompt": "stripes is to zebra as spots is to ____",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "juice"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "seed"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "watermelon"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "slice"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "A crust is the hard outer part of bread, and a rind is the hard outer part of a watermelon.",
+      "id": "OES-29",
+      "kind": "text",
+      "number": 29,
+      "picture": null,
+      "prompt": "crust is to bread as rind is to ____",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "door"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "house"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "shelf"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "clothes"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "A pantry is where food is stored, and a closet is where clothes are stored.",
+      "id": "OES-30",
+      "kind": "text",
+      "number": 30,
+      "picture": null,
+      "prompt": "pantry is to food as closet is to ____",
+      "skill": "OV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            93,
+            210,
+            84,
+            84
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            187,
+            210,
+            84,
+            84
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            281,
+            210,
+            84,
+            84
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            375,
+            210,
+            84,
+            84
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            469,
+            210,
+            84,
+            84
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Four figures point the same way; this one points a different way.",
+      "id": "OES-37",
+      "kind": "picture",
+      "number": 31,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"89.0 206.0 468.0 92.0\"><image x=\"89.0\" y=\"206.0\" width=\"468.0\" height=\"92.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-37.94595391.webp\"/></svg>"
+      },
+      "prompt": "Which figure does NOT belong with the others?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            93,
+            380,
+            84,
+            84
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            187,
+            380,
+            84,
+            84
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            281,
+            380,
+            84,
+            84
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            375,
+            380,
+            84,
+            84
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            469,
+            380,
+            84,
+            84
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Four figures have the same number of shapes; this one has a different number of shapes.",
+      "id": "OES-38",
+      "kind": "picture",
+      "number": 32,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"89.0 376.0 468.0 92.0\"><image x=\"89.0\" y=\"376.0\" width=\"468.0\" height=\"92.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-38.bedc6660.webp\"/></svg>"
+      },
+      "prompt": "Which figure does NOT belong with the others?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            93,
+            550,
+            84,
+            84
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            187,
+            550,
+            84,
+            84
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            281,
+            550,
+            84,
+            84
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            375,
+            550,
+            84,
+            84
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            469,
+            550,
+            84,
+            84
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Four figures have the same small shape inside; this one has a different small shape inside.",
+      "id": "OES-39",
+      "kind": "picture",
+      "number": 33,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"89.0 546.0 468.0 92.0\"><image x=\"89.0\" y=\"546.0\" width=\"468.0\" height=\"92.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-39.d721db55.webp\"/></svg>"
+      },
+      "prompt": "Which figure does NOT belong with the others?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            93,
+            118,
+            84,
+            84
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            187,
+            118,
+            84,
+            84
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            281,
+            118,
+            84,
+            84
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            375,
+            118,
+            84,
+            84
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            469,
+            118,
+            84,
+            84
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Four figures are the same size; this one is a different size.",
+      "id": "OES-40",
+      "kind": "picture",
+      "number": 34,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"89.0 114.0 468.0 92.0\"><image x=\"89.0\" y=\"114.0\" width=\"468.0\" height=\"92.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-40.52891f31.webp\"/></svg>"
+      },
+      "prompt": "Which figure does NOT belong with the others?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            93,
+            288,
+            84,
+            84
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            187,
+            288,
+            84,
+            84
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            281,
+            288,
+            84,
+            84
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            375,
+            288,
+            84,
+            84
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            469,
+            288,
+            84,
+            84
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Four figures have the same inside pattern; this one has a different inside pattern.",
+      "id": "OES-41",
+      "kind": "picture",
+      "number": 35,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"89.0 284.0 468.0 92.0\"><image x=\"89.0\" y=\"284.0\" width=\"468.0\" height=\"92.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-41.f585c35d.webp\"/></svg>"
+      },
+      "prompt": "Which figure does NOT belong with the others?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            562,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            562,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            562,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            562,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top: the small shape inside and shape change. Make the same changes to the bottom figure.",
+      "id": "OES-42",
+      "kind": "picture",
+      "number": 36,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          474,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 470.0 404.0 172.0\"><image x=\"121.0\" y=\"470.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-42.22b92ca2.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            222,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            222,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            222,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            222,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top: the direction, number of shapes and inside pattern change. Make the same changes to the bottom figure (turn it the same amount).",
+      "id": "OES-43",
+      "kind": "picture",
+      "number": 37,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          134,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 130.0 404.0 172.0\"><image x=\"121.0\" y=\"130.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-43.c15e424d.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            488,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            488,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            488,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            488,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Top: the shape, inside pattern and number of shapes change. Make the same changes to the bottom figure.",
+      "id": "OES-44",
+      "kind": "picture",
+      "number": 38,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          400,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 396.0 404.0 172.0\"><image x=\"121.0\" y=\"396.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-44.977fa15f.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            222,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            222,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            222,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            222,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Top: the inside pattern and number of shapes change. Make the same changes to the bottom figure.",
+      "id": "OES-45",
+      "kind": "picture",
+      "number": 39,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          134,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 130.0 404.0 172.0\"><image x=\"121.0\" y=\"130.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-45.00bbb978.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            488,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            488,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            488,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            488,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top: the direction and size change. Make the same changes to the bottom figure.",
+      "id": "OES-46",
+      "kind": "picture",
+      "number": 40,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          400,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 396.0 404.0 172.0\"><image x=\"121.0\" y=\"396.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-46.e44d1c86.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            159,
+            222,
+            76,
+            76
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            243,
+            222,
+            76,
+            76
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            222,
+            76,
+            76
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            411,
+            222,
+            76,
+            76
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top: the direction and inside pattern change. Make the same changes to the bottom figure.",
+      "id": "OES-47",
+      "kind": "picture",
+      "number": 41,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          125,
+          134,
+          396,
+          76
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"121.0 130.0 404.0 172.0\"><image x=\"121.0\" y=\"130.0\" width=\"404.0\" height=\"172.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-47.aebad491.webp\"/></svg>"
+      },
+      "prompt": "The first two figures go together. Which figure goes with the third figure in the same way?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            384,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            384,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            476,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            476,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each row and each column has all three shapes once; each row and each column has all three inside patterns once.",
+      "id": "OES-48",
+      "kind": "picture",
+      "number": 42,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          386,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 380.0 414.0 196.0\"><image x=\"102.0\" y=\"380.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-48.506bebfe.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            118,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            118,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            210,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            210,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each row and each column has all three shapes once; each row and each column has all three inside patterns once; each row keeps one number of shapes.",
+      "id": "OES-49",
+      "kind": "picture",
+      "number": 43,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          120,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 114.0 414.0 196.0\"><image x=\"102.0\" y=\"114.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-49.711235ae.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            376,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            376,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            468,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            468,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Along each row the arrow turns a quarter turn left; each row and each column has all three numbers once.",
+      "id": "OES-50",
+      "kind": "picture",
+      "number": 44,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          378,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 372.0 414.0 196.0\"><image x=\"102.0\" y=\"372.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-50.0a72b831.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            118,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            118,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            210,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            210,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each row and each column has all three shapes once; each column keeps one number of shapes.",
+      "id": "OES-51",
+      "kind": "picture",
+      "number": 45,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          120,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 114.0 414.0 196.0\"><image x=\"102.0\" y=\"114.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-51.8db9e056.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            376,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            376,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            468,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            468,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each row and each column has all three inside patterns once; each column keeps one number of shapes.",
+      "id": "OES-52",
+      "kind": "picture",
+      "number": 46,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          378,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 372.0 414.0 196.0\"><image x=\"102.0\" y=\"372.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-52.9f20b89a.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            350,
+            118,
+            66,
+            66
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            118,
+            66,
+            66
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            350,
+            210,
+            66,
+            66
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            446,
+            210,
+            66,
+            66
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The number of shapes goes up by 1 along each row and down each column; each row keeps one shape.",
+      "id": "OES-53",
+      "kind": "picture",
+      "number": 47,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          106,
+          120,
+          186,
+          186
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"102.0 114.0 414.0 196.0\"><image x=\"102.0\" y=\"114.0\" width=\"414.0\" height=\"196.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-53.ae0b9c0e.webp\"/></svg>"
+      },
+      "prompt": "Which figure belongs in the empty box?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            181.3,
+            452.9,
+            64.9,
+            64.9
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            254.1,
+            452.9,
+            64.9,
+            64.9
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            452.9,
+            64.9,
+            64.9
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            399.9,
+            452.9,
+            64.9,
+            64.9
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The shape moves one corner counterclockwise each time, three shapes repeat in order, and white and dark take turns.",
+      "id": "OES-54",
+      "kind": "picture",
+      "number": 48,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          84,
+          376,
+          478,
+          64.9
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"80.0 372.0 486.0 149.7\"><image x=\"80.0\" y=\"372.0\" width=\"486.0\" height=\"149.7\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-54.558b65a2.webp\"/></svg>"
+      },
+      "prompt": "Which figure comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            181.3,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            254.1,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            399.9,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The small inside shapes repeat in threes, and white and dark take turns.",
+      "id": "OES-55",
+      "kind": "picture",
+      "number": 49,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          84,
+          118,
+          478,
+          64.9
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"80.0 114.0 486.0 149.7\"><image x=\"80.0\" y=\"114.0\" width=\"486.0\" height=\"149.7\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-55.a9d81857.webp\"/></svg>"
+      },
+      "prompt": "Which figure comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            181.3,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            254.1,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            399.9,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The triangle turns a quarter turn right each time, and white and dark take turns.",
+      "id": "OES-56",
+      "kind": "picture",
+      "number": 50,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          84,
+          345.7,
+          478,
+          64.9
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"80.0 341.7 486.0 149.7\"><image x=\"80.0\" y=\"341.7\" width=\"486.0\" height=\"149.7\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-56.76b75794.webp\"/></svg>"
+      },
+      "prompt": "Which figure comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            181.3,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            254.1,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            399.9,
+            194.9,
+            64.9,
+            64.9
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Three shapes repeat in order, and big and small take turns.",
+      "id": "OES-57",
+      "kind": "picture",
+      "number": 51,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          84,
+          118,
+          478,
+          64.9
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"80.0 114.0 486.0 149.7\"><image x=\"80.0\" y=\"114.0\" width=\"486.0\" height=\"149.7\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-57.1676b57e.webp\"/></svg>"
+      },
+      "prompt": "Which figure comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            181.3,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            254.1,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            327,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            399.9,
+            422.6,
+            64.9,
+            64.9
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "They turn a quarter turn left each time, and the number goes 1, 2, 3 again and again.",
+      "id": "OES-58",
+      "kind": "picture",
+      "number": 52,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          84,
+          345.7,
+          478,
+          64.9
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"80.0 341.7 486.0 149.7\"><image x=\"80.0\" y=\"341.7\" width=\"486.0\" height=\"149.7\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-4-5/OES-58.4db40c9b.webp\"/></svg>"
+      },
+      "prompt": "Which figure comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "355"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "346"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "347"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "345"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Two series take turns: one adds 8 (58, 66, 74...), the other subtracts 9 (372, 363, 354...).",
+      "id": "OES-59",
+      "kind": "text",
+      "number": 53,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "58   372   66   363   74   354   82   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each number is one-third of the one before (divide by 3).",
+      "id": "OES-60",
+      "kind": "text",
+      "number": 54,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "972   324   108   36   12   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "70"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "80"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "69"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The amount added grows by 2 each time: +2, +4, +6, ...",
+      "id": "OES-61",
+      "kind": "text",
+      "number": 55,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "14   16   20   26   34   44   56   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "115"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "116"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "232"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Multiply by 2, then add 6, again and again.",
+      "id": "OES-62",
+      "kind": "text",
+      "number": 56,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "2   4   10   20   26   52   58   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "500"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "520"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "510"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "512"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Multiply by 2, then add 2.",
+      "id": "OES-63",
+      "kind": "text",
+      "number": 57,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "2   6   14   30   62   126   254   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "159"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "160"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "148"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "123"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Add 25, then subtract 11, again and again.",
+      "id": "OES-64",
+      "kind": "text",
+      "number": 58,
+      "picture": null,
+      "prompt": "Which number comes next in the series?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "92   117   106   131   120   145   134   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "65"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "61"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Subtract the second number from the first, then multiply by 3.",
+      "id": "OES-65",
+      "kind": "text",
+      "number": 59,
+      "picture": null,
+      "prompt": "The numbers in each row follow the same rule. Which number is missing from the last row?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "38   28   30",
+        "25   14   33",
+        "52   26   78",
+        "33   13   ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "49"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "64"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "55"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Add the first two numbers, then double.",
+      "id": "OES-66",
+      "kind": "text",
+      "number": 60,
+      "picture": null,
+      "prompt": "The numbers in each row follow the same rule. Which number is missing from the last row?",
+      "skill": "ON",
+      "spoken": null,
+      "stem": [
+        "7   16   46",
+        "8   7   30",
+        "2   21   46",
+        "13   14   ?"
+      ]
+    }
+  ],
+  "levelLabel": "Level E",
+  "locale": "en-US",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "battery": "verbal",
+      "count": 30,
+      "directions": "Read each question carefully, then choose the best answer.",
+      "itemIds": [
+        "OES-1",
+        "OES-2",
+        "OES-3",
+        "OES-4",
+        "OES-5",
+        "OES-6",
+        "OES-7",
+        "OES-8",
+        "OES-9",
+        "OES-10",
+        "OES-11",
+        "OES-12",
+        "OES-13",
+        "OES-14",
+        "OES-15",
+        "OES-16",
+        "OES-17",
+        "OES-18",
+        "OES-19",
+        "OES-20",
+        "OES-21",
+        "OES-22",
+        "OES-23",
+        "OES-24",
+        "OES-25",
+        "OES-26",
+        "OES-27",
+        "OES-28",
+        "OES-29",
+        "OES-30"
+      ],
+      "key": "OV",
+      "title": "Verbal"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 30,
+      "directions": "Look carefully at the figures and numbers, then choose the best answer.",
+      "itemIds": [
+        "OES-37",
+        "OES-38",
+        "OES-39",
+        "OES-40",
+        "OES-41",
+        "OES-42",
+        "OES-43",
+        "OES-44",
+        "OES-45",
+        "OES-46",
+        "OES-47",
+        "OES-48",
+        "OES-49",
+        "OES-50",
+        "OES-51",
+        "OES-52",
+        "OES-53",
+        "OES-54",
+        "OES-55",
+        "OES-56",
+        "OES-57",
+        "OES-58",
+        "OES-59",
+        "OES-60",
+        "OES-61",
+        "OES-62",
+        "OES-63",
+        "OES-64",
+        "OES-65",
+        "OES-66"
+      ],
+      "key": "ON",
+      "title": "Nonverbal"
+    }
+  ],
+  "setId": "olsat-grade-4-5",
+  "source": {
+    "pack": "sample-olsat.4",
+    "packVersion": 1,
+    "repo": "cognitakids-app",
+    "revision": "cb70119eed320d85229966ae517dfa4e33f06873"
+  },
+  "test": "olsat"
+}

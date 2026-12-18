@@ -1,0 +1,50 @@
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><a href="/free-practice-tests/">Free practice</a></li>
+<li><span aria-current="page">{{ t.code }}</span></li>
+</ol></nav>
+
+<h1>Free {{ t.code }} Practice Questions</h1>
+
+<section class="cp-intro" aria-labelledby="what">
+<h2 id="what">What {{ t.code }}-style practice covers</h2>
+<p>{{ t.what }}</p>
+<p>There is one free set for each test level, with {{ sets[0].itemCount }} original questions each. Levels that cover two or three grades have one shared set, so choose the one that includes your child's grade.</p>
+<ul>
+{% for b in sets[sets.length - 1].batteries %}<li><strong>{{ b.title }}:</strong> {% if b.sections.length == 1 and b.sections[0].title == b.title %}{{ b.sections[0].count }} questions per set{% else %}{% for s in b.sections %}{{ s.title | lower }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}.</li>
+{% endfor %}</ul>
+</section>
+
+<section aria-labelledby="pick">
+<h2 id="pick">Choose a grade</h2>
+<ul class="cp-cards">
+{% for g in sets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
+{% endfor %}</ul>
+</section>
+
+<section aria-labelledby="how">
+<h2 id="how">How the free practice works</h2>
+<ul>
+<li>Each set has {{ sets[0].itemCount }} questions. Choose an answer, then press "Check answer" to see whether it is right and why.</li>
+<li>You can also choose to see all the answers at the end.</li>
+<li>It is untimed. There is no email sign-up, no login and no payment.</li>
+<li>Nothing is saved or sent anywhere. Closing the page clears your answers.</li>
+<li>At the end you see how many were correct, with an explanation for every question.</li>
+</ul>
+</section>
+
+<section class="cp-faq" aria-labelledby="faq">
+<h2 id="faq">Questions parents ask</h2>
+<details open><summary>Is this the real {{ t.code }}?</summary><p>No. These are original practice questions written in the style of the {{ t.code }}. Practice scores do not predict official {{ t.code }} scores.</p></details>
+<details open><summary>Does my child need an account?</summary><p>No. There is no login, email sign-up or payment, and nothing to install.</p></details>
+<details open><summary>Who reads the questions?</summary><p>For Kindergarten, Grade 1 and Grade 2, an adult reads the directions and questions aloud. For older grades, a child can read the questions, and a parent can use the Read aloud button if the device supports it.</p></details>
+<details open><summary>Is it timed?</summary><p>No. Take as long as you need, and use the review list to go back to any question.</p></details>
+<details open><summary>Is my child's data stored?</summary><p>No. Answers stay in the page while it is open. We do not use cookies or stored data for the practice, and closing the page clears everything.</p></details>
+</section>
+
+<section class="cp-notes" aria-label="Notices">
+<p>{{ t.trademark }}</p>
+</section>
+</main>
