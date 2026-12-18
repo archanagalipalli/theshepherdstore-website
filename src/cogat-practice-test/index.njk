@@ -1,0 +1,61 @@
+---
+layout: base.njk
+brand: cognitakids
+title: 'Free CogAT Practice Questions, Kindergarten to Grade 8 | Cognita Kids'
+description: 'Free CogAT-style practice for Kindergarten and Grades 1 to 8: 60 original questions per grade across nine question types. Untimed, with explanations. No email, login or payment.'
+permalink: /cogat-practice-test/
+canonical: 'https://theshepherdstore.com/cogat-practice-test/'
+---
+{% set early = cogatSets[0] %}{% set later = cogatSets[3] %}
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><a href="/free-practice-tests/">Free practice</a></li>
+<li><span aria-current="page">CogAT</span></li>
+</ol></nav>
+
+<h1>Free CogAT Practice Questions</h1>
+
+<section class="cp-intro" aria-labelledby="what">
+<h2 id="what">What CogAT-style practice covers</h2>
+<p>The Cognitive Abilities Test (CogAT) is a reasoning test that is organized into three areas, called batteries: verbal, quantitative and nonverbal. Our free practice follows that layout. Each grade has {{ cogatSets[0].itemCount }} original questions in {{ cogatSets[0].sectionCount }} question types. The questions are our own and are written in the style of CogAT.</p>
+<ul>
+{% for b in later.batteries %}<li><strong>{{ b.title }}:</strong> {% for s in b.sections %}{{ s.title | lower }}{% if not loop.last %}, {% endif %}{% endfor %}.</li>
+{% endfor %}</ul>
+<p>In Kindergarten, Grade 1 and Grade 2 the verbal questions use pictures and are named {% for s in early.batteries[0].sections %}{{ s.title | lower }}{% if not loop.last %}{% if loop.revindex0 == 1 %} and {% else %}, {% endif %}{% endif %}{% endfor %}. From Grade 3 the verbal questions use words.</p>
+</section>
+
+<section aria-labelledby="pick">
+<h2 id="pick">Choose a grade</h2>
+<ul class="cp-cards">
+{% for g in cogatSets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
+{% endfor %}</ul>
+</section>
+
+<section aria-labelledby="how">
+<h2 id="how">How the free practice works</h2>
+<ul>
+<li>Each grade is one set of {{ cogatSets[0].itemCount }} questions. Choose an answer, then press "Check answer" to see whether it is right and why.</li>
+<li>You can also choose to see all the answers at the end.</li>
+<li>It is untimed. There is no email sign-up, no login and no payment.</li>
+<li>Nothing is saved or sent anywhere. Closing the page clears your answers.</li>
+<li>At the end you see how many were correct, by area and by question type, with an explanation for every question.</li>
+</ul>
+</section>
+
+<section class="cp-faq" aria-labelledby="faq">
+<h2 id="faq">Questions parents ask</h2>
+<details open><summary>Is this the real CogAT?</summary><p>No. These are original practice questions written in the style of CogAT. Practice scores do not predict official CogAT scores.</p></details>
+<details open><summary>Does my child need an account or an app?</summary><p>No. There is no login, email sign-up or payment, and nothing to install. The same free sample is also in the Cognita Kids iOS app.</p></details>
+<details open><summary>Who reads the questions?</summary><p>For Kindergarten, Grade 1 and Grade 2, an adult reads the directions and questions aloud. For Grades 3 to 8, a child can read the questions, and a parent can use the Read aloud button if the device supports it.</p></details>
+<details open><summary>Is it timed?</summary><p>No. Take as long as you need, and use the review list to go back to any question.</p></details>
+<details open><summary>Is my child's data stored?</summary><p>No. Answers stay in the page while it is open. We do not use cookies or stored data for the practice, and closing the page clears everything.</p></details>
+<details open><summary>Can I get more practice?</summary><p>Yes. The <a href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Cognita Kids app</a> and the <a href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">Cognita Kids Etsy shop</a> have more.</p></details>
+</section>
+
+<section class="cp-notes" aria-label="Notices">
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC or Riverside Insights. All questions are original.</p>
+<p>Picture credits: object pictures are from Microsoft Fluent Emoji, used under the MIT License, Copyright (c) Microsoft Corporation.</p>
+</section>
+</main>

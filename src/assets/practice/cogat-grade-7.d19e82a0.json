@@ -1,0 +1,3520 @@
+{
+  "availability": {
+    "app": true,
+    "print": false,
+    "web": false
+  },
+  "gradeKeys": [
+    "grade-7"
+  ],
+  "gradeLabels": [
+    "Grade 7"
+  ],
+  "icons": {},
+  "items": [
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "break"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "spread"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "sow"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "throw"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "gather"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Deplete is the opposite of replenish. Scatter is the opposite of gather.",
+      "id": "7S-1",
+      "kind": "text",
+      "number": 1,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "deplete is to replenish, as scatter is to what? The choices are: A, break. B, spread. C, sow. D, throw. E, gather.",
+      "stem": [
+        "deplete → replenish",
+        "scatter → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "statues"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "marble"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "clay"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "chisel"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "museum"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A playwright creates plays. A sculptor creates statues. (A chisel, marble and clay are what a sculptor uses.)",
+      "id": "7S-2",
+      "kind": "text",
+      "number": 2,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "playwright is to plays, as sculptor is to what? The choices are: A, statues. B, marble. C, clay. D, chisel. E, museum.",
+      "stem": [
+        "playwright → plays",
+        "sculptor → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "experiment"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "laboratory"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "guess"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "result"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "science"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A thesis is the main claim an essay sets out to support. A hypothesis is the prediction an experiment sets out to test.",
+      "id": "7S-3",
+      "kind": "text",
+      "number": 3,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "thesis is to essay, as hypothesis is to what? The choices are: A, experiment. B, laboratory. C, guess. D, result. E, science.",
+      "stem": [
+        "thesis → essay",
+        "hypothesis → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "approve"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "accept"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "disagree"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "listen"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "vote"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "To concur means to agree. To dissent means to disagree.",
+      "id": "7S-4",
+      "kind": "text",
+      "number": 4,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "concur is to agree, as dissent is to what? The choices are: A, approve. B, accept. C, disagree. D, listen. E, vote.",
+      "stem": [
+        "concur → agree",
+        "dissent → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "rest"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "energy"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "sleep"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "work"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "tired"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Someone bankrupt has no money left. Someone exhausted has no energy left.",
+      "id": "7S-5",
+      "kind": "text",
+      "number": 5,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "bankrupt is to money, as exhausted is to what? The choices are: A, rest. B, energy. C, sleep. D, work. E, tired.",
+      "stem": [
+        "bankrupt → money",
+        "exhausted → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "story"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "hero"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "compass"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "map"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "myth"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "An index helps you find things in a book. A legend explains the symbols on a map.",
+      "id": "7S-6",
+      "kind": "text",
+      "number": 6,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "index is to book, as legend is to what? The choices are: A, story. B, hero. C, compass. D, map. E, myth.",
+      "stem": [
+        "index → book",
+        "legend → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "writer"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "essay"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "pencil"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "paper"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "eraser"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "A sketch is an early version of a painting. A draft is an early version of an essay.",
+      "id": "7S-7",
+      "kind": "text",
+      "number": 7,
+      "picture": null,
+      "prompt": "Which word goes with the third word in the same way?",
+      "skill": "VA",
+      "spoken": "sketch is to painting, as draft is to what? The choices are: A, writer. B, essay. C, pencil. D, paper. E, eraser.",
+      "stem": [
+        "sketch → painting",
+        "draft → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "careless"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "timid"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "lazy"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "tenacious"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "reluctant"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Tenacious means refusing to give up, which is how she kept climbing.",
+      "id": "7S-8",
+      "kind": "text",
+      "number": 8,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "The blank climber reached the summit despite the freezing wind and her aching legs. The choices are: A, careless. B, timid. C, lazy. D, tenacious. E, reluctant.",
+      "stem": [
+        "The ____ climber reached the summit despite the freezing wind and her aching legs."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "predictable"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "obvious"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "open-ended"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "cheerful"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "brief"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Readers argue about an ending that is open-ended, one that leaves the answer unclear.",
+      "id": "7S-9",
+      "kind": "text",
+      "number": 9,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "The novel's ending was so blank that readers argued for weeks about what really happened. The choices are: A, predictable. B, obvious. C, open-ended. D, cheerful. E, brief.",
+      "stem": [
+        "The novel's ending was so ____ that readers argued for weeks about what really happened."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "ignore"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "encourage"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "curb"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "measure"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "celebrate"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "To curb something is to hold it back; hand washing holds back the spread of illness.",
+      "id": "7S-10",
+      "kind": "text",
+      "number": 10,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "To blank the spread of the illness, the school asked students to wash their hands often. The choices are: A, ignore. B, encourage. C, curb. D, measure. E, celebrate.",
+      "stem": [
+        "To ____ the spread of the illness, the school asked students to wash their hands often."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "careless"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "meticulous"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "hurried"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "fictional"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "vague"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Meticulous means very careful about details.",
+      "id": "7S-11",
+      "kind": "text",
+      "number": 11,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "The witness gave a blank account, describing every detail exactly as she had seen it. The choices are: A, careless. B, meticulous. C, hurried. D, fictional. E, vague.",
+      "stem": [
+        "The witness gave a ____ account, describing every detail exactly as she had seen it."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "dilapidated"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "modern"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "elegant"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "pristine"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "crowded"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Dilapidated means falling apart from neglect.",
+      "id": "7S-12",
+      "kind": "text",
+      "number": 12,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "Years of neglect had left the old mansion blank, with broken windows and a sagging roof. The choices are: A, dilapidated. B, modern. C, elegant. D, pristine. E, crowded.",
+      "stem": [
+        "Years of neglect had left the old mansion ____, with broken windows and a sagging roof."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "bored"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "lazy"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "selfish"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "altruistic"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "shy"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Altruistic means caring about helping others, like giving up weekends to volunteer.",
+      "id": "7S-13",
+      "kind": "text",
+      "number": 13,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "The blank teenager spent every weekend volunteering at the animal shelter. The choices are: A, bored. B, lazy. C, selfish. D, altruistic. E, shy.",
+      "stem": [
+        "The ____ teenager spent every weekend volunteering at the animal shelter."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "excited"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "lengthy"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "detailed"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "friendly"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "terse"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "A terse reply is very short and abrupt.",
+      "id": "7S-14",
+      "kind": "text",
+      "number": 14,
+      "picture": null,
+      "prompt": "Which word best completes the sentence?",
+      "skill": "SC",
+      "spoken": "His blank reply, just one word long, made it clear he did not want to talk. The choices are: A, excited. B, lengthy. C, detailed. D, friendly. E, terse.",
+      "stem": [
+        "His ____ reply, just one word long, made it clear he did not want to talk."
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "hammer"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Zeus"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Freya"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Viking"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "Ra"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Thor, Odin and Loki are gods of Norse myths. Freya is a Norse goddess. Zeus is Greek and Ra is Egyptian.",
+      "id": "7S-15",
+      "kind": "text",
+      "number": 15,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "Thor, Odin, Loki. Which word goes with them? The choices are: A, hammer. B, Zeus. C, Freya. D, Viking. E, Ra.",
+      "stem": [
+        "Thor   Odin   Loki"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "Sahara"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Alps"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Andes"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Arctic Circle"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "Nile"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The equator, the prime meridian and the Tropic of Cancer are imaginary lines on maps of the Earth. The Arctic Circle is one too.",
+      "id": "7S-16",
+      "kind": "text",
+      "number": 16,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "equator, prime meridian, Tropic of Cancer. Which word goes with them? The choices are: A, Sahara. B, Alps. C, Andes. D, Arctic Circle. E, Nile.",
+      "stem": [
+        "equator   prime meridian   Tropic of Cancer"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "organ"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "tissue"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "root"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "leaf"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "cytoplasm"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "A vacuole, a chloroplast and a cell wall are parts of a plant cell. Cytoplasm is part of a plant cell too. Roots and leaves are whole plant parts made of many cells.",
+      "id": "7S-17",
+      "kind": "text",
+      "number": 17,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "vacuole, chloroplast, cell wall. Which word goes with them? The choices are: A, organ. B, tissue. C, root. D, leaf. E, cytoplasm.",
+      "stem": [
+        "vacuole   chloroplast   cell wall"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "Maya"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "river"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "Nile"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "desert"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "pyramid"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Mesopotamia, ancient Egypt and the Indus Valley were early civilizations. The Maya were one too.",
+      "id": "7S-18",
+      "kind": "text",
+      "number": 18,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "Mesopotamia, Egypt, Indus Valley. Which word goes with them? The choices are: A, Maya. B, river. C, Nile. D, desert. E, pyramid.",
+      "stem": [
+        "Mesopotamia   Egypt   Indus Valley"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "alphabet"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "Thai"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "chopsticks"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "Asia"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "Tokyo"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Japanese, Korean and Vietnamese are languages spoken in Asia. Thai is one too. Tokyo is a city and Asia is a continent.",
+      "id": "7S-19",
+      "kind": "text",
+      "number": 19,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "Japanese, Korean, Vietnamese. Which word goes with them? The choices are: A, alphabet. B, Thai. C, chopsticks. D, Asia. E, Tokyo.",
+      "stem": [
+        "Japanese   Korean   Vietnamese"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "bored"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "calm"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "jealous"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "nervous"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "overjoyed"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Jubilant, elated and ecstatic all mean extremely happy. Overjoyed means that too.",
+      "id": "7S-20",
+      "kind": "text",
+      "number": 20,
+      "picture": null,
+      "prompt": "Which word goes with the three words in the box?",
+      "skill": "VC",
+      "spoken": "jubilant, elated, ecstatic. Which word goes with them? The choices are: A, bored. B, calm. C, jealous. D, nervous. E, overjoyed.",
+      "stem": [
+        "jubilant   elated   ecstatic"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "10"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "16"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Add 4, then multiply by 2: (15 + 4) x 2 = 38 and (18 + 4) x 2 = 44, so (5 + 4) x 2 = 18.",
+      "id": "7S-21",
+      "kind": "text",
+      "number": 21,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "15 becomes 38. 18 becomes 44. 5 becomes what? The choices are: A, 18. B, 22. C, 14. D, 10. E, 16.",
+      "stem": [
+        "15 → 38",
+        "18 → 44",
+        "5 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "108"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "75"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "58"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Multiply by 4, then subtract 12: 11 x 4 - 12 = 32 and 13 x 4 - 12 = 40, so 15 x 4 - 12 = 48.",
+      "id": "7S-22",
+      "kind": "text",
+      "number": 22,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "11 becomes 32. 13 becomes 40. 15 becomes what? The choices are: A, 60. B, 48. C, 108. D, 75. E, 58.",
+      "stem": [
+        "11 → 32",
+        "13 → 40",
+        "15 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "27"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "11"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Multiply by 5, then add 7: 12 x 5 + 7 = 67 and 14 x 5 + 7 = 77, so 4 x 5 + 7 = 27.",
+      "id": "7S-23",
+      "kind": "text",
+      "number": 23,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "12 becomes 67. 14 becomes 77. 4 becomes what? The choices are: A, 26. B, 55. C, 22. D, 27. E, 11.",
+      "stem": [
+        "12 → 67",
+        "14 → 77",
+        "4 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "78"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "98"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "104"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "168"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "28"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Multiply by 6, then add 14: 10 x 6 + 14 = 74 and 13 x 6 + 14 = 92, so 14 x 6 + 14 = 98.",
+      "id": "7S-24",
+      "kind": "text",
+      "number": 24,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "10 becomes 74. 13 becomes 92. 14 becomes what? The choices are: A, 78. B, 98. C, 104. D, 168. E, 28.",
+      "stem": [
+        "10 → 74",
+        "13 → 92",
+        "14 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "108"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "128"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "189"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "101"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Multiply by 7, then subtract 11: 15 x 7 - 11 = 94 and 6 x 7 - 11 = 31, so 16 x 7 - 11 = 101.",
+      "id": "7S-25",
+      "kind": "text",
+      "number": 25,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "15 becomes 94. 6 becomes 31. 16 becomes what? The choices are: A, 108. B, 27. C, 128. D, 189. E, 101.",
+      "stem": [
+        "15 → 94",
+        "6 → 31",
+        "16 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "126"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "20"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "14"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Multiply by 9, then subtract 9: 3 x 9 - 9 = 18 and 13 x 9 - 9 = 108, so 5 x 9 - 9 = 36.",
+      "id": "7S-26",
+      "kind": "text",
+      "number": 26,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "3 becomes 18. 13 becomes 108. 5 becomes what? The choices are: A, 126. B, 50. C, 36. D, 20. E, 14.",
+      "stem": [
+        "3 → 18",
+        "13 → 108",
+        "5 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "52"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "56"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "53"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Multiply by 8, then subtract 4: 18 x 8 - 4 = 140 and 17 x 8 - 4 = 132, so 7 x 8 - 4 = 52.",
+      "id": "7S-27",
+      "kind": "text",
+      "number": 27,
+      "picture": null,
+      "prompt": "Use the same rule. Which number goes where the ? is?",
+      "skill": "NA",
+      "spoken": "18 becomes 140. 17 becomes 132. 7 becomes what? The choices are: A, 52. B, 63. C, 60. D, 56. E, 53.",
+      "stem": [
+        "18 → 140",
+        "17 → 132",
+        "7 → ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "27"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "15"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Check: 25 - 12 = 9 + 4.",
+      "id": "7S-28",
+      "kind": "text",
+      "number": 28,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "what minus 12 equals 9 plus 4. The choices are: A, 12. B, 26. C, 25. D, 27. E, 15.",
+      "stem": [
+        "? − 12 = 9 + 4"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "26"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "28"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Check: 30 / 6 = 26 - 21.",
+      "id": "7S-29",
+      "kind": "text",
+      "number": 29,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "30 divided by 6 equals what minus 21. The choices are: A, 36. B, 52. C, 27. D, 26. E, 28.",
+      "stem": [
+        "30 ÷ 6 = ? − 21"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "65"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "57"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "55"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Check: 13 x 5 - 10 = 55.",
+      "id": "7S-30",
+      "kind": "text",
+      "number": 30,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "13 times 5 minus 10 equals what. The choices are: A, 65. B, 45. C, 13. D, 57. E, 55.",
+      "stem": [
+        "13 × 5 − 10 = ?"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "31"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "27"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The square is 12. The triangle is 11. The circle is 4. Check: (12 + 32) / 4 = 11.",
+      "id": "7S-31",
+      "kind": "text",
+      "number": 31,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "open bracket square plus what close bracket divided by circle equals triangle. The square is 12. The triangle is 11. The circle is 4. The choices are: A, 30. B, 32. C, 34. D, 31. E, 27.",
+      "stem": [
+        "(■ + ?) ÷ ● = ▲",
+        "■ = 12",
+        "▲ = 11",
+        "● = 4"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "8"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "11"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The square is 11. The triangle is 6. The circle is 3. Check: (11 - 9) x 3 = 6.",
+      "id": "7S-32",
+      "kind": "text",
+      "number": 32,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "open bracket square minus what close bracket times circle equals triangle. The square is 11. The triangle is 6. The circle is 3. The choices are: A, 9. B, 18. C, 10. D, 8. E, 11.",
+      "stem": [
+        "(■ − ?) × ● = ▲",
+        "■ = 11",
+        "▲ = 6",
+        "● = 3"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "92"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "82"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "10"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "84"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The square is 10. The triangle is 8. The circle is 9. Check: 10 x 9 = 82 + 8.",
+      "id": "7S-33",
+      "kind": "text",
+      "number": 33,
+      "picture": null,
+      "prompt": "Which number makes both sides equal?",
+      "skill": "NP",
+      "spoken": "square times circle equals what plus triangle. The square is 10. The triangle is 8. The circle is 9. The choices are: A, 92. B, 27. C, 82. D, 10. E, 84.",
+      "stem": [
+        "■ × ● = ? + ▲",
+        "■ = 10",
+        "▲ = 8",
+        "● = 9"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "39"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "134"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "38"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "37"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Two patterns take turns: 3, 9, 27, ... (multiply by 3) and 10, 19, 28, ... (add 9). The next number is 37.",
+      "id": "7S-34",
+      "kind": "series",
+      "number": 34,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "3, 10, 9, 19, 27, 28, 81, what comes next? The choices are: A, 39. B, 134. C, 36. D, 38. E, 37.",
+      "stem": [
+        "3",
+        "10",
+        "9",
+        "19",
+        "27",
+        "28",
+        "81"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "90"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "87"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "88"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "85"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "89"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The amount added grows by 3 each time (2, 5, 8, ...). The next number is 88.",
+      "id": "7S-35",
+      "kind": "series",
+      "number": 35,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "11, 13, 18, 26, 37, 51, 68, what comes next? The choices are: A, 90. B, 87. C, 88. D, 85. E, 89.",
+      "stem": [
+        "11",
+        "13",
+        "18",
+        "26",
+        "37",
+        "51",
+        "68"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "63"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "56"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "62"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "64"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "61"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Add 5, then add 6, and repeat. The next number is 63.",
+      "id": "7S-36",
+      "kind": "series",
+      "number": 36,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "30, 35, 41, 46, 52, 57, what comes next? The choices are: A, 63. B, 56. C, 62. D, 64. E, 61.",
+      "stem": [
+        "30",
+        "35",
+        "41",
+        "46",
+        "52",
+        "57"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "440"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "441"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "150"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "442"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "443"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Multiply by 3, then add 3, and repeat. The next number is 441.",
+      "id": "7S-37",
+      "kind": "series",
+      "number": 37,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "4, 12, 15, 45, 48, 144, 147, what comes next? The choices are: A, 440. B, 441. C, 150. D, 442. E, 443.",
+      "stem": [
+        "4",
+        "12",
+        "15",
+        "45",
+        "48",
+        "144",
+        "147"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "134"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "418"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "406"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "408"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "410"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Multiply by 3, then subtract 2, and repeat. The next number is 408.",
+      "id": "7S-38",
+      "kind": "series",
+      "number": 38,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "6, 18, 16, 48, 46, 138, 136, what comes next? The choices are: A, 134. B, 418. C, 406. D, 408. E, 410.",
+      "stem": [
+        "6",
+        "18",
+        "16",
+        "48",
+        "46",
+        "138",
+        "136"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "41"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "53"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "43"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Divide by 2, then add 12, and repeat. The next number is 43.",
+      "id": "7S-39",
+      "kind": "series",
+      "number": 39,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "176, 88, 100, 50, 62, 31, what comes next? The choices are: A, 45. B, 12. C, 41. D, 53. E, 43.",
+      "stem": [
+        "176",
+        "88",
+        "100",
+        "50",
+        "62",
+        "31"
+      ]
+    },
+    {
+      "battery": "quant",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "29"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "36"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "38"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Add 4, then subtract 3, and repeat. The next number is 36.",
+      "id": "7S-40",
+      "kind": "series",
+      "number": 40,
+      "picture": null,
+      "prompt": "Which number comes next?",
+      "skill": "NS",
+      "spoken": "29, 33, 30, 34, 31, 35, 32, what comes next? The choices are: A, 35. B, 31. C, 29. D, 36. E, 38.",
+      "stem": [
+        "29",
+        "33",
+        "30",
+        "34",
+        "31",
+        "35",
+        "32"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top row: the picture changes into a square. Do the same to the bottom picture (lightly shaded pentagon).",
+      "id": "7S-41",
+      "kind": "picture",
+      "number": 41,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 121.52 L98.48 131.48 L87.86 131.94 L96.18 138.56 L93.34 148.80 L102.20 142.93 L111.06 148.80 L108.22 138.56 L116.54 131.94 L105.92 131.48 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M169.53 149.27 L194.87 149.27 L194.87 123.93 L169.53 123.93 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 187.52 L87.86 197.94 L93.34 214.80 L111.06 214.80 L116.54 197.94 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M256.51 175.29 L279.89 175.29 L279.89 151.91 L256.51 151.91 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M320.51 175.29 L343.89 175.29 L343.89 151.91 L320.51 151.91 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M396.20 149.68 L382.28 163.60 L396.20 177.52 L410.12 163.60 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M460.20 149.68 L446.28 173.90 L474.12 173.90 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M524.20 149.68 L510.96 159.30 L516.02 174.86 L532.38 174.86 L537.44 159.30 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Top row: the picture turns a quarter turn to the left. Do the same to the bottom picture (lightly shaded L-shape).",
+      "id": "7S-42",
+      "kind": "picture",
+      "number": 42,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M91.34 151.68 L94.96 151.68 L94.96 134.79 L115.47 128.16 L94.96 121.52 L91.34 121.52 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M197.28 147.46 L197.28 143.84 L180.39 143.84 L173.76 123.33 L167.12 143.84 L167.12 147.46 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M93.91 217.68 L110.49 217.68 L110.49 209.24 L102.35 209.24 L102.35 187.52 L93.91 187.52 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M282.12 171.26 L282.12 155.94 L274.32 155.94 L274.32 163.46 L254.28 163.46 L254.28 171.26 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M339.86 149.68 L324.54 149.68 L324.54 157.48 L332.06 157.48 L332.06 177.52 L339.86 177.52 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M388.54 177.52 L403.86 177.52 L403.86 169.72 L396.34 169.72 L396.34 149.68 L388.54 149.68 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M467.86 177.52 L452.54 177.52 L452.54 169.72 L460.06 169.72 L460.06 149.68 L467.86 149.68 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M538.12 171.26 L538.12 155.94 L530.32 155.94 L530.32 163.46 L510.28 163.46 L510.28 171.26 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top row: the picture flips top-to-bottom, like its reflection in water. Do the same to the bottom picture (solid dark flag standing upright, flag pointing right).",
+      "id": "7S-43",
+      "kind": "picture",
+      "number": 43,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M93.91 151.68 L110.49 151.68 L110.49 143.24 L102.35 143.24 L102.35 121.52 L93.91 121.52 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M173.91 121.52 L190.49 121.52 L190.49 129.96 L182.35 129.96 L182.35 151.68 L173.91 151.68 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M91.34 217.68 L94.96 217.68 L94.96 200.79 L115.47 194.16 L94.96 187.52 L91.34 187.52 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M282.12 153.58 L282.12 156.92 L266.53 156.92 L260.40 175.85 L254.28 156.92 L254.28 153.58 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M342.22 177.52 L338.88 177.52 L338.88 161.93 L319.95 155.80 L338.88 149.68 L342.22 149.68 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M382.28 173.62 L382.28 170.28 L397.87 170.28 L404.00 151.35 L410.12 170.28 L410.12 173.62 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M450.18 149.68 L453.52 149.68 L453.52 165.27 L472.45 171.40 L453.52 177.52 L450.18 177.52 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M514.18 177.52 L517.52 177.52 L517.52 161.93 L536.45 155.80 L517.52 149.68 L514.18 149.68 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Top row: the picture becomes two of the same shape. Do the same to the bottom picture (solid dark square).",
+      "id": "7S-44",
+      "kind": "picture",
+      "number": 44,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 121.52 L98.48 131.48 L87.86 131.94 L96.18 138.56 L93.34 148.80 L102.20 142.93 L111.06 148.80 L108.22 138.56 L116.54 131.94 L105.92 131.48 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M171.28 128.76 L169.34 133.94 L163.82 134.18 L168.15 137.62 L166.67 142.94 L171.28 139.89 L175.89 142.94 L174.41 137.62 L178.74 134.18 L173.22 133.94 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M193.12 128.76 L191.18 133.94 L185.66 134.18 L189.99 137.62 L188.51 142.94 L193.12 139.89 L197.73 142.94 L196.25 137.62 L200.58 134.18 L195.06 133.94 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M89.53 215.27 L114.87 215.27 L114.87 189.93 L89.53 189.93 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M256.51 175.29 L279.89 175.29 L279.89 151.91 L256.51 151.91 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M322.12 156.36 L320.33 161.14 L315.24 161.36 L319.23 164.54 L317.87 169.46 L322.12 166.64 L326.37 169.46 L325.01 164.54 L329.00 161.36 L323.91 161.14 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M342.28 156.36 L340.49 161.14 L335.40 161.36 L339.39 164.54 L338.03 169.46 L342.28 166.64 L346.53 169.46 L345.17 164.54 L349.16 161.36 L344.07 161.14 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M386.12 156.36 L378.88 168.96 L393.36 168.96 Z\" fill=\"none\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M406.28 156.36 L399.04 168.96 L413.52 168.96 Z\" fill=\"none\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M444.04 169.68 L456.20 169.68 L456.20 157.52 L444.04 157.52 Z\" fill=\"none\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M464.20 169.68 L476.36 169.68 L476.36 157.52 L464.20 157.52 Z\" fill=\"none\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M508.04 169.68 L520.20 169.68 L520.20 157.52 L508.04 157.52 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M528.20 169.68 L540.36 169.68 L540.36 157.52 L528.20 157.52 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Top row: the picture becomes three of the same shape and becomes white (outline only). Do the same to the bottom picture (solid dark star).",
+      "id": "7S-45",
+      "kind": "picture",
+      "number": 45,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 121.52 L87.86 131.94 L93.34 148.80 L111.06 148.80 L116.54 131.94 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M182.20 118.44 L175.32 123.44 L177.95 131.54 L186.45 131.54 L189.08 123.44 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M171.28 139.76 L164.40 144.76 L167.03 152.86 L175.53 152.86 L178.16 144.76 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M193.12 139.76 L186.24 144.76 L188.87 152.86 L197.37 152.86 L200.00 144.76 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 187.52 L98.48 197.48 L87.86 197.94 L96.18 204.56 L93.34 214.80 L102.20 208.93 L111.06 214.80 L108.22 204.56 L116.54 197.94 L105.92 197.48 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M268.20 146.84 L266.55 151.25 L261.85 151.46 L265.53 154.39 L264.27 158.93 L268.20 156.33 L272.13 158.93 L270.87 154.39 L274.55 151.46 L269.85 151.25 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M258.12 166.52 L256.47 170.93 L251.77 171.14 L255.45 174.07 L254.19 178.61 L258.12 176.01 L262.05 178.61 L260.79 174.07 L264.47 171.14 L259.77 170.93 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M278.28 166.52 L276.63 170.93 L271.93 171.14 L275.61 174.07 L274.35 178.61 L278.28 176.01 L282.21 178.61 L280.95 174.07 L284.63 171.14 L279.93 170.93 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M332.20 149.68 L328.76 158.87 L318.96 159.30 L326.64 165.41 L324.02 174.86 L332.20 169.45 L340.38 174.86 L337.76 165.41 L345.44 159.30 L335.64 158.87 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M396.20 146.84 L394.55 151.25 L389.85 151.46 L393.53 154.39 L392.27 158.93 L396.20 156.33 L400.13 158.93 L398.87 154.39 L402.55 151.46 L397.85 151.25 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M386.12 166.52 L384.47 170.93 L379.77 171.14 L383.45 174.07 L382.19 178.61 L386.12 176.01 L390.05 178.61 L388.79 174.07 L392.47 171.14 L387.77 170.93 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M406.28 166.52 L404.63 170.93 L399.93 171.14 L403.61 174.07 L402.35 178.61 L406.28 176.01 L410.21 178.61 L408.95 174.07 L412.63 171.14 L407.93 170.93 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M454.59 159.13 L465.81 159.13 L465.81 147.91 L454.59 147.91 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M444.51 178.81 L455.73 178.81 L455.73 167.59 L444.51 167.59 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M464.67 178.81 L475.89 178.81 L475.89 167.59 L464.67 167.59 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M524.20 146.84 L517.85 151.46 L520.27 158.93 L528.13 158.93 L530.55 151.46 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M514.12 166.52 L507.77 171.14 L510.19 178.61 L518.05 178.61 L520.47 171.14 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M534.28 166.52 L527.93 171.14 L530.35 178.61 L538.21 178.61 L540.63 171.14 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top row: the picture turns a quarter turn to the left and becomes solid dark. Do the same to the bottom picture (white (outline) arrow pointing right).",
+      "id": "7S-46",
+      "kind": "picture",
+      "number": 46,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M93.91 151.68 L110.49 151.68 L110.49 143.24 L102.35 143.24 L102.35 121.52 L93.91 121.52 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M197.28 144.89 L197.28 128.31 L188.84 128.31 L188.84 136.45 L167.12 136.45 L167.12 144.89 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M87.12 198.38 L87.12 206.82 L103.41 206.82 L103.41 214.06 L117.28 202.60 L103.41 191.14 L103.41 198.38 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M282.12 167.50 L282.12 159.70 L267.09 159.70 L267.09 153.02 L254.28 163.60 L267.09 174.18 L267.09 167.50 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M328.30 177.52 L336.10 177.52 L336.10 162.49 L342.78 162.49 L332.20 149.68 L321.62 162.49 L328.30 162.49 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M382.28 159.70 L382.28 167.50 L397.31 167.50 L397.31 174.18 L410.12 163.60 L397.31 153.02 L397.31 159.70 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M456.30 177.52 L464.10 177.52 L464.10 162.49 L470.78 162.49 L460.20 149.68 L449.62 162.49 L456.30 162.49 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M528.10 149.68 L520.30 149.68 L520.30 164.71 L513.62 164.71 L524.20 177.52 L534.78 164.71 L528.10 164.71 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            240.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            304.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            368.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            432.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            496.2,
+            135.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Top row: the picture gets smaller and becomes solid dark. Do the same to the bottom picture (large lightly shaded triangle).",
+      "id": "7S-47",
+      "kind": "picture",
+      "number": 47,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          65.5,
+          99.9,
+          153.4,
+          139.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"67.5 101.9 484.2 135.4\"><rect x=\"73.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M84.73 154.07 L119.67 154.07 L119.67 119.13 L84.73 119.13 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"136.60\" x2=\"146.70\" y2=\"136.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 136.60 L144.60 133.10 L144.60 140.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"107.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M173.46 145.34 L190.94 145.34 L190.94 127.86 L173.46 127.86 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"73.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M102.20 181.80 L81.40 217.99 L123.00 217.99 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><line x1=\"134.20\" y1=\"202.60\" x2=\"146.70\" y2=\"202.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M150.20 202.60 L144.60 199.10 L144.60 206.10 Z\" fill=\"#55596A\"/><rect x=\"153.20\" y=\"173.60\" width=\"58.00\" height=\"58.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><text x=\"182.20\" y=\"210.14\" font-family=\"Helvetica\" font-size=\"22.04\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7A5C9E\">?</text><rect x=\"68.20\" y=\"102.60\" width=\"148.00\" height=\"134.00\" rx=\"6.00\" fill=\"none\" stroke=\"#1F2A44\" stroke-width=\"1.40\"/><rect x=\"241.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M268.20 154.00 L258.60 170.70 L277.80 170.70 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"305.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M332.20 144.40 L313.00 177.81 L351.40 177.81 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"369.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M396.20 154.00 L387.07 160.63 L390.56 171.37 L401.84 171.37 L405.33 160.63 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"433.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M452.14 171.66 L468.26 171.66 L468.26 155.54 L452.14 155.54 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"497.20\" y=\"136.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M516.14 171.66 L532.26 171.66 L532.26 155.54 L516.14 155.54 Z\" fill=\"none\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Make the same change. Which picture goes where the ? is?",
+      "skill": "FM",
+      "spoken": "Make the same change. Which picture goes where the ? is?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The paper is folded right half over to the left, so it is 2 layers thick. The hole goes through all 2 layers, so you see 2 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-48",
+      "kind": "picture",
+      "number": 48,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"101.20\" y1=\"163.60\" x2=\"101.20\" y2=\"107.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M119.12 128.88 C101.76 141.03 101.76 141.03 84.40 128.88\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M84.40 128.88 L87.48 134.38 L90.62 129.89 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M157.20 163.60 L185.20 163.60 L185.20 107.60 L157.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"171.20\" cy=\"152.40\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"104.20\" y1=\"251.60\" x2=\"104.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"88.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"119.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"125.90\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"188.20\" y1=\"251.60\" x2=\"188.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"172.70\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"203.70\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"272.20\" y1=\"251.60\" x2=\"272.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"256.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"287.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"356.20\" y1=\"251.60\" x2=\"356.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"340.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"440.20\" y1=\"251.60\" x2=\"440.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"424.70\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"424.70\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The paper is folded top half down, so it is 2 layers thick. Each hole goes through all 2 layers, so you see 4 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-49",
+      "kind": "picture",
+      "number": 49,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"135.60\" x2=\"129.20\" y2=\"135.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M94.48 116.56 C107.02 134.48 107.02 134.48 94.48 152.40\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M94.48 152.40 L99.98 149.32 L95.49 146.18 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M157.20 135.60 L157.20 163.60 L213.20 163.60 L213.20 135.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"168.40\" cy=\"146.80\" r=\"2.80\" fill=\"#1F2A44\"/><circle cx=\"188.00\" cy=\"149.60\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"220.60\" x2=\"135.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"85.60\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"107.30\" cy=\"236.10\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"157.20\" y1=\"220.60\" x2=\"219.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"169.60\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"169.60\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"191.30\" cy=\"236.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"191.30\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"241.20\" y1=\"220.60\" x2=\"303.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"253.60\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"253.60\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"275.30\" cy=\"236.10\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"325.20\" y1=\"220.60\" x2=\"387.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"337.60\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"337.60\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"359.30\" cy=\"236.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"359.30\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"377.90\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"409.20\" y1=\"220.60\" x2=\"471.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"437.10\" cy=\"236.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"437.10\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"458.80\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"458.80\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The paper is folded top-left corner down to the bottom-right corner, so it is 2 layers thick. Each hole goes through all 2 layers, so you see 4 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-50",
+      "kind": "picture",
+      "number": 50,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"163.60\" x2=\"129.20\" y2=\"107.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M83.28 117.68 C111.45 122.16 111.45 122.16 116.88 150.16\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M116.88 150.16 L118.49 144.07 L113.11 145.11 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M157.20 163.60 L213.20 163.60 L213.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"204.80\" cy=\"155.20\" r=\"2.80\" fill=\"#1F2A44\"/><circle cx=\"204.80\" cy=\"127.20\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"251.60\" x2=\"135.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"94.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"125.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"125.90\" cy=\"211.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"157.20\" y1=\"251.60\" x2=\"219.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"166.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"197.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"209.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"241.20\" y1=\"251.60\" x2=\"303.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"250.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"281.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"293.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"293.90\" cy=\"211.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"325.20\" y1=\"251.60\" x2=\"387.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"377.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"377.90\" cy=\"211.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"409.20\" y1=\"251.60\" x2=\"471.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"418.50\" cy=\"229.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"418.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"430.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"461.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The paper is folded right half over to the left, so it is 2 layers thick. Each hole goes through all 2 layers, so you see 4 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-51",
+      "kind": "picture",
+      "number": 51,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"101.20\" y1=\"163.60\" x2=\"101.20\" y2=\"107.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M119.12 128.88 C101.76 141.03 101.76 141.03 84.40 128.88\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M84.40 128.88 L87.48 134.38 L90.62 129.89 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M157.20 163.60 L185.20 163.60 L185.20 107.60 L157.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"165.60\" cy=\"155.20\" r=\"2.80\" fill=\"#1F2A44\"/><circle cx=\"165.60\" cy=\"121.60\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"104.20\" y1=\"251.60\" x2=\"104.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"82.50\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"82.50\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"125.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"125.90\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"188.20\" y1=\"251.60\" x2=\"188.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"166.50\" cy=\"226.80\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"166.50\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"209.90\" cy=\"226.80\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"209.90\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"272.20\" y1=\"251.60\" x2=\"272.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"260.26\" cy=\"232.53\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"260.26\" cy=\"212.08\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"284.13\" cy=\"232.53\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"284.13\" cy=\"212.08\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"356.20\" y1=\"251.60\" x2=\"356.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"334.50\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"334.50\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"377.90\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"440.20\" y1=\"251.60\" x2=\"440.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"418.50\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"418.50\" cy=\"205.10\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The paper is folded left half over to the right, so it is 2 layers thick. Each hole goes through all 2 layers, so you see 4 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-52",
+      "kind": "picture",
+      "number": 52,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"101.20\" y1=\"163.60\" x2=\"101.20\" y2=\"107.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M83.28 128.88 C100.64 116.73 100.64 116.73 118.00 128.88\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M118.00 128.88 L114.92 123.38 L111.78 127.87 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M185.20 163.60 L213.20 163.60 L213.20 107.60 L185.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"193.60\" cy=\"132.80\" r=\"2.80\" fill=\"#1F2A44\"/><circle cx=\"196.40\" cy=\"116.00\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"104.20\" y1=\"251.60\" x2=\"104.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"113.50\" cy=\"217.50\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"116.60\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"188.20\" y1=\"251.60\" x2=\"188.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"175.80\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"178.90\" cy=\"223.70\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"197.50\" cy=\"223.70\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"200.60\" cy=\"242.30\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"272.20\" y1=\"251.60\" x2=\"272.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"259.80\" cy=\"214.40\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"262.90\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"281.50\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"284.60\" cy=\"214.40\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"356.20\" y1=\"251.60\" x2=\"356.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"343.80\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"346.90\" cy=\"217.50\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"365.50\" cy=\"217.50\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"368.60\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"440.20\" y1=\"251.60\" x2=\"440.20\" y2=\"189.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"427.80\" cy=\"198.90\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"430.90\" cy=\"217.50\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"449.50\" cy=\"217.50\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            156.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            240.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            324.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            408.2,
+            188.6,
+            64,
+            64
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The paper is folded top half down, so it is 2 layers thick. Each hole goes through all 2 layers, so you see 4 holes when it is opened, each one a mirror image across the fold line.",
+      "id": "7S-53",
+      "kind": "picture",
+      "number": 53,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          67.7,
+          102.1,
+          151,
+          67
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"69.7 104.1 402.1 148.1\"><path d=\"M73.20 163.60 L129.20 163.60 L129.20 107.60 L73.20 107.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"135.60\" x2=\"129.20\" y2=\"135.60\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.80\" stroke-dasharray=\"5 2.5\"/><path d=\"M94.48 116.56 C107.02 134.48 107.02 134.48 94.48 152.40\" fill=\"none\" stroke=\"#E2653F\" stroke-width=\"1.30\"/><path d=\"M94.48 152.40 L99.98 149.32 L95.49 146.18 Z\" fill=\"#E2653F\"/><rect x=\"70.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><line x1=\"137.20\" y1=\"135.60\" x2=\"149.70\" y2=\"135.60\" fill=\"none\" stroke=\"#55596A\" stroke-width=\"1.10\"/><path d=\"M153.20 135.60 L147.60 132.10 L147.60 139.10 Z\" fill=\"#55596A\"/><path d=\"M157.20 135.60 L157.20 163.60 L213.20 163.60 L213.20 135.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><circle cx=\"174.00\" cy=\"152.40\" r=\"2.80\" fill=\"#1F2A44\"/><circle cx=\"185.20\" cy=\"146.80\" r=\"2.80\" fill=\"#1F2A44\"/><rect x=\"154.20\" y=\"104.60\" width=\"62.00\" height=\"62.00\" fill=\"none\" stroke=\"#E3E7F0\" stroke-width=\"1.00\"/><text x=\"225.20\" y=\"138.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">Hole punched. Which shows the paper opened up?</text><path d=\"M73.20 251.60 L135.20 251.60 L135.20 189.60 L73.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"73.20\" y1=\"220.60\" x2=\"135.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"91.80\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"91.80\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"104.20\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M157.20 251.60 L219.20 251.60 L219.20 189.60 L157.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"157.20\" y1=\"220.60\" x2=\"219.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"175.80\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"188.20\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M241.20 251.60 L303.20 251.60 L303.20 189.60 L241.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"241.20\" y1=\"220.60\" x2=\"303.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"272.20\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"272.20\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"284.60\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"284.60\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M325.20 251.60 L387.20 251.60 L387.20 189.60 L325.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"325.20\" y1=\"220.60\" x2=\"387.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"343.80\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"356.20\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"368.60\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><path d=\"M409.20 251.60 L471.20 251.60 L471.20 189.60 L409.20 189.60 Z\" fill=\"#FFFFFF\" stroke=\"#1F2A44\" stroke-width=\"1.30\"/><line x1=\"409.20\" y1=\"220.60\" x2=\"471.20\" y2=\"220.60\" fill=\"none\" stroke=\"#B9C1D6\" stroke-width=\"0.70\" stroke-dasharray=\"2 2\"/><circle cx=\"427.80\" cy=\"239.20\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"427.80\" cy=\"202.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"440.20\" cy=\"233.00\" r=\"3.10\" fill=\"#1F2A44\"/><circle cx=\"440.20\" cy=\"208.20\" r=\"3.10\" fill=\"#1F2A44\"/></svg>"
+      },
+      "prompt": "Which shows the paper when it is opened up?",
+      "skill": "PF",
+      "spoken": "Which shows the paper when it is opened up?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "All three show hexagons (6-sided shapes). In this group the number, size and shading change, but the shape stays the same. Only the answer is one of them.",
+      "id": "7S-54",
+      "kind": "picture",
+      "number": 54,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 125.00 L91.89 129.80 L91.89 139.40 L100.20 144.20 L108.51 139.40 L108.51 129.80 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M162.20 115.40 L145.57 125.00 L145.57 144.20 L162.20 153.80 L178.83 144.20 L178.83 125.00 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M214.12 127.36 L207.85 130.98 L207.85 138.22 L214.12 141.84 L220.39 138.22 L220.39 130.98 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M234.28 127.36 L228.01 130.98 L228.01 138.22 L234.28 141.84 L240.55 138.22 L240.55 130.98 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 200.68 L88.14 207.64 L88.14 221.56 L100.20 228.52 L112.26 221.56 L112.26 207.64 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M187.80 214.60 L187.75 213.66 L187.62 212.73 L187.39 211.81 L187.07 210.93 L186.67 210.07 L186.18 209.27 L185.62 208.51 L184.99 207.81 L184.29 207.18 L183.53 206.62 L182.73 206.13 L181.87 205.73 L180.99 205.41 L180.07 205.18 L179.14 205.05 L178.20 205.00 L177.26 205.05 L176.33 205.18 L175.41 205.41 L174.53 205.73 L173.67 206.13 L172.87 206.62 L172.11 207.18 L171.41 207.81 L170.78 208.51 L170.22 209.27 L169.73 210.07 L169.33 210.93 L169.01 211.81 L168.78 212.73 L168.65 213.66 L168.60 214.60 L168.65 215.54 L168.78 216.47 L169.01 217.39 L169.33 218.27 L169.73 219.13 L170.22 219.93 L170.78 220.69 L171.41 221.39 L172.11 222.02 L172.87 222.58 L173.67 223.07 L174.53 223.47 L175.41 223.79 L176.33 224.02 L177.26 224.15 L178.20 224.20 L179.14 224.15 L180.07 224.02 L180.99 223.79 L181.87 223.47 L182.73 223.07 L183.53 222.58 L184.29 222.02 L184.99 221.39 L185.62 220.69 L186.18 219.93 L186.67 219.13 L187.07 218.27 L187.39 217.39 L187.62 216.47 L187.75 215.54 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M241.93 218.79 L250.31 218.79 L250.31 210.41 L241.93 210.41 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M262.09 218.79 L270.47 218.79 L270.47 210.41 L262.09 210.41 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M334.20 195.40 L315.00 228.81 L353.40 228.81 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M402.12 209.61 L400.89 212.90 L397.37 213.06 L400.13 215.25 L399.19 218.64 L402.12 216.70 L405.05 218.64 L404.11 215.25 L406.87 213.06 L403.35 212.90 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M422.28 209.61 L421.05 212.90 L417.53 213.06 L420.29 215.25 L419.35 218.64 L422.28 216.70 L425.21 218.64 L424.27 215.25 L427.03 213.06 L423.51 212.90 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "All three are solid dark shapes. The shape and number do not matter.",
+      "id": "7S-55",
+      "kind": "picture",
+      "number": 55,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 125.00 L91.89 129.80 L91.89 139.40 L100.20 144.20 L108.51 139.40 L108.51 129.80 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M162.20 115.40 L157.46 128.08 L143.94 128.67 L154.53 137.09 L150.91 150.13 L162.20 142.66 L173.49 150.13 L169.87 137.09 L180.46 128.67 L166.94 128.08 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M214.12 127.36 L207.24 132.36 L209.87 140.46 L218.37 140.46 L221.00 132.36 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M234.28 127.36 L227.40 132.36 L230.03 140.46 L238.53 140.46 L241.16 132.36 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 195.40 L95.46 208.08 L81.94 208.67 L92.53 217.09 L88.91 230.13 L100.20 222.66 L111.49 230.13 L107.87 217.09 L118.46 208.67 L104.94 208.08 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M166.51 226.29 L189.89 226.29 L189.89 202.91 L166.51 202.91 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M244.51 226.29 L267.89 226.29 L267.89 202.91 L244.51 202.91 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M334.20 205.00 L325.89 209.80 L325.89 219.40 L334.20 224.20 L342.51 219.40 L342.51 209.80 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M402.12 207.36 L394.88 214.60 L402.12 221.84 L409.36 214.60 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M422.28 207.36 L415.04 214.60 L422.28 221.84 L429.52 214.60 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Every picture has exactly 3 shapes.",
+      "id": "7S-56",
+      "kind": "picture",
+      "number": 56,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 117.84 L93.85 122.46 L96.27 129.93 L104.13 129.93 L106.55 122.46 Z\" fill=\"none\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M90.12 137.52 L83.77 142.14 L86.19 149.61 L94.05 149.61 L96.47 142.14 Z\" fill=\"none\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 137.52 L103.93 142.14 L106.35 149.61 L114.21 149.61 L116.63 142.14 Z\" fill=\"none\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M168.88 124.52 L168.85 123.87 L168.75 123.22 L168.59 122.58 L168.37 121.96 L168.09 121.37 L167.76 120.81 L167.36 120.28 L166.92 119.80 L166.44 119.36 L165.91 118.96 L165.35 118.63 L164.76 118.35 L164.14 118.13 L163.50 117.97 L162.85 117.87 L162.20 117.84 L161.55 117.87 L160.90 117.97 L160.26 118.13 L159.64 118.35 L159.05 118.63 L158.49 118.96 L157.96 119.36 L157.48 119.80 L157.04 120.28 L156.64 120.81 L156.31 121.37 L156.03 121.96 L155.81 122.58 L155.65 123.22 L155.55 123.87 L155.52 124.52 L155.55 125.17 L155.65 125.82 L155.81 126.46 L156.03 127.08 L156.31 127.67 L156.64 128.23 L157.04 128.76 L157.48 129.24 L157.96 129.68 L158.49 130.08 L159.05 130.41 L159.64 130.69 L160.26 130.91 L160.90 131.07 L161.55 131.17 L162.20 131.20 L162.85 131.17 L163.50 131.07 L164.14 130.91 L164.76 130.69 L165.35 130.41 L165.91 130.08 L166.44 129.68 L166.92 129.24 L167.36 128.76 L167.76 128.23 L168.09 127.67 L168.37 127.08 L168.59 126.46 L168.75 125.82 L168.85 125.17 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M158.80 144.20 L158.77 143.55 L158.67 142.90 L158.51 142.26 L158.29 141.64 L158.01 141.05 L157.68 140.49 L157.28 139.96 L156.84 139.48 L156.36 139.04 L155.83 138.64 L155.27 138.31 L154.68 138.03 L154.06 137.81 L153.42 137.65 L152.77 137.55 L152.12 137.52 L151.47 137.55 L150.82 137.65 L150.18 137.81 L149.56 138.03 L148.97 138.31 L148.41 138.64 L147.88 139.04 L147.40 139.48 L146.96 139.96 L146.56 140.49 L146.23 141.05 L145.95 141.64 L145.73 142.26 L145.57 142.90 L145.47 143.55 L145.44 144.20 L145.47 144.85 L145.57 145.50 L145.73 146.14 L145.95 146.76 L146.23 147.35 L146.56 147.91 L146.96 148.44 L147.40 148.92 L147.88 149.36 L148.41 149.76 L148.97 150.09 L149.56 150.37 L150.18 150.59 L150.82 150.75 L151.47 150.85 L152.12 150.88 L152.77 150.85 L153.42 150.75 L154.06 150.59 L154.68 150.37 L155.27 150.09 L155.83 149.76 L156.36 149.36 L156.84 148.92 L157.28 148.44 L157.68 147.91 L158.01 147.35 L158.29 146.76 L158.51 146.14 L158.67 145.50 L158.77 144.85 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M178.96 144.20 L178.93 143.55 L178.83 142.90 L178.67 142.26 L178.45 141.64 L178.17 141.05 L177.84 140.49 L177.44 139.96 L177.00 139.48 L176.52 139.04 L175.99 138.64 L175.43 138.31 L174.84 138.03 L174.22 137.81 L173.58 137.65 L172.93 137.55 L172.28 137.52 L171.63 137.55 L170.98 137.65 L170.34 137.81 L169.72 138.03 L169.13 138.31 L168.57 138.64 L168.04 139.04 L167.56 139.48 L167.12 139.96 L166.72 140.49 L166.39 141.05 L166.11 141.64 L165.89 142.26 L165.73 142.90 L165.63 143.55 L165.60 144.20 L165.63 144.85 L165.73 145.50 L165.89 146.14 L166.11 146.76 L166.39 147.35 L166.72 147.91 L167.12 148.44 L167.56 148.92 L168.04 149.36 L168.57 149.76 L169.13 150.09 L169.72 150.37 L170.34 150.59 L170.98 150.75 L171.63 150.85 L172.28 150.88 L172.93 150.85 L173.58 150.75 L174.22 150.59 L174.84 150.37 L175.43 150.09 L175.99 149.76 L176.52 149.36 L177.00 148.92 L177.44 148.44 L177.84 147.91 L178.17 147.35 L178.45 146.76 L178.67 146.14 L178.83 145.50 L178.93 144.85 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M224.20 117.84 L217.52 124.52 L224.20 131.20 L230.88 124.52 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M214.12 137.52 L207.44 144.20 L214.12 150.88 L220.80 144.20 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M234.28 137.52 L227.60 144.20 L234.28 150.88 L240.96 144.20 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M90.12 198.12 L83.72 209.26 L96.52 209.26 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 198.12 L103.88 209.26 L116.68 209.26 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M90.12 218.28 L83.72 229.42 L96.52 229.42 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 218.28 L103.88 229.42 L116.68 229.42 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M178.20 200.68 L174.76 209.87 L164.96 210.30 L172.64 216.41 L170.02 225.86 L178.20 220.45 L186.38 225.86 L183.76 216.41 L191.44 210.30 L181.64 209.87 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M244.51 226.29 L267.89 226.29 L267.89 202.91 L244.51 202.91 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M334.20 197.84 L327.52 209.46 L340.88 209.46 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M324.12 217.52 L317.44 229.14 L330.80 229.14 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M344.28 217.52 L337.60 229.14 L350.96 229.14 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M412.20 200.68 L398.96 210.30 L404.02 225.86 L420.38 225.86 L425.44 210.30 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "All three are flags turned the same way. Only the answer is turned that way too.",
+      "id": "7S-57",
+      "kind": "picture",
+      "number": 57,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M93.29 144.20 L95.59 144.20 L95.59 133.45 L108.65 129.22 L95.59 125.00 L93.29 125.00 Z\" fill=\"none\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M148.38 153.80 L152.98 153.80 L152.98 132.30 L179.10 123.85 L152.98 115.40 L148.38 115.40 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M214.18 148.52 L217.52 148.52 L217.52 132.93 L236.45 126.80 L217.52 120.68 L214.18 120.68 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M81.00 200.78 L81.00 205.38 L102.50 205.38 L110.95 231.50 L119.40 205.38 L119.40 200.78 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M164.38 233.80 L168.98 233.80 L168.98 212.30 L195.10 203.85 L168.98 195.40 L164.38 195.40 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M245.64 233.80 L266.76 233.80 L266.76 223.05 L256.39 223.05 L256.39 195.40 L245.64 195.40 Z\" fill=\"#8C3E27\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M348.12 204.58 L348.12 207.92 L332.53 207.92 L326.40 226.85 L320.28 207.92 L320.28 204.58 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M422.22 200.68 L418.88 200.68 L418.88 216.27 L399.95 222.40 L418.88 228.52 L422.22 228.52 Z\" fill=\"#E88668\" stroke=\"#8C3E27\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "All three are WHITE (OUTLINE ONLY) TRIANGLES. The answer must be both the same shape and the same shading.",
+      "id": "7S-58",
+      "kind": "picture",
+      "number": 58,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M90.12 127.36 L82.88 139.96 L97.36 139.96 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 127.36 L103.04 139.96 L117.52 139.96 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M162.20 125.00 L152.60 141.70 L171.80 141.70 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M224.20 115.40 L205.00 148.81 L243.40 148.81 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 199.91 L96.21 202.22 L96.21 206.82 L100.20 209.13 L104.19 206.82 L104.19 202.22 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M90.12 219.59 L86.13 221.90 L86.13 226.50 L90.12 228.81 L94.11 226.50 L94.11 221.90 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 219.59 L106.29 221.90 L106.29 226.50 L110.28 228.81 L114.27 226.50 L114.27 221.90 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M168.12 209.61 L163.13 218.29 L173.11 218.29 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M188.28 209.61 L183.29 218.29 L193.27 218.29 Z\" fill=\"#131A2A\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M270.12 214.60 L270.05 213.24 L269.85 211.88 L269.52 210.56 L269.06 209.27 L268.48 208.04 L267.77 206.87 L266.96 205.77 L266.04 204.76 L265.03 203.84 L263.93 203.03 L262.76 202.32 L261.53 201.74 L260.24 201.28 L258.92 200.95 L257.56 200.75 L256.20 200.68 L254.84 200.75 L253.48 200.95 L252.16 201.28 L250.87 201.74 L249.64 202.32 L248.47 203.03 L247.37 203.84 L246.36 204.76 L245.44 205.77 L244.63 206.87 L243.92 208.04 L243.34 209.27 L242.88 210.56 L242.55 211.88 L242.35 213.24 L242.28 214.60 L242.35 215.96 L242.55 217.32 L242.88 218.64 L243.34 219.93 L243.92 221.16 L244.63 222.33 L245.44 223.43 L246.36 224.44 L247.37 225.36 L248.47 226.17 L249.64 226.88 L250.87 227.46 L252.16 227.92 L253.48 228.25 L254.84 228.45 L256.20 228.52 L257.56 228.45 L258.92 228.25 L260.24 227.92 L261.53 227.46 L262.76 226.88 L263.93 226.17 L265.03 225.36 L266.04 224.44 L266.96 223.43 L267.77 222.33 L268.48 221.16 L269.06 219.93 L269.52 218.64 L269.85 217.32 L270.05 215.96 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M334.20 200.68 L320.28 224.90 L348.12 224.90 Z\" fill=\"none\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M412.20 200.68 L398.28 224.90 L426.12 224.90 Z\" fill=\"#9BA0AB\" stroke=\"#131A2A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Every picture has exactly 4 LIGHTLY SHADED shapes. The answer must have 4 shapes and that shading.",
+      "id": "7S-59",
+      "kind": "picture",
+      "number": 59,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M90.12 118.12 L88.54 122.34 L84.03 122.54 L87.56 125.35 L86.36 129.70 L90.12 127.21 L93.88 129.70 L92.68 125.35 L96.21 122.54 L91.70 122.34 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 118.12 L108.70 122.34 L104.19 122.54 L107.72 125.35 L106.52 129.70 L110.28 127.21 L114.04 129.70 L112.84 125.35 L116.37 122.54 L111.86 122.34 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M90.12 138.28 L88.54 142.50 L84.03 142.70 L87.56 145.51 L86.36 149.86 L90.12 147.37 L93.88 149.86 L92.68 145.51 L96.21 142.70 L91.70 142.50 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 138.28 L108.70 142.50 L104.19 142.70 L107.72 145.51 L106.52 149.86 L110.28 147.37 L114.04 149.86 L112.84 145.51 L116.37 142.70 L111.86 142.50 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M158.52 124.52 L158.49 123.89 L158.40 123.27 L158.25 122.66 L158.04 122.07 L157.77 121.50 L157.44 120.96 L157.07 120.46 L156.65 119.99 L156.18 119.57 L155.68 119.20 L155.14 118.87 L154.57 118.60 L153.98 118.39 L153.37 118.24 L152.75 118.15 L152.12 118.12 L151.49 118.15 L150.87 118.24 L150.26 118.39 L149.67 118.60 L149.10 118.87 L148.56 119.20 L148.06 119.57 L147.59 119.99 L147.17 120.46 L146.80 120.96 L146.47 121.50 L146.20 122.07 L145.99 122.66 L145.84 123.27 L145.75 123.89 L145.72 124.52 L145.75 125.15 L145.84 125.77 L145.99 126.38 L146.20 126.97 L146.47 127.54 L146.80 128.08 L147.17 128.58 L147.59 129.05 L148.06 129.47 L148.56 129.84 L149.10 130.17 L149.67 130.44 L150.26 130.65 L150.87 130.80 L151.49 130.89 L152.12 130.92 L152.75 130.89 L153.37 130.80 L153.98 130.65 L154.57 130.44 L155.14 130.17 L155.68 129.84 L156.18 129.47 L156.65 129.05 L157.07 128.58 L157.44 128.08 L157.77 127.54 L158.04 126.97 L158.25 126.38 L158.40 125.77 L158.49 125.15 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M178.68 124.52 L178.65 123.89 L178.56 123.27 L178.41 122.66 L178.20 122.07 L177.93 121.50 L177.60 120.96 L177.23 120.46 L176.81 119.99 L176.34 119.57 L175.84 119.20 L175.30 118.87 L174.73 118.60 L174.14 118.39 L173.53 118.24 L172.91 118.15 L172.28 118.12 L171.65 118.15 L171.03 118.24 L170.42 118.39 L169.83 118.60 L169.26 118.87 L168.72 119.20 L168.22 119.57 L167.75 119.99 L167.33 120.46 L166.96 120.96 L166.63 121.50 L166.36 122.07 L166.15 122.66 L166.00 123.27 L165.91 123.89 L165.88 124.52 L165.91 125.15 L166.00 125.77 L166.15 126.38 L166.36 126.97 L166.63 127.54 L166.96 128.08 L167.33 128.58 L167.75 129.05 L168.22 129.47 L168.72 129.84 L169.26 130.17 L169.83 130.44 L170.42 130.65 L171.03 130.80 L171.65 130.89 L172.28 130.92 L172.91 130.89 L173.53 130.80 L174.14 130.65 L174.73 130.44 L175.30 130.17 L175.84 129.84 L176.34 129.47 L176.81 129.05 L177.23 128.58 L177.60 128.08 L177.93 127.54 L178.20 126.97 L178.41 126.38 L178.56 125.77 L178.65 125.15 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M158.52 144.68 L158.49 144.05 L158.40 143.43 L158.25 142.82 L158.04 142.23 L157.77 141.66 L157.44 141.12 L157.07 140.62 L156.65 140.15 L156.18 139.73 L155.68 139.36 L155.14 139.03 L154.57 138.76 L153.98 138.55 L153.37 138.40 L152.75 138.31 L152.12 138.28 L151.49 138.31 L150.87 138.40 L150.26 138.55 L149.67 138.76 L149.10 139.03 L148.56 139.36 L148.06 139.73 L147.59 140.15 L147.17 140.62 L146.80 141.12 L146.47 141.66 L146.20 142.23 L145.99 142.82 L145.84 143.43 L145.75 144.05 L145.72 144.68 L145.75 145.31 L145.84 145.93 L145.99 146.54 L146.20 147.13 L146.47 147.70 L146.80 148.24 L147.17 148.74 L147.59 149.21 L148.06 149.63 L148.56 150.00 L149.10 150.33 L149.67 150.60 L150.26 150.81 L150.87 150.96 L151.49 151.05 L152.12 151.08 L152.75 151.05 L153.37 150.96 L153.98 150.81 L154.57 150.60 L155.14 150.33 L155.68 150.00 L156.18 149.63 L156.65 149.21 L157.07 148.74 L157.44 148.24 L157.77 147.70 L158.04 147.13 L158.25 146.54 L158.40 145.93 L158.49 145.31 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M178.68 144.68 L178.65 144.05 L178.56 143.43 L178.41 142.82 L178.20 142.23 L177.93 141.66 L177.60 141.12 L177.23 140.62 L176.81 140.15 L176.34 139.73 L175.84 139.36 L175.30 139.03 L174.73 138.76 L174.14 138.55 L173.53 138.40 L172.91 138.31 L172.28 138.28 L171.65 138.31 L171.03 138.40 L170.42 138.55 L169.83 138.76 L169.26 139.03 L168.72 139.36 L168.22 139.73 L167.75 140.15 L167.33 140.62 L166.96 141.12 L166.63 141.66 L166.36 142.23 L166.15 142.82 L166.00 143.43 L165.91 144.05 L165.88 144.68 L165.91 145.31 L166.00 145.93 L166.15 146.54 L166.36 147.13 L166.63 147.70 L166.96 148.24 L167.33 148.74 L167.75 149.21 L168.22 149.63 L168.72 150.00 L169.26 150.33 L169.83 150.60 L170.42 150.81 L171.03 150.96 L171.65 151.05 L172.28 151.08 L172.91 151.05 L173.53 150.96 L174.14 150.81 L174.73 150.60 L175.30 150.33 L175.84 150.00 L176.34 149.63 L176.81 149.21 L177.23 148.74 L177.60 148.24 L177.93 147.70 L178.20 147.13 L178.41 146.54 L178.56 145.93 L178.65 145.31 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M214.12 118.12 L208.03 122.54 L210.36 129.70 L217.88 129.70 L220.21 122.54 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M234.28 118.12 L228.19 122.54 L230.52 129.70 L238.04 129.70 L240.37 122.54 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M214.12 138.28 L208.03 142.70 L210.36 149.86 L217.88 149.86 L220.21 142.70 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M234.28 138.28 L228.19 142.70 L230.52 149.86 L238.04 149.86 L240.37 142.70 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 197.84 L93.52 204.52 L100.20 211.20 L106.88 204.52 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M90.12 217.52 L83.44 224.20 L90.12 230.88 L96.80 224.20 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M110.28 217.52 L103.60 224.20 L110.28 230.88 L116.96 224.20 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M168.12 198.12 L166.54 202.34 L162.03 202.54 L165.56 205.35 L164.36 209.70 L168.12 207.21 L171.88 209.70 L170.68 205.35 L174.21 202.54 L169.70 202.34 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M188.28 198.12 L186.70 202.34 L182.19 202.54 L185.72 205.35 L184.52 209.70 L188.28 207.21 L192.04 209.70 L190.84 205.35 L194.37 202.54 L189.86 202.34 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M168.12 218.28 L166.54 222.50 L162.03 222.70 L165.56 225.51 L164.36 229.86 L168.12 227.37 L171.88 229.86 L170.68 225.51 L174.21 222.70 L169.70 222.50 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M188.28 218.28 L186.70 222.50 L182.19 222.70 L185.72 225.51 L184.52 229.86 L188.28 227.37 L192.04 229.86 L190.84 225.51 L194.37 222.70 L189.86 222.50 Z\" fill=\"#1D585A\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M253.36 214.60 L253.32 213.89 L253.22 213.19 L253.05 212.50 L252.81 211.83 L252.50 211.19 L252.14 210.58 L251.72 210.01 L251.24 209.48 L250.71 209.00 L250.14 208.58 L249.53 208.22 L248.89 207.91 L248.22 207.67 L247.53 207.50 L246.83 207.40 L246.12 207.36 L245.41 207.40 L244.71 207.50 L244.02 207.67 L243.35 207.91 L242.71 208.22 L242.10 208.58 L241.53 209.00 L241.00 209.48 L240.52 210.01 L240.10 210.58 L239.74 211.19 L239.43 211.83 L239.19 212.50 L239.02 213.19 L238.92 213.89 L238.88 214.60 L238.92 215.31 L239.02 216.01 L239.19 216.70 L239.43 217.37 L239.74 218.01 L240.10 218.62 L240.52 219.19 L241.00 219.72 L241.53 220.20 L242.10 220.62 L242.71 220.98 L243.35 221.29 L244.02 221.53 L244.71 221.70 L245.41 221.80 L246.12 221.84 L246.83 221.80 L247.53 221.70 L248.22 221.53 L248.89 221.29 L249.53 220.98 L250.14 220.62 L250.71 220.20 L251.24 219.72 L251.72 219.19 L252.14 218.62 L252.50 218.01 L252.81 217.37 L253.05 216.70 L253.22 216.01 L253.32 215.31 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M273.52 214.60 L273.48 213.89 L273.38 213.19 L273.21 212.50 L272.97 211.83 L272.66 211.19 L272.30 210.58 L271.88 210.01 L271.40 209.48 L270.87 209.00 L270.30 208.58 L269.69 208.22 L269.05 207.91 L268.38 207.67 L267.69 207.50 L266.99 207.40 L266.28 207.36 L265.57 207.40 L264.87 207.50 L264.18 207.67 L263.51 207.91 L262.87 208.22 L262.26 208.58 L261.69 209.00 L261.16 209.48 L260.68 210.01 L260.26 210.58 L259.90 211.19 L259.59 211.83 L259.35 212.50 L259.18 213.19 L259.08 213.89 L259.04 214.60 L259.08 215.31 L259.18 216.01 L259.35 216.70 L259.59 217.37 L259.90 218.01 L260.26 218.62 L260.68 219.19 L261.16 219.72 L261.69 220.20 L262.26 220.62 L262.87 220.98 L263.51 221.29 L264.18 221.53 L264.87 221.70 L265.57 221.80 L266.28 221.84 L266.99 221.80 L267.69 221.70 L268.38 221.53 L269.05 221.29 L269.69 220.98 L270.30 220.62 L270.87 220.20 L271.40 219.72 L271.88 219.19 L272.30 218.62 L272.66 218.01 L272.97 217.37 L273.21 216.70 L273.38 216.01 L273.48 215.31 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M324.12 198.12 L317.72 204.52 L324.12 210.92 L330.52 204.52 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M344.28 198.12 L337.88 204.52 L344.28 210.92 L350.68 204.52 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M324.12 218.28 L317.72 224.68 L324.12 231.08 L330.52 224.68 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M344.28 218.28 L337.88 224.68 L344.28 231.08 L350.68 224.68 Z\" fill=\"none\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M402.12 198.12 L395.72 204.52 L402.12 210.92 L408.52 204.52 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M422.28 198.12 L415.88 204.52 L422.28 210.92 L428.68 204.52 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M402.12 218.28 L395.72 224.68 L402.12 231.08 L408.52 224.68 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><path d=\"M422.28 218.28 L415.88 224.68 L422.28 231.08 L428.68 224.68 Z\" fill=\"#72B3B5\" stroke=\"#1D585A\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            72.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            150.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            228.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            306.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            384.2,
+            186.6,
+            56,
+            56
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "All three are one LARGE, LIGHTLY SHADED shape. The answer must be large and have that shading.",
+      "id": "7S-60",
+      "kind": "picture",
+      "number": 60,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          64.7,
+          99.1,
+          195,
+          71
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"66.7 101.1 427.4 141.0\"><rect x=\"67.20\" y=\"101.60\" width=\"190.00\" height=\"66.00\" rx=\"6.00\" fill=\"#F3F5FA\" stroke=\"#C9D0E2\" stroke-width=\"1.00\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"73.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M119.40 134.60 L119.31 132.72 L119.03 130.85 L118.57 129.03 L117.94 127.25 L117.13 125.55 L116.16 123.93 L115.04 122.42 L113.78 121.02 L112.38 119.76 L110.87 118.64 L109.25 117.67 L107.55 116.86 L105.77 116.23 L103.95 115.77 L102.08 115.49 L100.20 115.40 L98.32 115.49 L96.45 115.77 L94.63 116.23 L92.85 116.86 L91.15 117.67 L89.53 118.64 L88.02 119.76 L86.62 121.02 L85.36 122.42 L84.24 123.93 L83.27 125.55 L82.46 127.25 L81.83 129.03 L81.37 130.85 L81.09 132.72 L81.00 134.60 L81.09 136.48 L81.37 138.35 L81.83 140.17 L82.46 141.95 L83.27 143.65 L84.24 145.27 L85.36 146.78 L86.62 148.18 L88.02 149.44 L89.53 150.56 L91.15 151.53 L92.85 152.34 L94.63 152.97 L96.45 153.43 L98.32 153.71 L100.20 153.80 L102.08 153.71 L103.95 153.43 L105.77 152.97 L107.55 152.34 L109.25 151.53 L110.87 150.56 L112.38 149.44 L113.78 148.18 L115.04 146.78 L116.16 145.27 L117.13 143.65 L117.94 141.95 L118.57 140.17 L119.03 138.35 L119.31 136.48 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"135.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M162.20 115.40 L145.57 125.00 L145.57 144.20 L162.20 153.80 L178.83 144.20 L178.83 125.00 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"#FFFFFF\"/><rect x=\"197.20\" y=\"107.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M224.20 115.40 L205.00 134.60 L224.20 153.80 L243.40 134.60 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><text x=\"269.20\" y=\"137.60\" font-family=\"Helvetica\" font-size=\"8.50\" font-style=\"italic\" fill=\"#55596A\">These three go together. Which one below goes with them?</text><rect x=\"73.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M100.20 205.00 L97.83 211.34 L91.07 211.63 L96.37 215.85 L94.56 222.37 L100.20 218.63 L105.84 222.37 L104.03 215.85 L109.33 211.63 L102.57 211.34 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"151.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M178.20 205.00 L168.60 221.70 L187.80 221.70 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"229.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M256.20 195.40 L251.46 208.08 L237.94 208.67 L248.53 217.09 L244.91 230.13 L256.20 222.66 L267.49 230.13 L263.87 217.09 L274.46 208.67 L260.94 208.08 Z\" fill=\"none\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"307.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M334.20 195.40 L315.00 214.60 L334.20 233.80 L353.40 214.60 Z\" fill=\"#4B3961\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/><rect x=\"385.20\" y=\"187.60\" width=\"54.00\" height=\"54.00\" fill=\"none\" stroke=\"#B8BCC8\" stroke-width=\"1.00\"/><path d=\"M412.20 195.40 L407.46 208.08 L393.94 208.67 L404.53 217.09 L400.91 230.13 L412.20 222.66 L423.49 230.13 L419.87 217.09 L430.46 208.67 L416.94 208.08 Z\" fill=\"#A895C0\" stroke=\"#4B3961\" stroke-width=\"1.60\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "prompt": "Which picture goes with the three pictures in the box?",
+      "skill": "FC",
+      "spoken": "Which picture goes with the three pictures in the box?",
+      "stem": null
+    }
+  ],
+  "levelLabel": null,
+  "locale": "en-US",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "battery": "verbal",
+      "count": 7,
+      "directions": "Look at the first pair of words and figure out how they go together. Then choose the word that goes with the third word in the same way.",
+      "itemIds": [
+        "7S-1",
+        "7S-2",
+        "7S-3",
+        "7S-4",
+        "7S-5",
+        "7S-6",
+        "7S-7"
+      ],
+      "key": "VA",
+      "title": "Verbal Analogies"
+    },
+    {
+      "battery": "verbal",
+      "count": 7,
+      "directions": "Read the sentence. Choose the word that best completes it.",
+      "itemIds": [
+        "7S-8",
+        "7S-9",
+        "7S-10",
+        "7S-11",
+        "7S-12",
+        "7S-13",
+        "7S-14"
+      ],
+      "key": "SC",
+      "title": "Sentence Completion"
+    },
+    {
+      "battery": "verbal",
+      "count": 6,
+      "directions": "The three words in the box go together in some way. Choose the word below that belongs with them.",
+      "itemIds": [
+        "7S-15",
+        "7S-16",
+        "7S-17",
+        "7S-18",
+        "7S-19",
+        "7S-20"
+      ],
+      "key": "VC",
+      "title": "Verbal Classification"
+    },
+    {
+      "battery": "quant",
+      "count": 7,
+      "directions": "In the first two boxes, the same rule changes the first number into the second number. Use that rule on the number in the last box.",
+      "itemIds": [
+        "7S-21",
+        "7S-22",
+        "7S-23",
+        "7S-24",
+        "7S-25",
+        "7S-26",
+        "7S-27"
+      ],
+      "key": "NA",
+      "title": "Number Analogies"
+    },
+    {
+      "battery": "quant",
+      "count": 6,
+      "directions": "Find the number that makes both sides of the = sign equal. When a shape is shown, use the number it stands for.",
+      "itemIds": [
+        "7S-28",
+        "7S-29",
+        "7S-30",
+        "7S-31",
+        "7S-32",
+        "7S-33"
+      ],
+      "key": "NP",
+      "title": "Number Puzzles"
+    },
+    {
+      "battery": "quant",
+      "count": 7,
+      "directions": "The numbers follow a pattern. Choose the number that comes next.",
+      "itemIds": [
+        "7S-34",
+        "7S-35",
+        "7S-36",
+        "7S-37",
+        "7S-38",
+        "7S-39",
+        "7S-40"
+      ],
+      "key": "NS",
+      "title": "Number Series"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 7,
+      "directions": "In the top row, the first picture changes into the second picture. Make the same change to the picture in the bottom row, and choose the picture that belongs where the ? is.",
+      "itemIds": [
+        "7S-41",
+        "7S-42",
+        "7S-43",
+        "7S-44",
+        "7S-45",
+        "7S-46",
+        "7S-47"
+      ],
+      "key": "FM",
+      "title": "Figure Matrices"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 6,
+      "directions": "A square paper is folded the way the arrows show (the dashed line is the fold), then a hole is punched. Choose how the paper looks when it is opened up.",
+      "itemIds": [
+        "7S-48",
+        "7S-49",
+        "7S-50",
+        "7S-51",
+        "7S-52",
+        "7S-53"
+      ],
+      "key": "PF",
+      "title": "Paper Folding"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 7,
+      "directions": "The three pictures in the gray box are alike in some way. Choose the picture below that goes with them.",
+      "itemIds": [
+        "7S-54",
+        "7S-55",
+        "7S-56",
+        "7S-57",
+        "7S-58",
+        "7S-59",
+        "7S-60"
+      ],
+      "key": "FC",
+      "title": "Figure Classification"
+    }
+  ],
+  "setId": "cogat-grade-7",
+  "source": {
+    "pack": "sample-7",
+    "packVersion": 1,
+    "repo": "cognitakids-app",
+    "revision": "59910db1b9f4aec586885a3a549bf316ef0e53d2"
+  },
+  "test": "cogat"
+}

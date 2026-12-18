@@ -1,0 +1,42 @@
+---
+layout: base.njk
+brand: cognitakids
+title: 'Free Practice Tests for Kids | Cognita Kids'
+description: 'Free practice tests from Cognita Kids. CogAT-style practice for Kindergarten to Grade 8 is available now. More tests are coming soon.'
+permalink: /free-practice-tests/
+canonical: 'https://theshepherdstore.com/free-practice-tests/'
+---
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><span aria-current="page">Free practice</span></li>
+</ol></nav>
+
+<h1>Free Practice Tests for Kids</h1>
+
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">Choose a test and grade</h2>
+<p>Free, untimed practice you can do in your browser. There is no email sign-up, no login and no payment, and nothing you do is saved or sent anywhere.</p>
+</section>
+
+<section aria-labelledby="cogat">
+<h2 id="cogat">CogAT-style practice: available now</h2>
+<p>{{ cogatSets[0].itemCount }} original questions per grade, from Kindergarten to Grade 8. <a href="/cogat-practice-test/">Learn what is covered</a> or pick a grade.</p>
+<ul class="cp-cards">
+{% for g in cogatSets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
+{% endfor %}</ul>
+</section>
+
+<section aria-labelledby="soon">
+<h2 id="soon">More tests</h2>
+<ul class="cp-cards">
+<li class="cp-soon"><b>NNAT-style practice</b><span class="cp-badge-soon">Coming soon</span></li>
+<li class="cp-soon"><b>OLSAT-style practice</b><span class="cp-badge-soon">Coming soon</span></li>
+</ul>
+</section>
+
+<section class="cp-notes" aria-label="Notices">
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and OLSAT® are trademarks of their respective owners. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by any test publisher. All questions are original.</p>
+</section>
+</main>

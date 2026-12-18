@@ -73,7 +73,7 @@ function modeFieldset() {
 function startView() {
   return h('div', null,
     h('h2', { id: 'cp-q-heading', tabindex: '-1', class: 'cp-q' }, 'Ready when you are'),
-    h('p', null, `${P.total(S)} questions, untimed. An adult reads each question aloud. Choosing an answer does not show whether it is right: press "Check answer" when you are ready.`),
+    h('p', null, `${P.total(S)} questions, untimed. ${P.isEarlyGrade(S.data) ? 'An adult reads each question aloud.' : 'Read each question yourself, or use the Read aloud button if your device supports it.'} Choosing an answer does not show whether it is right: press "Check answer" when you are ready.`),
     modeFieldset(),
     h('div', { class: 'cp-row' }, btn('Start practice', () => { ui.view = 'question'; draw('#cp-q-heading', 'Practice started.'); }, 'cp-btn-primary', { id: 'cp-start' })));
 }
@@ -114,11 +114,16 @@ function questionView() {
   const locked = !!res;
   const bigPics = /^(NA|NS)$/i.test(it.skill || '');
   const textChoices = it.choices.every((c) => c.text != null && c.text !== '');
-  const layout = textChoices ? (P.textLayout(it) === 'grid' ? 'cp-grid' : 'cp-list') : 'cp-pics' + (bigPics ? ' cp-big' : '');
+  const layout = textChoices ? (P.textLayout(it, P.isEarlyGrade(S.data)) === 'grid' ? 'cp-grid' : 'cp-list') : 'cp-pics' + (bigPics ? ' cp-big' : '');
 
   wrap.append(h('h2', { id: 'cp-q-heading', tabindex: '-1', class: 'cp-q' }, `Question ${it.number}`));
   wrap.append(h('p', { class: 'cp-prompt' }, it.prompt));
-  if (it.stem && it.stem.length) wrap.append(h('div', { class: 'cp-stem' }, it.stem.map((l) => h('p', null, l))));
+  if (it.stem && it.stem.length) {
+    if (it.kind === 'series') {
+      wrap.append(h('div', { class: 'cp-stem cp-series', role: 'group', 'aria-label': 'Number series: ' + it.stem.join(', ') + ', then what comes next' },
+        h('ol', { 'aria-hidden': 'true' }, it.stem.map((n) => h('li', null, n)), h('li', { class: 'cp-series-q' }, '?'))));
+    } else wrap.append(h('div', { class: 'cp-stem' }, it.stem.map((l) => h('p', null, l))));
+  }
   if (it.picture) {
     const defs = svgNode(P.buildDefsSvg(it, S.data.icons));
     if (defs) wrap.append(defs);
@@ -239,7 +244,9 @@ async function boot() {
     S = P.createSession(data);
     draw();
   } catch (e) {
-    root.replaceChildren(h('p', null, 'The practice could not load. You can ', h('a', { href: '/CognitaKids_CogAT_Grade2_Free_Sample.pdf' }, 'download the printable PDF of the same free sample'), ' instead.'));
+    const pdf = app.dataset.pdf;
+    root.replaceChildren(pdf ? h('p', null, 'The practice could not load. You can ', h('a', { href: pdf }, 'download the printable PDF of the same free sample'), ' instead.')
+      : h('p', null, 'The practice could not load. Please reload the page, or ', h('a', { href: '/cogat-practice-test/' }, 'choose another grade'), '.'));
   }
 }
 boot();
