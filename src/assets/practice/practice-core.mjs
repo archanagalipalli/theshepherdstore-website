@@ -1,5 +1,7 @@
 // Pure logic for the free practice page: no DOM access. Imported by practice.js and by tests.
 
+const BATTERY_TITLES = { verbal: 'Verbal', quant: 'Quantitative', quantitative: 'Quantitative', nonverbal: 'Nonverbal' };
+export const batteryTitle = (b) => BATTERY_TITLES[String(b || '').toLowerCase()] || (b ? b.charAt(0).toUpperCase() + b.slice(1) : '');
 export const MODES = { EACH: 'each', END: 'end' };
 
 export function createSession(data, opts = {}) {
@@ -122,7 +124,7 @@ export function score(s) {
   s.order.forEach((id) => {
     const it = s.itemById[id];
     const si = s.sectionOfItem[id];
-    const b = (byBattery[it.battery] ||= { battery: it.battery, correct: 0, total: 0 });
+    const b = (byBattery[it.battery] ||= { battery: it.battery, title: batteryTitle(it.battery), correct: 0, total: 0 });
     b.total += 1;
     if (s.answers[id]) answered += 1;
     if (isCorrect(it, s.answers[id])) { correct += 1; b.correct += 1; bySection[si].correct += 1; }

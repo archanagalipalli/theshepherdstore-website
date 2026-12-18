@@ -1,0 +1,67 @@
+{
+  "cogat": {
+    "grade-1": {
+      "file": "/assets/practice/cogat-grade-1.04b08d1b.json",
+      "gradeLabel": "Grade 1",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-1"
+    },
+    "grade-2": {
+      "file": "/assets/practice/cogat-grade-2.9e3a6917.json",
+      "gradeLabel": "Grade 2",
+      "itemCount": 60,
+      "levelLabel": "Level 8",
+      "setId": "cogat-grade-2"
+    },
+    "grade-3": {
+      "file": "/assets/practice/cogat-grade-3.811f7307.json",
+      "gradeLabel": "Grade 3",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-3"
+    },
+    "grade-4": {
+      "file": "/assets/practice/cogat-grade-4.d40f4d46.json",
+      "gradeLabel": "Grade 4",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-4"
+    },
+    "grade-5": {
+      "file": "/assets/practice/cogat-grade-5.5a36cdc4.json",
+      "gradeLabel": "Grade 5",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-5"
+    },
+    "grade-6": {
+      "file": "/assets/practice/cogat-grade-6.ea60045e.json",
+      "gradeLabel": "Grade 6",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-6"
+    },
+    "grade-7": {
+      "file": "/assets/practice/cogat-grade-7.d19e82a0.json",
+      "gradeLabel": "Grade 7",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-7"
+    },
+    "grade-8": {
+      "file": "/assets/practice/cogat-grade-8.4997b0dc.json",
+      "gradeLabel": "Grade 8",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-grade-8"
+    },
+    "kindergarten": {
+      "file": "/assets/practice/cogat-kindergarten.df641c6b.json",
+      "gradeLabel": "Kindergarten",
+      "itemCount": 60,
+      "levelLabel": null,
+      "setId": "cogat-kindergarten"
+    }
+  }
+}

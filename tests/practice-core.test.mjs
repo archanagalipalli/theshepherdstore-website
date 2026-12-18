@@ -111,3 +111,25 @@ test('svg framing and defs builder', () => {
   assert.equal(P.buildPictureSvg(data.items[0], data.icons), '');
   assert.equal(P.choiceLabel(it, 'c'), 'Choice C');
 });
+test('battery titles are capitalised for display', () => {
+  assert.equal(P.batteryTitle('nonverbal'), 'Nonverbal');
+  assert.equal(P.batteryTitle('quant'), 'Quantitative');
+  assert.equal(P.score(fresh()).byBattery[0].title, 'Verbal');
+});
+test('real grade 2 data (when present) scores 60 and frames every picture', async () => {
+  const { readdirSync } = await import('node:fs');
+  const dir = new URL('../src/assets/practice/', import.meta.url);
+  const f = readdirSync(dir).find((n) => /^cogat-grade-2\..+\.json$/.test(n));
+  if (!f) return;
+  const d = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
+  let s = P.createSession(d);
+  assert.equal(P.total(s), 60);
+  for (const it of d.items) {
+    if (!it.picture) continue;
+    const stem = P.buildPictureSvg(it, d.icons, 'stem');
+    if (it.picture.stemBox) { if (it.picture.icons.length) assert.match(stem, /<defs>/); } else assert.equal(stem, '');
+    for (const c of it.choices) if (c.box) assert.match(P.buildPictureSvg(it, d.icons, c.id), new RegExp(`viewBox="${c.box.join(' ')}"`));
+  }
+  for (let i = 0; i < 60; i++) { s = P.selectChoice(s, P.currentItem(s).correctChoiceIds[0]); s = P.next(s); }
+  assert.equal(P.score(s).raw, '60 of 60');
+});

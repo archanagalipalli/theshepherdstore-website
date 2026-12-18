@@ -1,0 +1,66 @@
+---
+layout: base.njk
+brand: cognitakids
+title: 'Free CogAT-style practice for Grade 2 | Cognita Kids'
+description: 'Free CogAT-style practice for Grade 2: 60 original questions across nine question types. Untimed, no email, login or payment. The same free sample as the Cognita Kids app.'
+permalink: /cogat-practice-test/grade-2/
+canonical: 'https://www.theshepherdstore.com/cogat-practice-test/grade-2/'
+jsonld:
+  "@context": 'https://schema.org'
+  "@type": LearningResource
+  name: 'Free CogAT-style practice for Grade 2'
+  educationalLevel: 'Grade 2'
+  learningResourceType: 'Practice test'
+  isAccessibleForFree: true
+  inLanguage: en-US
+  provider:
+    "@type": Organization
+    name: 'The Shepherd Store LLC'
+---
+{% set g = practiceManifest.cogat["grade-2"] %}
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li>Free practice</li>
+<li>CogAT</li>
+<li><span aria-current="page">Grade 2</span></li>
+</ol></nav>
+
+<h1>Free CogAT-style practice for Grade 2</h1>
+
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">What you will practice</h2>
+<p>This free set has {{ g.itemCount }} original questions in the style of the Cognitive Abilities Test (CogAT) for Grade 2 ({{ g.levelLabel }}). It covers nine question types across three areas: verbal, quantitative and nonverbal reasoning.</p>
+<ul>
+<li><strong>Verbal:</strong> picture analogies, sentence completion and picture classification.</li>
+<li><strong>Quantitative:</strong> number analogies, number puzzles and number series.</li>
+<li><strong>Nonverbal:</strong> figure matrices, paper folding and figure classification.</li>
+</ul>
+<p>At Grade 2 an adult reads the directions and the questions aloud, and the child answers by pointing to or naming a choice. A "Read aloud" button is available if your device supports it.</p>
+<p>It is untimed. There is no email sign-up, no login, no payment and no app needed. Nothing you do on this page is saved or sent anywhere, so closing the page clears your answers.</p>
+<p>This web set is the same free sample that is in the Cognita Kids iOS app. It is not extra content. If you want more practice, see the options below the practice.</p>
+</section>
+
+<noscript><p class="cp-noscript">The interactive practice needs JavaScript. You can <a href="/CognitaKids_CogAT_Grade2_Free_Sample.pdf">download the printable PDF of the same free sample</a> instead.</p></noscript>
+
+<section id="practice" class="cp-app" aria-label="Practice" data-src="{{ g.file }}" data-set="{{ g.setId }}">
+<div id="cp-root" class="cp-card"><p class="cp-muted">Loading the practice...</p></div>
+<div id="cp-live" class="cp-sr" role="status" aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<section class="cp-more" aria-labelledby="more">
+<h2 id="more">For parents and teachers</h2>
+<div class="cp-buttons">
+<a class="cp-btn cp-btn-primary" href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Practice more on iPhone or iPad</a>
+<a class="cp-btn" href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">Get printable practice</a>
+<a class="cp-btn" href="/CognitaKids_CogAT_Grade2_Free_Sample.pdf" target="_blank" rel="noopener">Print the sample</a>
+</div>
+</section>
+
+<section class="cp-notes" aria-label="Notices">
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC or Riverside Insights. All questions are original.</p>
+<p>Picture credits: object pictures are from Microsoft Fluent Emoji, used under the MIT License, Copyright (c) Microsoft Corporation.</p>
+</section>
+</main>
+<script type="module" defer src="/assets/practice/practice.js"></script>
