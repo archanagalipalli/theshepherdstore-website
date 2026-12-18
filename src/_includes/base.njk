@@ -6,7 +6,9 @@
 <meta name="p:domain_verify" content="628f6cccde9e49410a8c1bcf11bc8339"/>
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-{% if redirect %}<meta http-equiv="refresh" content="0; url={{ redirect }}">{% endif %}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{% if canonical %}<link rel="canonical" href="{{ canonical }}">
+{% endif %}{% if jsonld %}<script type="application/ld+json">{{ jsonld | dump | safe }}</script>
+{% endif %}{% if redirect %}<meta http-equiv="refresh" content="0; url={{ redirect }}">{% endif %}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
 <style>body{margin:0}a{color:#14213D}a:hover{color:#0B1326}

@@ -1,0 +1,334 @@
+{
+ "schemaVersion": 1,
+ "setId": "cogat-grade-2",
+ "test": "cogat",
+ "gradeKeys": [
+  "grade-2"
+ ],
+ "gradeLabels": [
+  "Grade 2"
+ ],
+ "levelLabel": "Level 8",
+ "locale": "en-US",
+ "source": "fixture",
+ "availability": "free",
+ "sections": [
+  {
+   "key": "verbal",
+   "title": "Verbal Analogies",
+   "battery": "Verbal",
+   "directions": "Directions for Verbal Analogies",
+   "count": 2,
+   "itemIds": [
+    "q1",
+    "q2"
+   ]
+  },
+  {
+   "key": "quant",
+   "title": "Number Series",
+   "battery": "Quantitative",
+   "directions": "Directions for Number Series",
+   "count": 2,
+   "itemIds": [
+    "q3",
+    "q4"
+   ]
+  },
+  {
+   "key": "nonverbal",
+   "title": "Figure Matrices",
+   "battery": "Nonverbal",
+   "directions": "Directions for Figure Matrices",
+   "count": 2,
+   "itemIds": [
+    "q5",
+    "q6"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "q1",
+   "number": 1,
+   "battery": "Verbal",
+   "skill": "Picture/Verbal Analogies",
+   "kind": "text",
+   "prompt": "Pick the best answer.",
+   "stem": [
+    "Q1 stem"
+   ],
+   "picture": null,
+   "choices": [
+    {
+     "id": "a",
+     "text": "cat",
+     "box": null
+    },
+    {
+     "id": "b",
+     "text": "dog",
+     "box": null
+    },
+    {
+     "id": "c",
+     "text": "cow",
+     "box": null
+    },
+    {
+     "id": "d",
+     "text": "hen",
+     "box": null
+    }
+   ],
+   "correctChoiceIds": [
+    "a"
+   ],
+   "explanation": "Because a.",
+   "spoken": "Pick the best answer."
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "battery": "Verbal",
+   "skill": "Sentence Completion",
+   "kind": "text",
+   "prompt": "Pick one.",
+   "stem": null,
+   "picture": null,
+   "choices": [
+    {
+     "id": "a",
+     "text": "1",
+     "box": null
+    },
+    {
+     "id": "b",
+     "text": "2",
+     "box": null
+    },
+    {
+     "id": "c",
+     "text": "3",
+     "box": null
+    },
+    {
+     "id": "d",
+     "text": "4",
+     "box": null
+    }
+   ],
+   "correctChoiceIds": [
+    "b"
+   ],
+   "explanation": "Because b.",
+   "spoken": "Pick one."
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "battery": "Quantitative",
+   "skill": "Number Series",
+   "kind": "picture",
+   "prompt": "Which comes next?",
+   "stem": null,
+   "picture": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 100\" width=\"400\" height=\"100\"><use href=\"#star\" x=\"10\" y=\"10\"/><use href=\"#dot\" x=\"210\" y=\"10\"/><use href=\"#star\" x=\"310\" y=\"10\"/></svg>",
+    "icons": [
+     "star",
+     "dot"
+    ],
+    "stemBox": [
+     0,
+     0,
+     200,
+     100
+    ]
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": null,
+     "box": [
+      200,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "b",
+     "text": null,
+     "box": [
+      250,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "c",
+     "text": null,
+     "box": [
+      300,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "d",
+     "text": null,
+     "box": [
+      350,
+      0,
+      50,
+      100
+     ]
+    }
+   ],
+   "correctChoiceIds": [
+    "c"
+   ],
+   "explanation": "Because c.",
+   "spoken": "Which comes next?"
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "battery": "Quantitative",
+   "skill": "Number Puzzles",
+   "kind": "text",
+   "prompt": "Pick.",
+   "stem": null,
+   "picture": null,
+   "choices": [
+    {
+     "id": "a",
+     "text": "red",
+     "box": null
+    },
+    {
+     "id": "b",
+     "text": "blue",
+     "box": null
+    },
+    {
+     "id": "c",
+     "text": "green",
+     "box": null
+    },
+    {
+     "id": "d",
+     "text": "pink",
+     "box": null
+    }
+   ],
+   "correctChoiceIds": [
+    "d"
+   ],
+   "explanation": "Because d.",
+   "spoken": "Pick."
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "battery": "Nonverbal",
+   "skill": "Figure Matrices",
+   "kind": "picture",
+   "prompt": "Which fits?",
+   "stem": null,
+   "picture": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 100\" width=\"400\" height=\"100\"><use href=\"#star\" x=\"10\" y=\"10\"/><use href=\"#dot\" x=\"210\" y=\"10\"/><use href=\"#star\" x=\"310\" y=\"10\"/></svg>",
+    "icons": [
+     "star",
+     "dot"
+    ],
+    "stemBox": [
+     0,
+     0,
+     200,
+     100
+    ]
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": null,
+     "box": [
+      200,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "b",
+     "text": null,
+     "box": [
+      250,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "c",
+     "text": null,
+     "box": [
+      300,
+      0,
+      50,
+      100
+     ]
+    },
+    {
+     "id": "d",
+     "text": null,
+     "box": [
+      350,
+      0,
+      50,
+      100
+     ]
+    }
+   ],
+   "correctChoiceIds": [
+    "a"
+   ],
+   "explanation": "Because a.",
+   "spoken": "Which fits?"
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "battery": "Nonverbal",
+   "skill": "Paper Folding",
+   "kind": "text",
+   "prompt": "Pick.",
+   "stem": null,
+   "picture": null,
+   "choices": [
+    {
+     "id": "a",
+     "text": "x",
+     "box": null
+    },
+    {
+     "id": "b",
+     "text": "y",
+     "box": null
+    }
+   ],
+   "correctChoiceIds": [
+    "b"
+   ],
+   "explanation": "Because b.",
+   "spoken": "Pick."
+  }
+ ],
+ "icons": {
+  "star": "<path d=\"M5 0l2 5h5l-4 3 2 5-5-3-5 3 2-5-4-3h5z\" fill=\"gold\"/>",
+  "dot": "<circle cx=\"10\" cy=\"10\" r=\"8\" fill=\"navy\"/>"
+ }
+}
