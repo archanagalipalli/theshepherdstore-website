@@ -71,7 +71,7 @@ for (const { t, k, c } of ALL) {
     const covered = d.sections.flatMap((s) => s.itemIds);
     assert.deepEqual([...covered].sort(), [...ids].sort(), 'sections cover each item once');
     for (const s of d.sections) assert.equal(s.count, s.itemIds.length);
-    assert.doesNotMatch(readFileSync(src(m.file.replace(/^\//, '')), 'utf8'), /qimg:|apps\.apple\.com/);
+    assert.doesNotMatch(readFileSync(src(m.file.replace(/^\//, "")), "utf8"), /qimg:|apps\.apple\.com|Audit/);
   });
 
   test(`images: ${t} ${k} every referenced image exists, is WebP, and the crop boxes sit inside it`, () => {
