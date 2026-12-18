@@ -1,0 +1,4687 @@
+{
+  "availability": {
+    "app": true,
+    "print": false,
+    "web": false
+  },
+  "gradeKeys": [
+    "grade-5",
+    "grade-6"
+  ],
+  "gradeLabels": [
+    "Grade 5",
+    "Grade 6"
+  ],
+  "icons": {},
+  "items": [
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is rows of blue squares on white and yellow stripes; piece B continues it on every side of the gap.",
+      "id": "NES-1",
+      "kind": "picture",
+      "number": 1,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-1.e8ff6137.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is blue arrows on white; each one is turned a quarter turn clockwise from the one before it; piece D continues it on every side of the gap.",
+      "id": "NES-2",
+      "kind": "picture",
+      "number": 2,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-2.b82d36a7.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is rows of blue diamonds on white and yellow stripes; piece C continues it on every side of the gap.",
+      "id": "NES-3",
+      "kind": "picture",
+      "number": 3,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-3.59095d9e.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is blue squares taking turns with yellow diamonds; piece C continues it on every side of the gap.",
+      "id": "NES-18",
+      "kind": "picture",
+      "number": 4,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-18.202840d6.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is big and small white hearts taking turns on yellow; piece D continues it on every side of the gap.",
+      "id": "NES-19",
+      "kind": "picture",
+      "number": 5,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-19.9bb399c3.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is yellow flags on white; each one is turned a quarter turn counterclockwise from the one before it; piece B continues it on every side of the gap.",
+      "id": "NES-20",
+      "kind": "picture",
+      "number": 6,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-20.4759dd0d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is white stars, blue squares and yellow triangles taking turns along slanting lines; piece B continues it on every side of the gap.",
+      "id": "NES-35",
+      "kind": "picture",
+      "number": 7,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-35.c61b3054.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of white stars on yellow; piece A continues it on every side of the gap.",
+      "id": "NES-36",
+      "kind": "picture",
+      "number": 8,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-36.80c8b34d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of blue triangles on white and yellow stripes; piece A continues it on every side of the gap.",
+      "id": "NEQ-1",
+      "kind": "picture",
+      "number": 9,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-1.08d9ca92.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is blue boots on white; each one is turned a quarter turn clockwise from the one before it; piece B continues it on every side of the gap.",
+      "id": "NEQ-2",
+      "kind": "picture",
+      "number": 10,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-2.b55e8c69.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across each row, the number goes three, two, one; down each column, the shape goes diamond, circle, triangle. So the missing picture is a white triangle.",
+      "id": "NES-4",
+      "kind": "picture",
+      "number": 11,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-4.5882261c.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across each row, the shape goes small, medium, big; down each column, the color goes yellow, white, blue. So the missing picture is a big blue square.",
+      "id": "NES-5",
+      "kind": "picture",
+      "number": 12,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-5.152172ea.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across each row, the shape goes circle, square, star and the color stays the same; down each column, the color goes yellow, white, blue. So the missing picture is a blue star.",
+      "id": "NES-6",
+      "kind": "picture",
+      "number": 13,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-6.7d175bb9.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across each row, the color goes yellow, blue, white; down each column, the shape goes cross, star, triangle. So the missing picture is a big white triangle.",
+      "id": "NES-7",
+      "kind": "picture",
+      "number": 14,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-7.94b60c8d.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "In every row, the number goes three, two, one. The bottom row ends with a blue triangle.",
+      "id": "NES-8",
+      "kind": "picture",
+      "number": 15,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-8.0449e3be.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across each row, each picture is a quarter turn clockwise from the one before it; down each column, the number goes two, three, four. So the missing picture is four yellow arrows pointing left.",
+      "id": "NES-21",
+      "kind": "picture",
+      "number": 16,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-21.de01486f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across each row, the color goes white, blue, yellow; down each column, the number goes four, three, two. So the missing picture is two yellow squares.",
+      "id": "NES-22",
+      "kind": "picture",
+      "number": 17,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-22.49b64ff4.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across each row, the color goes blue, white, yellow; down each column, each picture is a quarter turn clockwise from the one above it. So the missing picture is a big yellow heart.",
+      "id": "NES-23",
+      "kind": "picture",
+      "number": 18,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-23.b5f30bb7.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across each row, the color goes blue, white, yellow and the number goes two, three, four; down each column, the shape goes star, triangle, diamond. So the missing picture is four yellow diamonds.",
+      "id": "NES-24",
+      "kind": "picture",
+      "number": 19,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-24.bbdcc2b7.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across each row, each picture is a quarter turn clockwise from the one before it and the number goes one, two, three; down each column, the color goes yellow, blue, white. So the missing picture is three white triangles.",
+      "id": "NES-25",
+      "kind": "picture",
+      "number": 20,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-25.0e5bee5c.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across each row, the number goes four, three, two and the color goes blue, yellow, white; down each column, the shape goes star, cross, square. So the missing picture is two white squares.",
+      "id": "NES-37",
+      "kind": "picture",
+      "number": 21,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-37.6ac858a7.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across each row, the color goes white, yellow, blue and the shape goes small, medium, big; down each column, each picture is a quarter turn clockwise from the one above it. So the missing picture is a big blue arrow pointing left.",
+      "id": "NES-38",
+      "kind": "picture",
+      "number": 22,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-38.0de697d5.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across each row, each picture is a quarter turn counterclockwise from the one before it and the color goes white, yellow, blue; down each column, the number goes two, three, four. So the missing picture is four blue hearts.",
+      "id": "NES-39",
+      "kind": "picture",
+      "number": 23,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-39.0881507e.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across each row, the color goes white, blue, yellow; down each column, the shape goes hexagon, heart, star. So the missing picture is a yellow star.",
+      "id": "NES-40",
+      "kind": "picture",
+      "number": 24,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-40.b366ca58.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "In every row, each picture is a quarter turn counterclockwise from the one before it. The bottom row ends with a big white triangle.",
+      "id": "NEQ-4",
+      "kind": "picture",
+      "number": 25,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-4.2d6abc82.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In every row, each picture is a quarter turn counterclockwise from the one before it. The bottom row ends with a big white arrow pointing left.",
+      "id": "NEQ-5",
+      "kind": "picture",
+      "number": 26,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-5.b07df19f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "In every row, the color goes yellow, blue, white. The bottom row ends with a white heart.",
+      "id": "NEQ-6",
+      "kind": "picture",
+      "number": 27,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-6.834c57f8.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "In every row, the number goes two, three, four. The bottom row ends with four blue circles.",
+      "id": "NEQ-7",
+      "kind": "picture",
+      "number": 28,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-7.77859237.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The shapes move over one place each row, and the colors move over the other way. The missing picture is a white circle.",
+      "id": "NES-9",
+      "kind": "picture",
+      "number": 29,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-9.754de8f7.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The numbers move over one place each row, and the shapes move over the other way. The missing picture is a blue square.",
+      "id": "NES-10",
+      "kind": "picture",
+      "number": 30,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-10.ad5176a9.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The shapes move over one place each row, and the colors move over the other way. The missing picture is a blue triangle.",
+      "id": "NES-11",
+      "kind": "picture",
+      "number": 31,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-11.07757f62.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The numbers move over one place each row, and the shapes move over the other way. The missing picture is three white triangles.",
+      "id": "NES-12",
+      "kind": "picture",
+      "number": 32,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-12.727d77ac.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each picture is turned a quarter turn from the one before it, along the rows and down the columns; the colors move over one place each row. The missing picture is a big blue arrow pointing up.",
+      "id": "NES-13",
+      "kind": "picture",
+      "number": 33,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-13.579dc838.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The numbers move over one place each row, and the shapes move over the other way. The missing picture is three blue hearts.",
+      "id": "NES-26",
+      "kind": "picture",
+      "number": 34,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-26.fec326e6.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each row has its own color. The missing picture is three yellow circles.",
+      "id": "NES-27",
+      "kind": "picture",
+      "number": 35,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-27.14392df4.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each column has its own color. The missing picture is a yellow star.",
+      "id": "NES-28",
+      "kind": "picture",
+      "number": 36,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-28.18ad767f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The numbers move over one place each row, and the shapes move over the other way. The missing picture is three blue moons pointing right.",
+      "id": "NES-29",
+      "kind": "picture",
+      "number": 37,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-29.fbda68db.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each column has its own color. The missing picture is two yellow arrows pointing right.",
+      "id": "NES-30",
+      "kind": "picture",
+      "number": 38,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-30.ef5d5a94.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each column has its own color. The missing picture is a yellow star.",
+      "id": "NES-41",
+      "kind": "picture",
+      "number": 39,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-41.59186516.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Along each row, each picture is turned a quarter turn from the one before it; down each column, it turns halfway around; the colors move over one place each row. The missing picture is a big white arrow pointing left.",
+      "id": "NES-42",
+      "kind": "picture",
+      "number": 40,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-42.74a8d97f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each row has its own color. The missing picture is three blue triangles.",
+      "id": "NES-43",
+      "kind": "picture",
+      "number": 41,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-43.d13ff3c9.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The numbers move over one way, the shapes move over the other way, and each column has its own color. The missing picture is a blue cross.",
+      "id": "NES-44",
+      "kind": "picture",
+      "number": 42,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-44.b0c422cb.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The shapes move over one place each row, and the colors move over the other way. The missing picture is a yellow heart.",
+      "id": "NEQ-9",
+      "kind": "picture",
+      "number": 43,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-9.274fa436.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The shapes move over one place each row, and the colors move over the other way. The missing picture is a white triangle.",
+      "id": "NEQ-10",
+      "kind": "picture",
+      "number": 44,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-10.27aa85eb.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Each picture is turned a quarter turn from the one before it, along the rows and down the columns; the colors move over one place each row. The missing picture is a big blue arrow pointing down.",
+      "id": "NEQ-11",
+      "kind": "picture",
+      "number": 45,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-11.110bf9c1.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SR",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-14",
+      "kind": "picture",
+      "number": 46,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-14.cdbb8240.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-15",
+      "kind": "picture",
+      "number": 47,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-15.7dae043c.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-16",
+      "kind": "picture",
+      "number": 48,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-16.8952ac03.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "In each row, the third picture is the first two pictures put together.",
+      "id": "NES-17",
+      "kind": "picture",
+      "number": 49,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-17.aec6137f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "In each row, the third picture is the first two pictures put together.",
+      "id": "NES-31",
+      "kind": "picture",
+      "number": 50,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-31.5f0d1ef3.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn clockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-32",
+      "kind": "picture",
+      "number": 51,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-32.9a5ee365.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In each row, the third picture is the first two pictures put together.",
+      "id": "NES-33",
+      "kind": "picture",
+      "number": 52,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-33.1d80f34d.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn clockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-34",
+      "kind": "picture",
+      "number": 53,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-34.0f5b9d20.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-45",
+      "kind": "picture",
+      "number": 54,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-45.49e0b1bb.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "In each row, the third picture is the first two pictures put together.",
+      "id": "NES-46",
+      "kind": "picture",
+      "number": 55,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-46.31897e17.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-47",
+      "kind": "picture",
+      "number": 56,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-47.65191041.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NES-48",
+      "kind": "picture",
+      "number": 57,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NES-48.27565820.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn clockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NEQ-14",
+      "kind": "picture",
+      "number": 58,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-14.2893a9bd.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn clockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NEQ-15",
+      "kind": "picture",
+      "number": 59,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-15.ce381d36.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            558.4,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            558.4,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            558.4,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            558.4,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            558.4,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "In each row, each picture is the one before it turned a quarter turn counterclockwise. Turn the middle picture of the bottom row one more time.",
+      "id": "NEQ-16",
+      "kind": "picture",
+      "number": 60,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          124,
+          164.4,
+          364,
+          364
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 162.4 524.0 494.0\"><image x=\"44.0\" y=\"162.4\" width=\"524.0\" height=\"494.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-grade-5-6/NEQ-16.38ad483a.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "SV",
+      "spoken": null,
+      "stem": null
+    }
+  ],
+  "levelLabel": "Level E",
+  "locale": "en-US",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "battery": "nonverbal",
+      "count": 10,
+      "directions": "Look at the big picture. A piece is missing. Choose the piece that fits where the ? is, so the pattern continues on every side.",
+      "itemIds": [
+        "NES-1",
+        "NES-2",
+        "NES-3",
+        "NES-18",
+        "NES-19",
+        "NES-20",
+        "NES-35",
+        "NES-36",
+        "NEQ-1",
+        "NEQ-2"
+      ],
+      "key": "PC",
+      "title": "Pattern Completion"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 18,
+      "directions": "Look at how the pictures change across each row and down each column. Choose the picture that goes where the ? is.",
+      "itemIds": [
+        "NES-4",
+        "NES-5",
+        "NES-6",
+        "NES-7",
+        "NES-8",
+        "NES-21",
+        "NES-22",
+        "NES-23",
+        "NES-24",
+        "NES-25",
+        "NES-37",
+        "NES-38",
+        "NES-39",
+        "NES-40",
+        "NEQ-4",
+        "NEQ-5",
+        "NEQ-6",
+        "NEQ-7"
+      ],
+      "key": "RA",
+      "title": "Reasoning by Analogy"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 17,
+      "directions": "The pictures change in order from box to box. Find the rule and choose the picture that goes where the ? is.",
+      "itemIds": [
+        "NES-9",
+        "NES-10",
+        "NES-11",
+        "NES-12",
+        "NES-13",
+        "NES-26",
+        "NES-27",
+        "NES-28",
+        "NES-29",
+        "NES-30",
+        "NES-41",
+        "NES-42",
+        "NES-43",
+        "NES-44",
+        "NEQ-9",
+        "NEQ-10",
+        "NEQ-11"
+      ],
+      "key": "SR",
+      "title": "Serial Reasoning"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 15,
+      "directions": "Picture how the shapes look when they are put together or turned. Choose the picture that goes where the ? is.",
+      "itemIds": [
+        "NES-14",
+        "NES-15",
+        "NES-16",
+        "NES-17",
+        "NES-31",
+        "NES-32",
+        "NES-33",
+        "NES-34",
+        "NES-45",
+        "NES-46",
+        "NES-47",
+        "NES-48",
+        "NEQ-14",
+        "NEQ-15",
+        "NEQ-16"
+      ],
+      "key": "SV",
+      "title": "Spatial Visualization"
+    }
+  ],
+  "setId": "nnat-grade-5-6",
+  "source": {
+    "pack": "sample-nnat.5",
+    "packVersion": 1,
+    "repo": "cognitakids-app",
+    "revision": "cb70119eed320d85229966ae517dfa4e33f06873"
+  },
+  "test": "nnat"
+}

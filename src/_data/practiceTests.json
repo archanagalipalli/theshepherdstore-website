@@ -1,0 +1,18 @@
+{
+  "nnat": {
+    "code": "NNAT",
+    "slug": "nnat-practice-test",
+    "fullName": "Naglieri Nonverbal Ability Test",
+    "owner": "NCS Pearson, Inc.",
+    "trademark": "NNAT® and Naglieri Nonverbal Ability Test® are registered trademarks of NCS Pearson, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Pearson. All questions are original.",
+    "what": "The Naglieri Nonverbal Ability Test (NNAT) is a reasoning test that uses shapes, patterns and pictures instead of words. Our free practice follows that idea. The questions are our own and are written in the style of the NNAT."
+  },
+  "olsat": {
+    "code": "OLSAT",
+    "slug": "olsat-practice-test",
+    "fullName": "Otis-Lennon School Ability Test",
+    "owner": "Pearson Education, Inc.",
+    "trademark": "OLSAT® and Otis-Lennon School Ability Test® are registered trademarks of Pearson Education, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Pearson. All questions are original.",
+    "what": "The Otis-Lennon School Ability Test (OLSAT) is a reasoning test with a verbal part and a nonverbal part. Our free practice follows that layout. The questions are our own and are written in the style of the OLSAT."
+  }
+}

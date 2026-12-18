@@ -5,6 +5,9 @@ import * as P from './practice-core.mjs';
 const app = document.getElementById('practice');
 const root = document.getElementById('cp-root');
 const live = document.getElementById('cp-live');
+// Test name for the result note and the error link (the CogAT pages do not set these).
+const TEST = app.dataset.test || 'CogAT';
+const HUB = app.dataset.hub || '/cogat-practice-test/';
 const canSpeak = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
 
 let S = null;
@@ -160,7 +163,7 @@ function questionView() {
   }
 
   const row = h('div', { class: 'cp-row' });
-  const rb = readBtn(it.spoken);
+  const rb = readBtn(P.spokenText(it));
   if (rb) row.append(rb);
   if (S.mode === P.MODES.EACH && !res) row.append(btn('Check answer', () => {
     S = P.checkAnswer(S);
@@ -225,7 +228,7 @@ function resultsView() {
       h('div', { class: 'cp-stat' }, h('b', null, sc.correct), 'Correct'),
       h('div', { class: 'cp-stat' }, h('b', null, sc.incorrect), 'Incorrect'),
       h('div', { class: 'cp-stat' }, h('b', null, sc.skipped), 'Skipped or unanswered')),
-    h('p', { class: 'cp-honest' }, 'Practice scores show strengths and next steps. They don\u2019t predict official CogAT\u00AE scores.'),
+    h('p', { class: 'cp-honest' }, `Practice scores show strengths and next steps. They don\u2019t predict official ${TEST}\u00AE scores.`),
     h('h3', null, 'By area'), rows(sc.byBattery, 'Area'),
     h('h3', null, 'By question type'), rows(sc.bySection, 'Question type'),
     h('h3', null, 'Every answer, with explanations'), ...review,
@@ -246,7 +249,7 @@ async function boot() {
   } catch (e) {
     const pdf = app.dataset.pdf;
     root.replaceChildren(pdf ? h('p', null, 'The practice could not load. You can ', h('a', { href: pdf }, 'download the printable PDF of the same free sample'), ' instead.')
-      : h('p', null, 'The practice could not load. Please reload the page, or ', h('a', { href: '/cogat-practice-test/' }, 'choose another grade'), '.'));
+      : h('p', null, 'The practice could not load. Please reload the page, or ', h('a', { href: HUB }, 'choose another grade'), '.'));
   }
 }
 boot();

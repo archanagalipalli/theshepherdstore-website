@@ -48,12 +48,12 @@ test('grade pages: titles, level label, printable only for Grade 2, no TPT', () 
   }
 });
 
-test('hub lists nine grades and NNAT/OLSAT as coming soon without links', () => {
+test('hub lists nine CogAT grades, and NNAT/OLSAT now link to their pages', () => {
   const h = read('/free-practice-tests/');
   for (const k of KEYS) assert.ok(h.includes(`href="/cogat-practice-test/${k}/"`), k);
-  assert.match(h, /NNAT-style practice<\/b><span[^>]*>Coming soon/);
-  assert.match(h, /OLSAT-style practice<\/b><span[^>]*>Coming soon/);
-  assert.doesNotMatch(h, /grade-9|nnat-practice|olsat-practice/);
+  assert.match(h, /href="\/nnat-practice-test\/"/);
+  assert.match(h, /href="\/olsat-practice-test\/"/);
+  assert.doesNotMatch(h, /Coming soon|grade-9/);
 });
 
 test('every internal link and asset resolves to a built file', () => {

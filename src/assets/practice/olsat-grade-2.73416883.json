@@ -1,0 +1,3776 @@
+{
+  "availability": {
+    "app": true,
+    "print": false,
+    "web": false
+  },
+  "gradeKeys": [
+    "grade-2"
+  ],
+  "gradeLabels": [
+    "Grade 2"
+  ],
+  "icons": {},
+  "items": [
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "This box has a banana and neither kite nor apple.",
+      "id": "OCS-1",
+      "kind": "picture",
+      "number": 1,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-1.fcaf99cb.webp\"/></svg>"
+      },
+      "prompt": "Choose the box that has a banana, but does NOT have a kite or an apple.",
+      "skill": "OV",
+      "spoken": "Choose the box that has a banana, but does NOT have a kite or an apple.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "This box has 4 strawberries and 2 cookies: 2 more strawberries.",
+      "id": "OCS-2",
+      "kind": "picture",
+      "number": 2,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 535.2 474.0 152.6\"><image x=\"94.0\" y=\"535.2\" width=\"474.0\" height=\"152.6\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-2.63c3762b.webp\"/></svg>"
+      },
+      "prompt": "Choose the box that has 2 more strawberries than cookies.",
+      "skill": "OV",
+      "spoken": "Choose the box that has 2 more strawberries than cookies.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The turtle and the monkey are next to the goat; the turtle is the one that is not the monkey.",
+      "id": "OCS-3",
+      "kind": "picture",
+      "number": 3,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-3.1db5316c.webp\"/></svg>"
+      },
+      "prompt": "Look at the animals in this row. Choose the animal that is next to the goat, but is NOT the monkey.",
+      "skill": "OV",
+      "spoken": "Look at the animals in this row. Choose the animal that is next to the goat, but is NOT the monkey.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Count from the right: 1, 2. The cat is second.",
+      "id": "OCS-4",
+      "kind": "picture",
+      "number": 4,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-4.ff7fbd9f.webp\"/></svg>"
+      },
+      "prompt": "Look at the animals in this row. The horse is at the right end. Choose the animal that is second from the right.",
+      "skill": "OV",
+      "spoken": "Look at the animals in this row. The horse is at the right end. Choose the animal that is second from the right.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "This box has a banana and neither star nor fish.",
+      "id": "OCS-5",
+      "kind": "picture",
+      "number": 5,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 552.2 474.0 118.5\"><image x=\"94.0\" y=\"552.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-5.44e246f9.webp\"/></svg>"
+      },
+      "prompt": "Choose the box that has a banana, but does NOT have a star or a fish.",
+      "skill": "OV",
+      "spoken": "Choose the box that has a banana, but does NOT have a star or a fish.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The penguin is under the chair and the pig is on the chair.",
+      "id": "OCS-6",
+      "kind": "picture",
+      "number": 6,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-6.d69a556b.webp\"/></svg>"
+      },
+      "prompt": "Choose the picture where the penguin is under the chair and the pig is on the chair.",
+      "skill": "OV",
+      "spoken": "Choose the picture where the penguin is under the chair and the pig is on the chair.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            324.2,
+            110.5,
+            144.6
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            324.2,
+            110.5,
+            144.6
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            324.2,
+            110.5,
+            144.6
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            324.2,
+            110.5,
+            144.6
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "This box has 5 fish and 2 strawberries: 3 more fish.",
+      "id": "OCS-7",
+      "kind": "picture",
+      "number": 7,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 320.2 474.0 152.6\"><image x=\"94.0\" y=\"320.2\" width=\"474.0\" height=\"152.6\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-7.998ab3ef.webp\"/></svg>"
+      },
+      "prompt": "Choose the box that has 3 more fish than strawberries.",
+      "skill": "OV",
+      "spoken": "Choose the box that has 3 more fish than strawberries.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            539.2,
+            110.5,
+            144.6
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The turtle is in the middle and the penguin is at the top.",
+      "id": "OCS-8",
+      "kind": "picture",
+      "number": 8,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 535.2 474.0 152.6\"><image x=\"94.0\" y=\"535.2\" width=\"474.0\" height=\"152.6\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-8.32a69354.webp\"/></svg>"
+      },
+      "prompt": "Choose the box where the turtle is in the middle and the penguin is at the top.",
+      "skill": "OV",
+      "spoken": "Choose the box where the turtle is in the middle and the penguin is at the top.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Pickup truck first, taxi third, fire engine last, so the police car is second.",
+      "id": "OCS-9",
+      "kind": "picture",
+      "number": 9,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-9.4555340d.webp\"/></svg>"
+      },
+      "prompt": "Four cars and trucks wait at a red light: a taxi, a pickup truck, a police car and a fire engine. The fire engine is last. The taxi is right in front of the fire engine. The pickup truck is first. Choose the one that is second.",
+      "skill": "OV",
+      "spoken": "Four cars and trucks wait at a red light: a taxi, a pickup truck, a police car and a fire engine. The fire engine is last. The taxi is right in front of the fire engine. The pickup truck is first. Choose the one that is second.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The helicopter is faster than the bicycle, and the bicycle is faster than the skateboard.",
+      "id": "OCS-10",
+      "kind": "picture",
+      "number": 10,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 552.2 474.0 118.5\"><image x=\"94.0\" y=\"552.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-10.76c065a0.webp\"/></svg>"
+      },
+      "prompt": "A helicopter is faster than a bicycle. A bicycle is faster than a skateboard. Choose the one that is the fastest.",
+      "skill": "OV",
+      "spoken": "A helicopter is faster than a bicycle. A bicycle is faster than a skateboard. Choose the one that is the fastest.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A honeybee buzzes from flower to flower and makes honey.",
+      "id": "OCS-11",
+      "kind": "picture",
+      "number": 11,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-11.9356b26f.webp\"/></svg>"
+      },
+      "prompt": "This small insect has stripes and wings. It buzzes from flower to flower and makes honey. Choose this insect.",
+      "skill": "OV",
+      "spoken": "This small insect has stripes and wings. It buzzes from flower to flower and makes honey. Choose this insect.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "They watch a movie, so they eat popcorn.",
+      "id": "OCS-12",
+      "kind": "picture",
+      "number": 12,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-12.642f4fb0.webp\"/></svg>"
+      },
+      "prompt": "When the family watches a movie, they eat popcorn. When they go on a picnic, they eat sandwiches. Tonight the family watches a movie. Choose what they eat.",
+      "skill": "OV",
+      "spoken": "When the family watches a movie, they eat popcorn. When they go on a picnic, they eat sandwiches. Tonight the family watches a movie. Choose what they eat.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "A baby chick hatches from a hen's egg.",
+      "id": "OCS-13",
+      "kind": "picture",
+      "number": 13,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 552.2 474.0 118.5\"><image x=\"94.0\" y=\"552.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-13.c5a2c7b4.webp\"/></svg>"
+      },
+      "prompt": "First, a hen sits on her egg to keep it warm. Next, the egg cracks open. Then a small, fluffy, yellow baby comes out. Choose what came out of the egg.",
+      "skill": "OV",
+      "spoken": "First, a hen sits on her egg to keep it warm. Next, the egg cracks open. Then a small, fluffy, yellow baby comes out. Choose what came out of the egg.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "A bandage is small and sticky and covers a scrape.",
+      "id": "OCS-14",
+      "kind": "picture",
+      "number": 14,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-14.b306ac22.webp\"/></svg>"
+      },
+      "prompt": "Pia scraped her knee. Mom cleans it and covers it with something small and sticky. Choose what Mom puts on Pia's knee.",
+      "skill": "OV",
+      "spoken": "Pia scraped her knee. Mom cleans it and covers it with something small and sticky. Choose what Mom puts on Pia's knee.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Smoke and lava come out of a volcano.",
+      "id": "OCS-15",
+      "kind": "picture",
+      "number": 15,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-15.053e47dc.webp\"/></svg>"
+      },
+      "prompt": "It is very tall and has a big hole at the top. Smoke and hot, glowing lava can come out of the hole. Choose what it is.",
+      "skill": "OV",
+      "spoken": "It is very tall and has a big hole at the top. Smoke and hot, glowing lava can come out of the hole. Choose what it is.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "10 + 13 = 23, then 23 - 11 = 12",
+      "id": "OCS-16",
+      "kind": "picture",
+      "number": 16,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-16.529094fe.webp\"/></svg>"
+      },
+      "prompt": "Noah had 10 balloons. Then he got 13 more. After that, he gave 11 to Mia. Choose the number that shows how many balloons Noah has now.",
+      "skill": "OV",
+      "spoken": "Noah had 10 balloons. Then he got 13 more. After that, he gave 11 to Mia. Choose the number that shows how many balloons Noah has now.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "22 + 7 = 29, so Ben had 22 at the start",
+      "id": "OCS-17",
+      "kind": "picture",
+      "number": 17,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-17.c38764c8.webp\"/></svg>"
+      },
+      "prompt": "Ben had some cookies. Then he got 7 more. Now he has 29. Choose the number that shows how many cookies Ben had at the start.",
+      "skill": "OV",
+      "spoken": "Ben had some cookies. Then he got 7 more. Now he has 29. Choose the number that shows how many cookies Ben had at the start.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "65 - 18 = 47",
+      "id": "OCS-18",
+      "kind": "picture",
+      "number": 18,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 552.2 474.0 118.5\"><image x=\"94.0\" y=\"552.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-18.9554aafe.webp\"/></svg>"
+      },
+      "prompt": "Noah had 65 carrots. He gave 18 of them to Ava. Choose the number that shows how many carrots Noah has left.",
+      "skill": "OV",
+      "spoken": "Noah had 65 carrots. He gave 18 of them to Ava. Choose the number that shows how many carrots Noah has left.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            126.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "39 + 27 = 66",
+      "id": "OCS-19",
+      "kind": "picture",
+      "number": 19,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 122.2 474.0 118.5\"><image x=\"94.0\" y=\"122.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-19.8291a311.webp\"/></svg>"
+      },
+      "prompt": "Mia picked 39 apples in the morning and 27 more in the afternoon. Choose the number that shows how many apples Mia picked in all.",
+      "skill": "OV",
+      "spoken": "Mia picked 39 apples in the morning and 27 more in the afternoon. Choose the number that shows how many apples Mia picked in all.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            341.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "16 shared by 2 is 8 each",
+      "id": "OCS-20",
+      "kind": "picture",
+      "number": 20,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 337.2 474.0 118.5\"><image x=\"94.0\" y=\"337.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-20.518f16de.webp\"/></svg>"
+      },
+      "prompt": "Zoe and Ella share 16 apples so that they each get the same number. Choose the box that shows how many apples Zoe gets.",
+      "skill": "OV",
+      "spoken": "Zoe and Ella share 16 apples so that they each get the same number. Choose the box that shows how many apples Zoe gets.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            556.2,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "5 + 5 + 5 + 5 + 5 = 25",
+      "id": "OCS-21",
+      "kind": "picture",
+      "number": 21,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 552.2 474.0 118.5\"><image x=\"94.0\" y=\"552.2\" width=\"474.0\" height=\"118.5\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-21.ea8b747d.webp\"/></svg>"
+      },
+      "prompt": "There are 5 pages. There are 5 stars on each page. Choose the number that shows how many stars there are in all.",
+      "skill": "OV",
+      "spoken": "There are 5 pages. There are 5 stars on each page. Choose the number that shows how many stars there are in all.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "beans"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "corn"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "peas"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "potato"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "hammer"
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Four are vegetables. 'hammer' is not.",
+      "id": "OCS-22",
+      "kind": "text",
+      "number": 22,
+      "picture": null,
+      "prompt": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "skill": "OV",
+      "spoken": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "green"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "tiny"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "big"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "huge"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "little"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Four are size words. 'green' is not.",
+      "id": "OCS-23",
+      "kind": "text",
+      "number": 23,
+      "picture": null,
+      "prompt": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "skill": "OV",
+      "spoken": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "pencil"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "lily"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "tulip"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "daisy"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "rose"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Four are flowers. 'pencil' is not.",
+      "id": "OCS-24",
+      "kind": "text",
+      "number": 24,
+      "picture": null,
+      "prompt": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "skill": "OV",
+      "spoken": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "june"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "july"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "april"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "rabbit"
+        },
+        {
+          "box": null,
+          "id": "E",
+          "text": "august"
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Four are months. 'rabbit' is not.",
+      "id": "OCS-25",
+      "kind": "text",
+      "number": 25,
+      "picture": null,
+      "prompt": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "skill": "OV",
+      "spoken": "Read the words in the boxes by yourself. Four of the words go together in some way. Choose the word that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "sun"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "bed"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "take"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "frog"
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Push is the opposite of pull. Give is the opposite of take.",
+      "id": "OCS-26",
+      "kind": "text",
+      "number": 26,
+      "picture": null,
+      "prompt": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "skill": "OV",
+      "spoken": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "stem": [
+        "push → pull",
+        "give → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "foot"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "cake"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "kite"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "lamp"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A finger is part of a hand. A toe is part of a foot.",
+      "id": "OCS-27",
+      "kind": "text",
+      "number": 27,
+      "picture": null,
+      "prompt": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "skill": "OV",
+      "spoken": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "stem": [
+        "finger → hand",
+        "toe → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "cave"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "cup"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "rain"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "book"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A spider lives in a web. A bear lives in a cave.",
+      "id": "OCS-28",
+      "kind": "text",
+      "number": 28,
+      "picture": null,
+      "prompt": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "skill": "OV",
+      "spoken": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "stem": [
+        "spider → web",
+        "bear → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "moon"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "dry"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "bus"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "pig"
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "You wash with soap. You dry with a towel.",
+      "id": "OCS-29",
+      "kind": "text",
+      "number": 29,
+      "picture": null,
+      "prompt": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "skill": "OV",
+      "spoken": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "stem": [
+        "soap → wash",
+        "towel → ?"
+      ]
+    },
+    {
+      "battery": "verbal",
+      "choices": [
+        {
+          "box": null,
+          "id": "A",
+          "text": "sky"
+        },
+        {
+          "box": null,
+          "id": "B",
+          "text": "sock"
+        },
+        {
+          "box": null,
+          "id": "C",
+          "text": "cake"
+        },
+        {
+          "box": null,
+          "id": "D",
+          "text": "apple"
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "A train goes on a track. A plane goes in the sky.",
+      "id": "OCS-30",
+      "kind": "text",
+      "number": 30,
+      "picture": null,
+      "prompt": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "skill": "OV",
+      "spoken": "Read the words on top by yourself. The first two words go together in some way. Choose the word that goes with the third word in the same way.",
+      "stem": [
+        "train → track",
+        "plane → ?"
+      ]
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Four are people at work. A pear is not.",
+      "id": "OCS-31",
+      "kind": "picture",
+      "number": 31,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 349.1 474.0 94.8\"><image x=\"94.0\" y=\"349.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-31.706c564a.webp\"/></svg>"
+      },
+      "prompt": "Look at the pictures in this row. Four of them go together in some way. One does not belong. Choose the picture that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the pictures in this row. Four of them go together in some way. One does not belong. Choose the picture that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Four are things in space. A shell is not.",
+      "id": "OCS-32",
+      "kind": "picture",
+      "number": 32,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 564.1 474.0 94.8\"><image x=\"94.0\" y=\"564.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-32.e1e839c0.webp\"/></svg>"
+      },
+      "prompt": "Look at the pictures in this row. Four of them go together in some way. One does not belong. Choose the picture that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the pictures in this row. Four of them go together in some way. One does not belong. Choose the picture that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            592,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            592,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            592,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            592,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "A book is made of pages. A snowman is made of snow.",
+      "id": "OCS-33",
+      "kind": "picture",
+      "number": 33,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          412,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 408.0 432.0 288.0\"><image x=\"115.0\" y=\"408.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-33.2cf1db2d.webp\"/></svg>"
+      },
+      "prompt": "Look at the two pictures on top. They go together in some way. Now look at the picture on the bottom. Choose the picture in the row that goes with it in the same way.",
+      "skill": "ON",
+      "spoken": "Look at the two pictures on top. They go together in some way. Now look at the picture on the bottom. Choose the picture in the row that goes with it in the same way.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The same three pictures repeat in order: peach, guitar, crayon.",
+      "id": "OCS-34",
+      "kind": "picture",
+      "number": 34,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-34.22ab99bc.webp\"/></svg>"
+      },
+      "prompt": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            229.5,
+            110.5,
+            110.5
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            216.5,
+            229.5,
+            110.5,
+            110.5
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            229.5,
+            110.5,
+            110.5
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            453.5,
+            229.5,
+            110.5,
+            110.5
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The first picture goes up by one and the second goes down by one: 4 and 1.",
+      "id": "OCS-35",
+      "kind": "picture",
+      "number": 35,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          86,
+          348,
+          112
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 82.0 474.0 262.0\"><image x=\"94.0\" y=\"82.0\" width=\"474.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-35.d6b0577c.webp\"/></svg>"
+      },
+      "prompt": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each picture moves one place around, the same way each time.",
+      "id": "OCS-36",
+      "kind": "picture",
+      "number": 36,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          387.3,
+          72.7
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-36.c390da5b.webp\"/></svg>"
+      },
+      "prompt": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            236,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            236,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            236,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            236,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The pictures take turns, and there are two fewer each time: 9, 7, 5, 3, then 1.",
+      "id": "OCS-37",
+      "kind": "picture",
+      "number": 37,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          86,
+          371.6,
+          88.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 82.0 461.0 262.0\"><image x=\"94.0\" y=\"82.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-37.3b670539.webp\"/></svg>"
+      },
+      "prompt": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The rocket turns a quarter turn the same way each time.",
+      "id": "OCS-38",
+      "kind": "picture",
+      "number": 38,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          387.3,
+          72.7
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-38.c1d688d3.webp\"/></svg>"
+      },
+      "prompt": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the boxes at the top. The pictures change in a pattern from box to box. Choose the picture that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Four figures are exactly the same; this one has a different number of shapes.",
+      "id": "OCS-39",
+      "kind": "picture",
+      "number": 39,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 349.1 474.0 94.8\"><image x=\"94.0\" y=\"349.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-39.983a0142.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Four arrows are exactly the same; this one points a different way.",
+      "id": "OCS-40",
+      "kind": "picture",
+      "number": 40,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 564.1 474.0 94.8\"><image x=\"94.0\" y=\"564.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-40.0161e380.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Four figures are exactly the same; this one has a different inside pattern.",
+      "id": "OCS-41",
+      "kind": "picture",
+      "number": 41,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 134.1 474.0 94.8\"><image x=\"94.0\" y=\"134.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-41.5cb8a1f9.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            353.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Four figures are exactly the same; this one has a dot inside.",
+      "id": "OCS-42",
+      "kind": "picture",
+      "number": 42,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 349.1 474.0 94.8\"><image x=\"94.0\" y=\"349.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-42.e9f24eed.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            568.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Four figures are exactly the same; this one is a different shape.",
+      "id": "OCS-43",
+      "kind": "picture",
+      "number": 43,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 564.1 474.0 94.8\"><image x=\"94.0\" y=\"564.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-43.d606b527.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            98,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            192.8,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            287.6,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            382.4,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            477.2,
+            138.1,
+            86.8,
+            86.8
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Four figures are exactly the same; this one is a different size.",
+      "id": "OCS-44",
+      "kind": "picture",
+      "number": 44,
+      "picture": {
+        "icons": [],
+        "stemBox": null,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 134.1 474.0 94.8\"><image x=\"94.0\" y=\"134.1\" width=\"474.0\" height=\"94.8\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-44.44f2d0f7.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "skill": "ON",
+      "spoken": "Look at the shapes in this row. Four of them are alike in some way. One is different. Choose the shape that does NOT belong.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            266,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            266,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            266,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            266,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top: the shape and the inside pattern both change. Do both changes to the bottom figure.",
+      "id": "OCS-45",
+      "kind": "picture",
+      "number": 45,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          86,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 82.0 432.0 288.0\"><image x=\"115.0\" y=\"82.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-45.d7431ef7.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            592,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            592,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            592,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            592,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top: the direction and the inside pattern both change. Do both changes to the bottom figure.",
+      "id": "OCS-46",
+      "kind": "picture",
+      "number": 46,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          412,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 408.0 432.0 288.0\"><image x=\"115.0\" y=\"408.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-46.60acb066.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            266,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            266,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            266,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            266,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top: the inside pattern and the number of shapes both change. Do both changes to the bottom figure.",
+      "id": "OCS-47",
+      "kind": "picture",
+      "number": 47,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          86,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 82.0 432.0 288.0\"><image x=\"115.0\" y=\"82.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-47.a85a4c25.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            592,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            592,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            592,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            592,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Top: the shape and the number of shapes both change. Do both changes to the bottom figure.",
+      "id": "OCS-48",
+      "kind": "picture",
+      "number": 48,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          412,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 408.0 432.0 288.0\"><image x=\"115.0\" y=\"408.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-48.6d7bd738.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            266,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            266,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            266,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            266,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Top: the shape and the size both change. Do both changes to the bottom figure.",
+      "id": "OCS-49",
+      "kind": "picture",
+      "number": 49,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          86,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 82.0 432.0 288.0\"><image x=\"115.0\" y=\"82.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-49.669b10c2.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            119,
+            592,
+            100,
+            100
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            227,
+            592,
+            100,
+            100
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            592,
+            100,
+            100
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            443,
+            592,
+            100,
+            100
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Top: the arrow turns. Turn the bottom arrow the same way.",
+      "id": "OCS-50",
+      "kind": "picture",
+      "number": 50,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          231,
+          412,
+          200,
+          174
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"115.0 408.0 432.0 288.0\"><image x=\"115.0\" y=\"408.0\" width=\"432.0\" height=\"288.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-50.420d2fe4.webp\"/></svg>"
+      },
+      "prompt": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the two shapes on top. The first one changes into the second one. Make the same change to the shape on the bottom. Choose the shape that goes where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            103,
+            332,
+            108,
+            108
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            219,
+            332,
+            108,
+            108
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            332,
+            108,
+            108
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            451,
+            332,
+            108,
+            108
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Each row and each column has all three shapes once and all three inside patterns once.",
+      "id": "OCS-51",
+      "kind": "picture",
+      "number": 51,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          220,
+          88,
+          222,
+          222
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"99.0 84.0 464.0 360.0\"><image x=\"99.0\" y=\"84.0\" width=\"464.0\" height=\"360.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-51.bca6a4aa.webp\"/></svg>"
+      },
+      "prompt": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            103,
+            332,
+            108,
+            108
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            219,
+            332,
+            108,
+            108
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            332,
+            108,
+            108
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            451,
+            332,
+            108,
+            108
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Each row keeps its shape; each column keeps its number of shapes.",
+      "id": "OCS-52",
+      "kind": "picture",
+      "number": 52,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          220,
+          88,
+          222,
+          222
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"99.0 84.0 464.0 360.0\"><image x=\"99.0\" y=\"84.0\" width=\"464.0\" height=\"360.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-52.a0ddc783.webp\"/></svg>"
+      },
+      "prompt": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            103,
+            332,
+            108,
+            108
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            219,
+            332,
+            108,
+            108
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            332,
+            108,
+            108
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            451,
+            332,
+            108,
+            108
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Each row keeps its direction; each column keeps its number of arrows.",
+      "id": "OCS-53",
+      "kind": "picture",
+      "number": 53,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          220,
+          88,
+          222,
+          222
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"99.0 84.0 464.0 360.0\"><image x=\"99.0\" y=\"84.0\" width=\"464.0\" height=\"360.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-53.0c28bbbb.webp\"/></svg>"
+      },
+      "prompt": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            103,
+            332,
+            108,
+            108
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            219,
+            332,
+            108,
+            108
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            332,
+            108,
+            108
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            451,
+            332,
+            108,
+            108
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each row and each column has all three inside patterns once and all three number of shapess once.",
+      "id": "OCS-54",
+      "kind": "picture",
+      "number": 54,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          220,
+          88,
+          222,
+          222
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"99.0 84.0 464.0 360.0\"><image x=\"99.0\" y=\"84.0\" width=\"464.0\" height=\"360.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-54.a88dc879.webp\"/></svg>"
+      },
+      "prompt": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            103,
+            332,
+            108,
+            108
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            219,
+            332,
+            108,
+            108
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            332,
+            108,
+            108
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            451,
+            332,
+            108,
+            108
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Each row and each column has all three shapes once.",
+      "id": "OCS-55",
+      "kind": "picture",
+      "number": 55,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          220,
+          88,
+          222,
+          222
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"99.0 84.0 464.0 360.0\"><image x=\"99.0\" y=\"84.0\" width=\"464.0\" height=\"360.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-55.487d03ef.webp\"/></svg>"
+      },
+      "prompt": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the big box of shapes. The shapes follow a pattern across each row and down each column. Choose the shape that belongs where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The arrow turns one quarter turn to the right each time, and one arrow and two arrows take turns.",
+      "id": "OCS-56",
+      "kind": "picture",
+      "number": 56,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-56.5c22f95f.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            236,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            236,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            236,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            236,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The shapes repeat in threes and the inside patterns take turns in twos.",
+      "id": "OCS-57",
+      "kind": "picture",
+      "number": 57,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          86,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 82.0 461.0 262.0\"><image x=\"94.0\" y=\"82.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-57.c4f4d4dd.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The number of shapes goes 1, 2, 3 again and again, and the two shapes take turns.",
+      "id": "OCS-58",
+      "kind": "picture",
+      "number": 58,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-58.15dbef89.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            236,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            236,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            236,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            236,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The three inside patterns repeat in the same order.",
+      "id": "OCS-59",
+      "kind": "picture",
+      "number": 59,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          86,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 82.0 461.0 262.0\"><image x=\"94.0\" y=\"82.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-59.5773c560.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            111,
+            536,
+            104,
+            104
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            223,
+            536,
+            104,
+            104
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            335,
+            536,
+            104,
+            104
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            447,
+            536,
+            104,
+            104
+          ],
+          "id": "D",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The shape moves one corner clockwise each time, and the two shapes take turns.",
+      "id": "OCS-60",
+      "kind": "picture",
+      "number": 60,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          98,
+          386,
+          398.6,
+          61.4
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"94.0 382.0 461.0 262.0\"><image x=\"94.0\" y=\"382.0\" width=\"461.0\" height=\"262.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/olsat-grade-2/OCS-60.ff26f493.webp\"/></svg>"
+      },
+      "prompt": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "skill": "ON",
+      "spoken": "Look at the shapes at the top. They change in a pattern. Choose the shape that comes next, where the question choose is.",
+      "stem": null
+    }
+  ],
+  "levelLabel": "Level C",
+  "locale": "en-US",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "battery": "verbal",
+      "count": 30,
+      "directions": "Listen to each question as it is read. Then choose the picture that best answers it.",
+      "itemIds": [
+        "OCS-1",
+        "OCS-2",
+        "OCS-3",
+        "OCS-4",
+        "OCS-5",
+        "OCS-6",
+        "OCS-7",
+        "OCS-8",
+        "OCS-9",
+        "OCS-10",
+        "OCS-11",
+        "OCS-12",
+        "OCS-13",
+        "OCS-14",
+        "OCS-15",
+        "OCS-16",
+        "OCS-17",
+        "OCS-18",
+        "OCS-19",
+        "OCS-20",
+        "OCS-21",
+        "OCS-22",
+        "OCS-23",
+        "OCS-24",
+        "OCS-25",
+        "OCS-26",
+        "OCS-27",
+        "OCS-28",
+        "OCS-29",
+        "OCS-30"
+      ],
+      "key": "OV",
+      "title": "Verbal"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 30,
+      "directions": "Listen to each question as it is read. Look carefully at the pictures and shapes, then choose your answer.",
+      "itemIds": [
+        "OCS-31",
+        "OCS-32",
+        "OCS-33",
+        "OCS-34",
+        "OCS-35",
+        "OCS-36",
+        "OCS-37",
+        "OCS-38",
+        "OCS-39",
+        "OCS-40",
+        "OCS-41",
+        "OCS-42",
+        "OCS-43",
+        "OCS-44",
+        "OCS-45",
+        "OCS-46",
+        "OCS-47",
+        "OCS-48",
+        "OCS-49",
+        "OCS-50",
+        "OCS-51",
+        "OCS-52",
+        "OCS-53",
+        "OCS-54",
+        "OCS-55",
+        "OCS-56",
+        "OCS-57",
+        "OCS-58",
+        "OCS-59",
+        "OCS-60"
+      ],
+      "key": "ON",
+      "title": "Nonverbal"
+    }
+  ],
+  "setId": "olsat-grade-2",
+  "source": {
+    "pack": "sample-olsat.2",
+    "packVersion": 1,
+    "repo": "cognitakids-app",
+    "revision": "cb70119eed320d85229966ae517dfa4e33f06873"
+  },
+  "test": "olsat"
+}

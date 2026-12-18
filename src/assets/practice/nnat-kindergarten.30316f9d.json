@@ -1,0 +1,4667 @@
+{
+  "availability": {
+    "app": true,
+    "print": false,
+    "web": false
+  },
+  "gradeKeys": [
+    "kindergarten"
+  ],
+  "gradeLabels": [
+    "Kindergarten"
+  ],
+  "icons": {},
+  "items": [
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is rows of white triangles on yellow; piece E continues it on every side of the gap.",
+      "id": "NAS-1",
+      "kind": "picture",
+      "number": 1,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-1.f9a31c57.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is rows of yellow hearts on white; piece C continues it on every side of the gap.",
+      "id": "NAS-2",
+      "kind": "picture",
+      "number": 2,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-2.e1f07189.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is a white brick wall; piece C continues it on every side of the gap.",
+      "id": "NAS-3",
+      "kind": "picture",
+      "number": 3,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-3.c3bc8482.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of yellow diamonds on blue; piece A continues it on every side of the gap.",
+      "id": "NAS-4",
+      "kind": "picture",
+      "number": 4,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-4.802910b1.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is rows of blue squares on yellow; piece B continues it on every side of the gap.",
+      "id": "NAS-5",
+      "kind": "picture",
+      "number": 5,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-5.a2bbcc7a.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is rows of white circles on blue; piece D continues it on every side of the gap.",
+      "id": "NAS-6",
+      "kind": "picture",
+      "number": 6,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-6.5fbe12f8.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of yellow stars on white; piece A continues it on every side of the gap.",
+      "id": "NAS-7",
+      "kind": "picture",
+      "number": 7,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-7.558cd0b6.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is rows of yellow crosses on white; piece D continues it on every side of the gap.",
+      "id": "NAS-8",
+      "kind": "picture",
+      "number": 8,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-8.24b7e685.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is wavy stripes (yellow, white); piece E continues it on every side of the gap.",
+      "id": "NAS-9",
+      "kind": "picture",
+      "number": 9,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-9.9a8d4dfa.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is wavy stripes (blue, yellow); piece A continues it on every side of the gap.",
+      "id": "NAS-10",
+      "kind": "picture",
+      "number": 10,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-10.9566a59e.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of blue circles on yellow; piece A continues it on every side of the gap.",
+      "id": "NAS-18",
+      "kind": "picture",
+      "number": 11,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-18.cfa55f6f.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is crossing blue lines on yellow; piece C continues it on every side of the gap.",
+      "id": "NAS-19",
+      "kind": "picture",
+      "number": 12,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-19.e282e104.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is columns of squares, one column yellow, the next white; piece D continues it on every side of the gap.",
+      "id": "NAS-20",
+      "kind": "picture",
+      "number": 13,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-20.e68c5237.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is rings around a center (white, yellow); piece B continues it on every side of the gap.",
+      "id": "NAS-21",
+      "kind": "picture",
+      "number": 14,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-21.acc1ba17.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is white squares taking turns with blue triangles; piece B continues it on every side of the gap.",
+      "id": "NAS-22",
+      "kind": "picture",
+      "number": 15,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-22.7be430f1.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is white diamonds taking turns with blue squares; piece A continues it on every side of the gap.",
+      "id": "NAS-23",
+      "kind": "picture",
+      "number": 16,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-23.bc52150e.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is white circles taking turns with yellow crosses; piece B continues it on every side of the gap.",
+      "id": "NAS-24",
+      "kind": "picture",
+      "number": 17,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-24.f2a7d14d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is yellow triangles taking turns with white crosses; piece C continues it on every side of the gap.",
+      "id": "NAS-25",
+      "kind": "picture",
+      "number": 18,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-25.8ef47a46.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is white crosses taking turns with yellow hearts; piece C continues it on every side of the gap.",
+      "id": "NAS-26",
+      "kind": "picture",
+      "number": 19,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-26.d4c8ac7b.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is stripes going slanting (yellow, blue); piece B continues it on every side of the gap.",
+      "id": "NAS-27",
+      "kind": "picture",
+      "number": 20,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-27.559fbcbc.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is white diamonds taking turns with blue triangles; piece D continues it on every side of the gap.",
+      "id": "NAS-35",
+      "kind": "picture",
+      "number": 21,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-35.a50472ea.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is blue triangles taking turns with yellow circles; piece E continues it on every side of the gap.",
+      "id": "NAS-36",
+      "kind": "picture",
+      "number": 22,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-36.0ec5973d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is white diamonds taking turns with blue circles; piece E continues it on every side of the gap.",
+      "id": "NAS-37",
+      "kind": "picture",
+      "number": 23,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-37.25567498.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is stripes going slanting (yellow, white, blue); piece D continues it on every side of the gap.",
+      "id": "NAS-38",
+      "kind": "picture",
+      "number": 24,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-38.57a07a73.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is stripes going slanting (blue, white); piece C continues it on every side of the gap.",
+      "id": "NAS-39",
+      "kind": "picture",
+      "number": 25,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-39.4b0f27eb.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is zigzag bands (yellow, white); piece D continues it on every side of the gap.",
+      "id": "NAS-40",
+      "kind": "picture",
+      "number": 26,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-40.611c9272.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is columns of stars, one column white, the next yellow; piece A continues it on every side of the gap.",
+      "id": "NAS-41",
+      "kind": "picture",
+      "number": 27,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-41.e06f9b2d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is a big white diamond on stripes going up and down (yellow, blue); piece D continues it on every side of the gap.",
+      "id": "NAS-42",
+      "kind": "picture",
+      "number": 28,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-42.fd2490a7.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "The picture is rows of triangles, one row blue, the next yellow; piece A continues it on every side of the gap.",
+      "id": "NAQ-1",
+      "kind": "picture",
+      "number": 29,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-1.ab2059e3.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is rows of white circles on yellow; piece C continues it on every side of the gap.",
+      "id": "NAQ-2",
+      "kind": "picture",
+      "number": 30,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-2.8a7e31fd.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is a checkerboard of white and blue; piece E continues it on every side of the gap.",
+      "id": "NAQ-3",
+      "kind": "picture",
+      "number": 31,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-3.447f6b13.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "The picture is rows of hearts, one row white, the next blue; piece C continues it on every side of the gap.",
+      "id": "NAQ-4",
+      "kind": "picture",
+      "number": 32,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-4.da6648d3.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "The picture is wavy stripes (blue, white); piece D continues it on every side of the gap.",
+      "id": "NAQ-5",
+      "kind": "picture",
+      "number": 33,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-5.1dcdfcd2.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "The picture is rows of squares, one row white, the next yellow; piece B continues it on every side of the gap.",
+      "id": "NAQ-6",
+      "kind": "picture",
+      "number": 34,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-6.46384e16.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            51,
+            506.7,
+            94,
+            94
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            155,
+            506.7,
+            94,
+            94
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            259,
+            506.7,
+            94,
+            94
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            363,
+            506.7,
+            94,
+            94
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            467,
+            506.7,
+            94,
+            94
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "The picture is rows of blue hearts on yellow; piece E continues it on every side of the gap.",
+      "id": "NAQ-7",
+      "kind": "picture",
+      "number": 35,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          88,
+          202.7,
+          436,
+          274
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"49.0 200.7 514.0 402.0\"><image x=\"49.0\" y=\"200.7\" width=\"514.0\" height=\"402.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-7.298c870d.webp\"/></svg>"
+      },
+      "prompt": "Which piece fits where the ? is?",
+      "skill": "PC",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across the top, it changes from blue to white. Do the same to the big blue heart: it becomes a big white heart.",
+      "id": "NAS-11",
+      "kind": "picture",
+      "number": 36,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-11.b8a0dc99.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across the top, it gets small. Do the same to the big yellow square: it becomes a small yellow square.",
+      "id": "NAS-12",
+      "kind": "picture",
+      "number": 37,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-12.7d8c0e02.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, it changes from yellow to blue. Do the same to the yellow triangle: it becomes a blue triangle.",
+      "id": "NAS-13",
+      "kind": "picture",
+      "number": 38,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-13.c656086f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across the top, it changes from white to blue. Do the same to the white triangle: it becomes a blue triangle.",
+      "id": "NAS-14",
+      "kind": "picture",
+      "number": 39,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-14.458ce880.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, it changes from yellow to white. Do the same to the big yellow circle: it becomes a big white circle.",
+      "id": "NAS-15",
+      "kind": "picture",
+      "number": 40,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-15.a12bfaac.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, it changes from white to blue. Do the same to the white hexagon: it becomes a blue hexagon.",
+      "id": "NAS-16",
+      "kind": "picture",
+      "number": 41,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-16.fbe284e2.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, it gets big. Do the same to the small yellow square: it becomes a big yellow square.",
+      "id": "NAS-17",
+      "kind": "picture",
+      "number": 42,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-17.ada4276d.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across the top, two becomes one. Do the same to the two white hearts: it becomes a white heart.",
+      "id": "NAS-28",
+      "kind": "picture",
+      "number": 43,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-28.0dfb08b6.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across the top, it changes from yellow to blue. Do the same to the big yellow square: it becomes a big blue square.",
+      "id": "NAS-29",
+      "kind": "picture",
+      "number": 44,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-29.02d927e9.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, it gets small. Do the same to the big yellow heart: it becomes a small yellow heart.",
+      "id": "NAS-30",
+      "kind": "picture",
+      "number": 45,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-30.249ce63b.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across the top, it gets small. Do the same to the big blue cross: it becomes a small blue cross.",
+      "id": "NAS-31",
+      "kind": "picture",
+      "number": 46,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-31.75876256.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, the square becomes a cross (the color stays the same). Do the same to the big white square: it becomes a big white cross.",
+      "id": "NAS-32",
+      "kind": "picture",
+      "number": 47,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-32.4faabc54.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across the top, it changes from yellow to white. Do the same to the big yellow cross: it becomes a big white cross.",
+      "id": "NAS-33",
+      "kind": "picture",
+      "number": 48,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-33.52de0812.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "C"
+      ],
+      "explanation": "Across the top, the diamond becomes a heart (the color stays the same). Do the same to the blue diamond: it becomes a blue heart.",
+      "id": "NAS-34",
+      "kind": "picture",
+      "number": 49,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-34.c8f6d5f5.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, it changes from white to yellow. Do the same to the big white circle: it becomes a big yellow circle.",
+      "id": "NAS-43",
+      "kind": "picture",
+      "number": 50,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-43.83d62f8b.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, one becomes two. Do the same to the yellow cross: it becomes two yellow crosses.",
+      "id": "NAS-44",
+      "kind": "picture",
+      "number": 51,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-44.491f8db0.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "A"
+      ],
+      "explanation": "Across the top, the star becomes a circle (the color stays the same). Do the same to the big blue star: it becomes a big blue circle.",
+      "id": "NAS-45",
+      "kind": "picture",
+      "number": 52,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-45.1052afa5.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, one becomes three. Do the same to the yellow square: it becomes three yellow squares.",
+      "id": "NAS-46",
+      "kind": "picture",
+      "number": 53,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-46.0bc165d6.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, one becomes three. Do the same to the yellow heart: it becomes three yellow hearts.",
+      "id": "NAS-47",
+      "kind": "picture",
+      "number": 54,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-47.2b5ee0b5.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across the top, two becomes one. Do the same to the two blue crosses: it becomes a blue cross.",
+      "id": "NAS-48",
+      "kind": "picture",
+      "number": 55,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAS-48.00380af3.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across the top, it changes from white to yellow. Do the same to the white cross: it becomes a yellow cross.",
+      "id": "NAQ-11",
+      "kind": "picture",
+      "number": 56,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-11.c9946fb3.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, it changes from white to blue. Do the same to the big white cross: it becomes a big blue cross.",
+      "id": "NAQ-12",
+      "kind": "picture",
+      "number": 57,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-12.a38e67ac.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "D"
+      ],
+      "explanation": "Across the top, it changes from white to blue. Do the same to the white star: it becomes a blue star.",
+      "id": "NAQ-13",
+      "kind": "picture",
+      "number": 58,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-13.c4835da1.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "E"
+      ],
+      "explanation": "Across the top, it gets big. Do the same to the small blue heart: it becomes a big blue heart.",
+      "id": "NAQ-14",
+      "kind": "picture",
+      "number": 59,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-14.7c5c921f.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    },
+    {
+      "battery": "nonverbal",
+      "choices": [
+        {
+          "box": [
+            46,
+            540.9,
+            96,
+            96
+          ],
+          "id": "A",
+          "text": null
+        },
+        {
+          "box": [
+            152,
+            540.9,
+            96,
+            96
+          ],
+          "id": "B",
+          "text": null
+        },
+        {
+          "box": [
+            258,
+            540.9,
+            96,
+            96
+          ],
+          "id": "C",
+          "text": null
+        },
+        {
+          "box": [
+            364,
+            540.9,
+            96,
+            96
+          ],
+          "id": "D",
+          "text": null
+        },
+        {
+          "box": [
+            470,
+            540.9,
+            96,
+            96
+          ],
+          "id": "E",
+          "text": null
+        }
+      ],
+      "correctChoiceIds": [
+        "B"
+      ],
+      "explanation": "Across the top, it gets big. Do the same to the small blue hexagon: it becomes a big blue hexagon.",
+      "id": "NAQ-15",
+      "kind": "picture",
+      "number": 60,
+      "picture": {
+        "icons": [],
+        "stemBox": [
+          139,
+          176.9,
+          334,
+          334
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"44.0 174.9 524.0 464.0\"><image x=\"44.0\" y=\"174.9\" width=\"524.0\" height=\"464.0\" preserveAspectRatio=\"none\" href=\"/assets/practice/img/nnat-kindergarten/NAQ-15.ccc0270a.webp\"/></svg>"
+      },
+      "prompt": "Which picture goes where the ? is?",
+      "skill": "RA",
+      "spoken": null,
+      "stem": null
+    }
+  ],
+  "levelLabel": "Level A",
+  "locale": "en-US",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "battery": "nonverbal",
+      "count": 35,
+      "directions": "Look at the big picture. A piece is missing. Choose the piece that fits where the ? is, so the pattern continues on every side.",
+      "itemIds": [
+        "NAS-1",
+        "NAS-2",
+        "NAS-3",
+        "NAS-4",
+        "NAS-5",
+        "NAS-6",
+        "NAS-7",
+        "NAS-8",
+        "NAS-9",
+        "NAS-10",
+        "NAS-18",
+        "NAS-19",
+        "NAS-20",
+        "NAS-21",
+        "NAS-22",
+        "NAS-23",
+        "NAS-24",
+        "NAS-25",
+        "NAS-26",
+        "NAS-27",
+        "NAS-35",
+        "NAS-36",
+        "NAS-37",
+        "NAS-38",
+        "NAS-39",
+        "NAS-40",
+        "NAS-41",
+        "NAS-42",
+        "NAQ-1",
+        "NAQ-2",
+        "NAQ-3",
+        "NAQ-4",
+        "NAQ-5",
+        "NAQ-6",
+        "NAQ-7"
+      ],
+      "key": "PC",
+      "title": "Pattern Completion"
+    },
+    {
+      "battery": "nonverbal",
+      "count": 25,
+      "directions": "Look at how the pictures change across each row and down each column. Choose the picture that goes where the ? is.",
+      "itemIds": [
+        "NAS-11",
+        "NAS-12",
+        "NAS-13",
+        "NAS-14",
+        "NAS-15",
+        "NAS-16",
+        "NAS-17",
+        "NAS-28",
+        "NAS-29",
+        "NAS-30",
+        "NAS-31",
+        "NAS-32",
+        "NAS-33",
+        "NAS-34",
+        "NAS-43",
+        "NAS-44",
+        "NAS-45",
+        "NAS-46",
+        "NAS-47",
+        "NAS-48",
+        "NAQ-11",
+        "NAQ-12",
+        "NAQ-13",
+        "NAQ-14",
+        "NAQ-15"
+      ],
+      "key": "RA",
+      "title": "Reasoning by Analogy"
+    }
+  ],
+  "setId": "nnat-kindergarten",
+  "source": {
+    "pack": "sample-nnat.K",
+    "packVersion": 1,
+    "repo": "cognitakids-app",
+    "revision": "cb70119eed320d85229966ae517dfa4e33f06873"
+  },
+  "test": "nnat"
+}

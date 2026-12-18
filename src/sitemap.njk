@@ -6,4 +6,6 @@ eleventyExcludeFromCollections: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {% for p in sitemapPaths %}<url><loc>https://theshepherdstore.com{{ p }}</loc></url>
 {% endfor %}{% for g in cogatSets %}<url><loc>https://theshepherdstore.com{{ g.url }}</loc></url>
+{% endfor %}{% for g in nnatSets %}<url><loc>https://theshepherdstore.com{{ g.url }}</loc></url>
+{% endfor %}{% for g in olsatSets %}<url><loc>https://theshepherdstore.com{{ g.url }}</loc></url>
 {% endfor %}</urlset>

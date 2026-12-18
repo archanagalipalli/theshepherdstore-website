@@ -63,5 +63,93 @@
       "levelLabel": null,
       "setId": "cogat-kindergarten"
     }
+  },
+  "nnat": {
+    "grade-1": {
+      "file": "/assets/practice/nnat-grade-1.24f0d524.json",
+      "gradeLabel": "Grade 1",
+      "itemCount": 60,
+      "levelLabel": "Level B",
+      "setId": "nnat-grade-1"
+    },
+    "grade-2": {
+      "file": "/assets/practice/nnat-grade-2.e84a7d03.json",
+      "gradeLabel": "Grade 2",
+      "itemCount": 60,
+      "levelLabel": "Level C",
+      "setId": "nnat-grade-2"
+    },
+    "grade-3-4": {
+      "file": "/assets/practice/nnat-grade-3-4.cee9710d.json",
+      "gradeLabel": "Grade 3–4",
+      "itemCount": 60,
+      "levelLabel": "Level D",
+      "setId": "nnat-grade-3-4"
+    },
+    "grade-5-6": {
+      "file": "/assets/practice/nnat-grade-5-6.caacaa13.json",
+      "gradeLabel": "Grade 5–6",
+      "itemCount": 60,
+      "levelLabel": "Level E",
+      "setId": "nnat-grade-5-6"
+    },
+    "grade-7-8": {
+      "file": "/assets/practice/nnat-grade-7-8.7fe07bc5.json",
+      "gradeLabel": "Grade 7–8",
+      "itemCount": 60,
+      "levelLabel": "Level F",
+      "setId": "nnat-grade-7-8"
+    },
+    "kindergarten": {
+      "file": "/assets/practice/nnat-kindergarten.30316f9d.json",
+      "gradeLabel": "Kindergarten",
+      "itemCount": 60,
+      "levelLabel": "Level A",
+      "setId": "nnat-kindergarten"
+    }
+  },
+  "olsat": {
+    "grade-1": {
+      "file": "/assets/practice/olsat-grade-1.48872d31.json",
+      "gradeLabel": "Grade 1",
+      "itemCount": 60,
+      "levelLabel": "Level B",
+      "setId": "olsat-grade-1"
+    },
+    "grade-2": {
+      "file": "/assets/practice/olsat-grade-2.73416883.json",
+      "gradeLabel": "Grade 2",
+      "itemCount": 60,
+      "levelLabel": "Level C",
+      "setId": "olsat-grade-2"
+    },
+    "grade-3": {
+      "file": "/assets/practice/olsat-grade-3.408ccf3a.json",
+      "gradeLabel": "Grade 3",
+      "itemCount": 60,
+      "levelLabel": "Level D",
+      "setId": "olsat-grade-3"
+    },
+    "grade-4-5": {
+      "file": "/assets/practice/olsat-grade-4-5.17807c9a.json",
+      "gradeLabel": "Grade 4–5",
+      "itemCount": 60,
+      "levelLabel": "Level E",
+      "setId": "olsat-grade-4-5"
+    },
+    "grade-6-8": {
+      "file": "/assets/practice/olsat-grade-6-8.721f0839.json",
+      "gradeLabel": "Grade 6–8",
+      "itemCount": 60,
+      "levelLabel": "Level F",
+      "setId": "olsat-grade-6-8"
+    },
+    "kindergarten": {
+      "file": "/assets/practice/olsat-kindergarten.eade4f37.json",
+      "gradeLabel": "Kindergarten",
+      "itemCount": 60,
+      "levelLabel": "Level A",
+      "setId": "olsat-kindergarten"
+    }
   }
 }

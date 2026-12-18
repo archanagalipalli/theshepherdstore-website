@@ -145,6 +145,18 @@ export function answerReview(s) {
   });
 }
 
+// Text for the "Read aloud" button. Sets without recorded spoken text (NNAT, OLSAT Levels D-F) read the prompt,
+// the stem and any word or number choices; picture choices are not described.
+export function spokenText(item) {
+  if (item.spoken) return item.spoken;
+  const parts = [item.prompt];
+  if (item.stem && item.stem.length) parts.push(item.stem.join('. '));
+  if (item.choices.length && item.choices.every((c) => c.text)) {
+    parts.push('The choices are: ' + item.choices.map((c, i) => `${choiceLetter(i)}, ${c.text}.`).join(' '));
+  } else parts.push(`Look at the picture and choose ${item.choices.map((_, i) => choiceLetter(i)).join(', ').replace(/, ([A-Z])$/, ' or $1')}.`);
+  return parts.filter(Boolean).join(' ');
+}
+
 // Letter badge for choice position.
 export const choiceLetter = (i) => String.fromCharCode(65 + i);
 

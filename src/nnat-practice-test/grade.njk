@@ -1,0 +1,25 @@
+---
+layout: base.njk
+brand: cognitakids
+pagination:
+  data: nnatSets
+  size: 1
+  alias: g
+permalink: '{{ g.url }}'
+eleventyComputed:
+  title: 'Free {{ g.label }} NNAT Practice Questions | Cognita Kids'
+  description: 'Free {{ g.label }} NNAT-style practice: {{ g.itemCount }} original questions across {{ g.sectionCount }} question type{{ "s" if g.sectionCount > 1 else "" }}. Untimed, with explanations. No email, login or payment.'
+  canonical: 'https://theshepherdstore.com{{ g.url }}'
+  jsonld:
+    "@context": 'https://schema.org'
+    "@type": LearningResource
+    name: 'Free {{ g.label }} NNAT Practice Questions'
+    educationalLevel: '{{ g.label }}'
+    learningResourceType: 'Practice test'
+    isAccessibleForFree: true
+    inLanguage: en-US
+    provider:
+      "@type": Organization
+      name: 'The Shepherd Store LLC'
+---
+{% set t = practiceTests.nnat %}{% include "practice-set.njk" %}

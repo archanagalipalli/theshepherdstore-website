@@ -1,0 +1,50 @@
+{% set k = g.kinds %}
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><a href="/free-practice-tests/">Free practice</a></li>
+<li><a href="/{{ t.slug }}/">{{ t.code }}</a></li>
+<li><span aria-current="page">{{ g.label }}</span></li>
+</ol></nav>
+
+<h1>Free {{ g.label }} {{ t.code }} Practice Questions</h1>
+
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">What you will practice</h2>
+<p>This free set has {{ g.itemCount }} original questions in the style of the {{ t.fullName }} ({{ t.code }}) for {{ g.label }}{% if g.levelLabel %} ({{ g.levelLabel }}){% endif %}. {{ g.kindText }}</p>
+<ul>
+{% for b in g.batteries %}<li><strong>{{ b.title }}:</strong> {% if b.sections.length == 1 and b.sections[0].title == b.title %}{{ b.sections[0].count }} questions{% else %}{% for s in b.sections %}{{ s.title | lower }} ({{ s.count }}){% if not loop.last %}, {% endif %}{% endfor %}{% endif %}.</li>
+{% endfor %}</ul>
+<p>{{ t.what }} Each question has its own explanation, shown after you check your answer.</p>
+{% set d = g.batteries[0].sections[0] %}<p>Every section starts with directions. For example, the {{ d.title | lower }} directions read: &ldquo;{{ d.directions }}&rdquo;</p>
+{% if g.early %}<p>At {{ g.label }} an adult reads the directions and the questions aloud, and the child answers by pointing to or naming a choice. A "Read aloud" button is available if your device supports it.</p>
+{% else %}<p>At {{ g.label }} a child can read the questions independently. A parent can also use the "Read aloud" button, if your device supports it, to hear the directions and each question.</p>
+{% endif %}<p>It is untimed. There is no email sign-up, no login and no payment. Nothing you do on this page is saved or sent anywhere, so closing the page clears your answers.</p>
+</section>
+
+<noscript><p class="cp-noscript">The interactive practice needs JavaScript. You can browse the <a href="/{{ t.slug }}/">other free {{ t.code }} practice levels</a> instead.</p></noscript>
+
+<section id="practice" class="cp-app" aria-label="Practice" data-src="{{ g.file }}" data-set="{{ g.setId }}" data-test="{{ t.code }}" data-hub="/{{ t.slug }}/" data-early="{{ 'yes' if g.early else 'no' }}">
+<div id="cp-root" class="cp-card"><p class="cp-muted">Loading the practice...</p></div>
+<div id="cp-live" class="cp-sr" role="status" aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<section class="cp-more" aria-labelledby="more">
+<h2 id="more">For parents and teachers</h2>
+<p>Printable practice sets are coming soon.</p>
+</section>
+
+<nav class="cp-grades" aria-label="Other grades">
+<ul>
+{% if g.prev %}<li><a href="{{ g.prev.url }}">Previous: {{ g.prev.label }}</a></li>
+{% endif %}<li><a href="/{{ t.slug }}/">All {{ t.code }} grades</a></li>
+{% if g.next %}<li><a href="{{ g.next.url }}">Next: {{ g.next.label }}</a></li>
+{% endif %}</ul>
+</nav>
+
+<section class="cp-notes" aria-label="Notices">
+<p>{{ t.trademark }}</p>
+</section>
+</main>
+<script type="module" defer src="/assets/practice/practice.js"></script>
