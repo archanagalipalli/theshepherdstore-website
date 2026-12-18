@@ -117,7 +117,7 @@ test('every generated NNAT/OLSAT page exists with one H1, unique title, canonica
     assert.equal(h.match(/<link rel="canonical" href="([^"]+)"/)[1], 'https://theshepherdstore.com' + p);
     assert.doesNotMatch(h, /undefined|\[object|NaN|\{\{|\{%|\[\]/, p + ' placeholder');
     assert.doesNotMatch(h, /CognitaKids[^_.a-z"\/']/, 'brand spelled as two words: ' + p);
-    assert.match(h, /Printable practice sets are coming soon/, p);
+    assert.doesNotMatch(h, /coming soon/i, p);
   }
 });
 
