@@ -147,3 +147,13 @@ test('defs-only svg builder and defs-free picture', () => {
   assert.doesNotMatch(P.buildPictureSvg(it, data.icons, 'stem', 'x', false), /<defs>/);
   assert.equal(P.buildDefsSvg(data.items[0], data.icons), '');
 });
+test('text layout rule depends on grade', () => {
+  const short = { choices: [{ text: '12' }, { text: '7' }, { text: '30' }, { text: '5' }] };
+  const long = { choices: [{ text: '1234' }, { text: '7' }] };
+  assert.equal(P.textLayout(short, true), 'grid');
+  assert.equal(P.textLayout(short, false), 'list');
+  assert.equal(P.textLayout(long, true), 'list');
+  assert.equal(P.isEarlyGrade({ gradeKeys: ['kindergarten'] }), true);
+  assert.equal(P.isEarlyGrade({ gradeKeys: ['grade-2'] }), true);
+  assert.equal(P.isEarlyGrade({ gradeKeys: ['grade-3'] }), false);
+});
