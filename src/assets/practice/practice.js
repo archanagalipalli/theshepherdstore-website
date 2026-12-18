@@ -66,7 +66,7 @@ function draw(focusSel, message) {
 }
 
 function modeFieldset() {
-  const mk = (val, label) => h('label', null, h('input', { type: 'radio', name: 'cp-mode', value: val, checked: S.mode === val, onchange: () => { S = P.setMode(S, val); draw('#cp-q-heading'); } }), label);
+  const mk = (val, label) => h('label', null, h('input', { type: 'radio', name: 'cp-mode', value: val, checked: S.mode === val, onchange: () => { S = P.setMode(S, val); draw(`input[name=cp-mode][value=${val}]`, val === P.MODES.END ? 'Answers will be shown at the end.' : 'Answers will be shown after each question.'); } }), label);
   return h('fieldset', { class: 'cp-mode' }, h('legend', null, 'Show answers'), mk(P.MODES.EACH, 'After each question'), mk(P.MODES.END, 'At the end'));
 }
 
@@ -85,7 +85,7 @@ function topBar() {
   return h('div', null,
     h('div', { class: 'cp-top' },
       h('p', { class: 'cp-progress-text' }, `Question ${pr.current} of ${pr.total}`),
-      btn(ui.reviewOpen ? 'Hide review list' : 'Review list', () => { ui.reviewOpen = !ui.reviewOpen; draw(ui.reviewOpen ? '#cp-review' : null); }, '', { 'aria-expanded': String(ui.reviewOpen) })),
+      btn(ui.reviewOpen ? 'Hide review list' : 'Review list', () => { ui.reviewOpen = !ui.reviewOpen; draw(ui.reviewOpen ? '#cp-review' : '#cp-review-toggle'); }, '', { id: 'cp-review-toggle', 'aria-expanded': String(ui.reviewOpen) })),
     h('div', { class: 'cp-bar', role: 'progressbar', 'aria-label': 'Progress', 'aria-valuemin': '1', 'aria-valuemax': String(pr.total), 'aria-valuenow': String(pr.current) }, h('div', { style: `width:${pr.percent}%` })),
     h('p', { class: 'cp-sec' }, `${sec.title} (${P.batteryTitle(sec.battery)}), question ${pos.position} of ${pos.count} in this section`));
 }
@@ -111,15 +111,20 @@ function questionView() {
   const it = P.currentItem(S);
   const chosen = S.answers[it.id];
   const res = P.checkResult(S);
-  const locked = !!res && S.mode === P.MODES.EACH;
+  const locked = !!res;
+  const bigPics = /^(NA|NS)$/i.test(it.skill || '');
   const textChoices = it.choices.every((c) => c.text != null && c.text !== '');
-  const layout = textChoices ? (P.textLayout(it) === 'grid' ? 'cp-grid' : 'cp-list') : 'cp-pics';
+  const layout = textChoices ? (P.textLayout(it) === 'grid' ? 'cp-grid' : 'cp-list') : 'cp-pics' + (bigPics ? ' cp-big' : '');
 
   wrap.append(h('h2', { id: 'cp-q-heading', tabindex: '-1', class: 'cp-q' }, `Question ${it.number}`));
   wrap.append(h('p', { class: 'cp-prompt' }, it.prompt));
   if (it.stem && it.stem.length) wrap.append(h('div', { class: 'cp-stem' }, it.stem.map((l) => h('p', null, l))));
   if (it.picture) {
-    const svg = svgNode(P.buildPictureSvg(it, S.data.icons, 'stem', 'Question picture'));
+    const defs = svgNode(P.buildDefsSvg(it, S.data.icons));
+    if (defs) wrap.append(defs);
+  }
+  if (it.picture) {
+    const svg = svgNode(P.buildPictureSvg(it, S.data.icons, 'stem', 'Question picture', false));
     if (svg) wrap.append(h('div', { class: 'cp-pic cp-pic-stem' }, svg));
   }
   const fs = h('fieldset', { class: 'cp-choices' }, h('legend', null, 'Choices'));
@@ -130,12 +135,13 @@ function questionView() {
       h('span', { class: 'cp-badge', 'aria-hidden': 'true' }, letter));
     if (c.text != null && c.text !== '') tile.append(h('span', null, c.text));
     else if (c.box) {
-      const svg = svgNode(P.buildPictureSvg(it, S.data.icons, c.id, `Choice ${letter}`));
+      const svg = svgNode(P.buildPictureSvg(it, S.data.icons, c.id, `Choice ${letter}`, false));
       if (svg) tile.append(svg);
     }
     if (res && c.id === res.correctId) tile.append(h('span', { class: 'cp-mark' }, '\u2713 Correct answer'));
     else if (res && !res.correct && c.id === res.chosenId) tile.append(h('span', { class: 'cp-mark' }, '\u2717 Your answer'));
-    const input = h('input', { type: 'radio', name: 'cp-choice', id: 'cp-c-' + c.id, value: c.id, checked: chosen === c.id, disabled: locked, 'aria-label': textChoices ? `Choice ${letter}: ${c.text}` : `Choice ${letter}`,
+    const outcome = res && c.id === res.correctId ? (c.id === res.chosenId ? ', your answer, correct' : ', correct answer') : res && c.id === res.chosenId ? ', your answer, incorrect' : '';
+    const input = h('input', { type: 'radio', name: 'cp-choice', id: 'cp-c-' + c.id, value: c.id, checked: chosen === c.id, disabled: locked, 'aria-label': (textChoices ? `Choice ${letter}: ${c.text}` : `Choice ${letter}`) + outcome,
       onchange: () => { S = P.selectChoice(S, c.id); draw('#cp-c-' + c.id, `Choice ${letter} selected.`); } });
     grid.append(h('label', { class: 'cp-choice' }, input, tile));
   });
@@ -149,7 +155,8 @@ function questionView() {
   }
 
   const row = h('div', { class: 'cp-row' });
-  if (readBtn(it.spoken)) row.append(readBtn(it.spoken));
+  const rb = readBtn(it.spoken);
+  if (rb) row.append(rb);
   if (S.mode === P.MODES.EACH && !res) row.append(btn('Check answer', () => {
     S = P.checkAnswer(S);
     const r = P.checkResult(S);

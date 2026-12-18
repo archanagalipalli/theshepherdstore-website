@@ -62,7 +62,7 @@ export function selectChoice(s, choiceId) {
   if (s.finished) return s;
   const it = currentItem(s);
   if (!it.choices.some((c) => c.id === choiceId)) return s;
-  if (s.checked[it.id] && s.mode === MODES.EACH) return s; // locked once checked
+  if (s.checked[it.id]) return s; // locked once checked, in every mode
   const n = clone(s);
   n.answers[it.id] = choiceId;
   delete n.skipped[it.id];
@@ -156,13 +156,18 @@ export function textLayout(item) {
 // ---- SVG framing -------------------------------------------------------------------------------
 const OPEN_SVG = /<svg\b[^>]*>/i;
 
+export function buildDefsSvg(item, icons) {
+  const d = item.picture ? buildDefs(item.picture.icons, icons) : '';
+  return d ? `<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">${d}</svg>` : '';
+}
+
 export function buildDefs(iconIds, icons) {
   if (!iconIds || !iconIds.length) return '';
   return '<defs>' + iconIds.map((id) => `<g id="${id}">${icons[id] || ''}</g>`).join('') + '</defs>';
 }
 
 // part: 'stem' or a choice id. Returns a standalone SVG string showing only that part.
-export function buildPictureSvg(item, icons, part = 'stem', label) {
+export function buildPictureSvg(item, icons, part = 'stem', label, withDefs = true) {
   const pic = item.picture;
   if (!pic) return '';
   const box = part === 'stem' ? pic.stemBox : (item.choices.find((c) => c.id === part) || {}).box;
@@ -175,7 +180,7 @@ export function buildPictureSvg(item, icons, part = 'stem', label) {
   open = open.replace(/\s(width|height)\s*=\s*"[^"]*"/gi, '');
   open = open.replace(/\s(role|aria-label)\s*=\s*"[^"]*"/gi, '');
   open = open.replace(/<svg\b/i, `<svg role="img" aria-label="${(label || (part === 'stem' ? 'Question picture' : 'Picture')).replace(/"/g, '&quot;')}"`);
-  return open + buildDefs(pic.icons, icons) + pic.svg.slice(m.index + m[0].length);
+  return open + (withDefs ? buildDefs(pic.icons, icons) : '') + pic.svg.slice(m.index + m[0].length);
 }
 
 export function choiceLabel(item, choiceId) {

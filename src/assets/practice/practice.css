@@ -80,3 +80,11 @@ fieldset.cp-choices legend{padding:0;font-weight:600;color:#14213D;margin-bottom
 @media (max-width:420px){.cp-btn,.cp button.cp-btn{flex:1 1 100%}.cp-card{padding:14px}}
 @media (prefers-reduced-motion:no-preference){.cp-bar>div{transition:width .25s}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.cp-choice input:checked+.cp-tile.is-right{border-color:#176B3A;background:#E6F6EC;box-shadow:inset 0 0 0 2px #176B3A}
+.cp-choice input:checked+.cp-tile.is-wrong{border-color:#A32020;background:#FDECEC;box-shadow:inset 0 0 0 2px #A32020}
+.cp-choice input:checked+.cp-tile.is-right .cp-badge{background:#176B3A;color:#fff}
+.cp-choice input:checked+.cp-tile.is-wrong .cp-badge{background:#A32020;color:#fff}
+.cp-pics.cp-big{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cp-pics.cp-big .cp-tile{min-height:180px}
+.cp-pics.cp-big .cp-tile svg{width:100%;max-height:200px}

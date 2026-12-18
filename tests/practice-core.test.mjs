@@ -58,13 +58,13 @@ test('back navigation keeps answers and can change them', () => {
   assert.equal(s.answers.q2, 'a');
   s = P.back(s); assert.equal(s.index, 0);
 });
-test('answer is locked after Check in each-question mode, not in end mode', () => {
+test('answer is locked after Check; end mode never shows Check so answers stay editable', () => {
   let s = fresh();
   s = P.checkAnswer(P.selectChoice(s, 'b'));
   assert.equal(P.checkResult(s).correct, false);
   assert.equal(P.selectChoice(s, 'a').answers.q1, 'b');
   let e = fresh({ mode: 'end' });
-  e = P.checkAnswer(P.selectChoice(e, 'b'));
+  e = P.selectChoice(e, 'b');
   assert.equal(P.selectChoice(e, 'a').answers.q1, 'a');
 });
 test('selecting does not reveal; check required', () => {
@@ -132,4 +132,18 @@ test('real grade 2 data (when present) scores 60 and frames every picture', asyn
   }
   for (let i = 0; i < 60; i++) { s = P.selectChoice(s, P.currentItem(s).correctChoiceIds[0]); s = P.next(s); }
   assert.equal(P.score(s).raw, '60 of 60');
+});
+test('checked answer stays locked after switching mode (regression)', () => {
+  let s = P.checkAnswer(P.selectChoice(fresh(), 'b'));
+  s = P.setMode(s, 'end');
+  assert.equal(P.selectChoice(s, 'a').answers.q1, 'b');
+  assert.equal(P.checkResult(s).correct, false);
+  s = P.setMode(s, 'each');
+  assert.equal(P.selectChoice(s, 'a').answers.q1, 'b');
+});
+test('defs-only svg builder and defs-free picture', () => {
+  const it = data.items[2];
+  assert.match(P.buildDefsSvg(it, data.icons), /aria-hidden="true"/);
+  assert.doesNotMatch(P.buildPictureSvg(it, data.icons, 'stem', 'x', false), /<defs>/);
+  assert.equal(P.buildDefsSvg(data.items[0], data.icons), '');
 });
