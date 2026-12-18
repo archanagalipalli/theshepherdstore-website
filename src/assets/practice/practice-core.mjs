@@ -148,9 +148,15 @@ export function answerReview(s) {
 // Letter badge for choice position.
 export const choiceLetter = (i) => String.fromCharCode(65 + i);
 
-// Text choices go 2x2 when every choice is 3 characters or fewer, otherwise one per row.
-export function textLayout(item) {
-  return item.choices.length > 0 && item.choices.every((c) => c.text !== null && c.text !== undefined && String(c.text).length <= 3) ? 'grid' : 'list';
+// Text choices go in two columns only when every choice is 3 characters or fewer AND the grade is
+// Kindergarten, 1 or 2 (earlyGrade, default true); otherwise one per row.
+export function textLayout(item, earlyGrade = true) {
+  return earlyGrade && item.choices.length > 0 && item.choices.every((c) => c.text !== null && c.text !== undefined && String(c.text).length <= 3) ? 'grid' : 'list';
+}
+
+// Kindergarten, Grade 1 and Grade 2 questions are read aloud by an adult.
+export function isEarlyGrade(data) {
+  return (data.gradeKeys || []).some((k) => ['kindergarten', 'grade-1', 'grade-2'].includes(k));
 }
 
 // ---- SVG framing -------------------------------------------------------------------------------

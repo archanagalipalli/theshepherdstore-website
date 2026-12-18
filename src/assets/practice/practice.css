@@ -88,3 +88,18 @@ fieldset.cp-choices legend{padding:0;font-weight:600;color:#14213D;margin-bottom
 .cp-pics.cp-big{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 .cp-pics.cp-big .cp-tile{min-height:180px}
 .cp-pics.cp-big .cp-tile svg{width:100%;max-height:200px}
+
+.cp-series ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.cp-series li{min-width:48px;padding:8px 12px;border:2px solid #B9C6DE;border-radius:10px;background:#fff;text-align:center;font-weight:700;font-size:22px}
+.cp-series .cp-series-q{border-style:dashed;color:#4A5878}
+.cp-grades ul{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
+.cp-grades a{display:inline-block;padding:10px 0}
+.cp-cards{list-style:none;margin:12px 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cp-cards li{border:2px solid #D5DEEE;border-radius:14px;background:#fff}
+.cp-cards a{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px;font:800 18px Nunito,sans-serif;text-decoration:none;color:#14213D;border-radius:12px}
+.cp-cards a:hover{background:#EEF4FF}
+.cp-cards li.cp-soon{padding:14px;background:#F6F8FC}
+.cp-cards li.cp-soon b{display:block;font:800 18px Nunito,sans-serif;color:#14213D}
+.cp-badge-soon{display:inline-block;margin-top:6px;padding:2px 10px;border-radius:999px;background:#FFF4D6;border:1px solid #E0B23A;font-size:13px;font-weight:700;color:#14213D}
+.cp-faq details{border-top:1px solid #D5DEEE;padding:4px 0}
+.cp-faq summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:#14213D}
