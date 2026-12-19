@@ -99,7 +99,7 @@ function modeFieldset() {
 function startView() {
   return h('div', null,
     h('h2', { id: 'cp-q-heading', tabindex: '-1', class: 'cp-q' }, 'Ready when you are'),
-    h('p', null, `${P.total(S)} questions, untimed. ${P.isEarlyGrade(S.data) ? 'An adult reads each question aloud.' : 'Read each question yourself, or use the Read aloud button if your device supports it.'} Choosing an answer does not show whether it is right: press "Check answer" when you are ready.`),
+    h('p', null, `${P.total(S)} questions, untimed. ${P.isEarlyGrade(S.data) ? 'An adult reads each question aloud.' : 'Read each question yourself, or use the Read aloud button if your device supports it.'} Choosing an answer does not show whether it is right: press "Submit" when you are ready.`),
     modeFieldset(),
     h('div', { class: 'cp-row' }, btn('Start practice', () => { ui.view = 'question'; draw('#cp-q-heading', 'Practice started.'); }, 'cp-btn-primary', { id: 'cp-start' })));
 }
@@ -207,7 +207,8 @@ function questionView() {
   const nav = h('div', { class: 'cp-nav' },
     ibtn('back', 'Back', () => go(() => P.back(S)), '', { disabled: P.isFirst(S) }),
     ibtn('skip', 'Skip', () => go(() => P.skip(S)), '', { disabled: last || !!chosen }));
-  if (!last) nav.append(ibtn('flag', 'Finish', tryFinish, ''));
+  if (ui.fromResults) nav.append(ibtn('flag', 'Results', () => { S = P.finish(S); ui.view = 'results'; ui.fromResults = false; draw('#cp-results-heading', 'Results are shown.'); }, ''));
+  else if (!last || needsCheck) nav.append(ibtn('flag', 'Finish', tryFinish, ''));
   nav.append(ibtn('restart', 'Restart', () => confirmDialog('Restart and clear all answers? This cannot be undone. Use this on a shared device.', 'Restart', doRestart), 'cp-quiet', {}, { iconOnly: true }));
   wrap.append(nav);
   wrap.append(modeFieldset());
@@ -248,7 +249,7 @@ function resultsView() {
       h('h4', { style: 'margin:0;color:#14213D' }, `Question ${r.number}: ${mark}`),
       h('p', { style: 'margin:4px 0' }, r.chosenId ? `Your answer: ${letter(r.chosenId)}. ` : 'No answer given. ', `Correct answer: ${letter(r.correctId)}.`),
       h('p', { style: 'margin:4px 0' }, r.explanation),
-      h('div', { class: 'cp-row' }, btn('Go to this question', () => { S = { ...P.goTo(S, r.index), finished: false }; ui.view = 'question'; ui.forceDirections = false; draw('#cp-q-heading', `Question ${r.number}`); })));
+      h('div', { class: 'cp-row' }, btn('Go to this question', () => { S = { ...P.goTo(S, r.index), finished: false, checked: Object.fromEntries(S.order.map((id) => [id, true])) }; ui.fromResults = true; ui.view = 'question'; ui.forceDirections = false; draw('#cp-q-heading', `Question ${r.number}`); })));
   });
   return h('div', null,
     h('h2', { id: 'cp-results-heading', tabindex: '-1', class: 'cp-q' }, 'Your practice results'),

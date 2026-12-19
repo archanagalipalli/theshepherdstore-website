@@ -30,7 +30,7 @@
 .cp-stem p{margin:4px 0}
 .cp-pic{margin:12px 0;text-align:center}
 .cp-pic svg{max-width:100%;height:auto;max-height:240px;width:auto}
-.cp-pic-stem svg{width:100%;max-width:520px;max-height:260px}
+.cp-pic-stem svg{width:auto;max-width:520px;max-height:260px}
 fieldset.cp-choices{border:0;margin:12px 0 0;padding:0;min-width:0}
 fieldset.cp-choices legend{padding:0;font-weight:600;color:#14213D;margin-bottom:8px}
 .cp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -116,6 +116,8 @@ fieldset.cp-choices legend{padding:0;font-weight:600;color:#14213D;margin-bottom
 .cp .cp-nav button.cp-ib-only{flex:none;width:48px;min-width:48px;padding:0;border-width:1px;border-color:#B9C6DE;color:#33415C}
 .cp-nav .cp-ico svg{width:19px;height:19px}
 .cp-ib-only{position:relative}
+@media (max-width:359px){.cp .cp-nav button.cp-btn:not(.cp-ib-only) .cp-ico{display:none}}
+.cp dialog{margin:auto}
 .cp-ib-only:hover::after,.cp-ib-only:focus-visible::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#14213D;color:#fff;font:500 13px Inter,system-ui,sans-serif;padding:6px 10px;border-radius:8px;white-space:nowrap;pointer-events:none;z-index:5}
 .cp-buttons .cp-btn{flex:1 1 240px}
 @media (max-width:520px){.cp-buttons{flex-direction:column}.cp-buttons .cp-btn{flex:none;width:100%}}

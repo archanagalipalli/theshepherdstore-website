@@ -26,3 +26,12 @@ test('free practice hub has a single combined notice', () => {
   assert.equal(marks(p.h), 3); // one paragraph naming CogAT, NNAT and OLSAT
   assert.equal((p.h.match(/<p[^>]*>[^<]*registered trademark/g) || []).length, 1);
 });
+
+test('Fluent Emoji credit appears on OLSAT sets that use emoji pictures, and not on text-only sets', () => {
+  for (const k of ['kindergarten', 'grade-1', 'grade-2']) assert.match(fs.readFileSync(`_site/olsat-practice-test/${k}/index.html`, 'utf8'), /Microsoft Fluent Emoji/, k);
+  for (const k of ['grade-3', 'grade-4-5', 'grade-6-8']) assert.doesNotMatch(fs.readFileSync(`_site/olsat-practice-test/${k}/index.html`, 'utf8'), /Fluent Emoji/, k);
+});
+
+test('no page still tells people to press "Check answer"', () => {
+  for (const p of pages) assert.doesNotMatch(p.h, /Check answer|check your answer/i, p.url);
+});

@@ -40,7 +40,7 @@ eleventyComputed:
 <ul>
 {% for b in g.batteries %}<li><strong>{{ b.title }}:</strong> {% for s in b.sections %}{{ s.title | lower }} ({{ s.count }}){% if not loop.last %}, {% endif %}{% endfor %}.</li>
 {% endfor %}</ul>
-<p>{{ g.kindText }} Each question has its own explanation, shown after you check your answer.</p>
+<p>{{ g.kindText }} Each question has its own explanation, shown after you submit your answer.</p>
 {% set d = g.batteries[0].sections[0] %}<p>Every section starts with directions. For example, the {{ d.title | lower }} directions read: &ldquo;{{ d.directions }}&rdquo;</p>
 {% if g.early %}<p>At {{ g.label }} an adult reads the directions and the questions aloud, and the child answers by pointing to or naming a choice. A "Read aloud" button is available if your device supports it.</p>
 {% else %}<p>At {{ g.label }} a child can read the questions independently. A parent can also use the "Read aloud" button, if your device supports it, to hear the directions and each question.</p>
