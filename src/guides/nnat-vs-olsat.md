@@ -1,9 +1,15 @@
 ---
-title: "NNAT vs OLSAT: What Is the Difference?"
+layout: guide.njk
+brand: cognitakids
+tags: guide
+order: 4
+appFor: ALL
+guideTitle: "NNAT vs OLSAT: What Is the Difference?"
+title: "NNAT vs OLSAT: What Is the Difference? | Cognita Kids"
 description: "NNAT or OLSAT? A plain comparison of what each test measures, how the levels work, and how to try free practice questions in the style of each."
-slug: nnat-vs-olsat
-targetQuery: "nnat vs olsat"
-status: draft
+permalink: /guides/nnat-vs-olsat/
+canonical: https://theshepherdstore.com/guides/nnat-vs-olsat/
+jsonld: {"@context": "https://schema.org", "@type": "Article", "headline": "NNAT vs OLSAT: What Is the Difference?", "description": "NNAT or OLSAT? A plain comparison of what each test measures, how the levels work, and how to try free practice questions in the style of each.", "datePublished": "2026-12-18", "author": {"@type": "Organization", "name": "Cognita Kids"}, "publisher": {"@type": "Organization", "name": "The Shepherd Store LLC"}, "mainEntityOfPage": "https://theshepherdstore.com/guides/nnat-vs-olsat/"}
 ---
 
 # NNAT and OLSAT: What Is the Difference?
@@ -15,7 +21,7 @@ If your child's school mentions the NNAT or the OLSAT, you may wonder how the tw
 | | NNAT | OLSAT |
 | --- | --- | --- |
 | Full name | Naglieri Nonverbal Ability Test | Otis-Lennon School Ability Test |
-| What it uses | Shapes, figures and patterns, with no words in the questions | A verbal part and a nonverbal part |
+| What it uses | Shapes, figures and patterns, with no words in the questions | Verbal, nonverbal and quantitative reasoning questions |
 | What it looks at | Nonverbal reasoning | General reasoning, both with and without language |
 | Publisher | Pearson | Pearson |
 
@@ -26,13 +32,13 @@ The NNAT is a nonverbal test. Children look at designs and decide what fits. The
 - **Pattern completion:** a design has a piece missing, and the child picks the piece that fits.
 - **Reasoning by analogy:** a pair of shapes changes in some way, and the child applies the same change to a new shape.
 - **Serial reasoning:** a series of shapes follows a rule, and the child chooses what comes next.
-- **Spatial visualization:** the child imagines how shapes combine, turn or fit together.
+- **Spatial visualization:** the child imagines how shapes combine to make a new figure.
 
 Because the questions do not depend on reading, the NNAT is sometimes used with children who are still learning English or who are early readers. It can also give a view of reasoning that is not tied to vocabulary. A nonverbal test does not measure everything, however. Children who are strong with words may not stand out on it, and children who are strong with shapes may not stand out on a verbal test.
 
 ## The OLSAT: verbal and nonverbal reasoning
 
-The OLSAT has two parts, so it gives a broader picture than a purely nonverbal test.
+The OLSAT mixes verbal, nonverbal and quantitative reasoning, so it gives a broader picture than a purely nonverbal test. Our practice sets group the questions into a verbal part and a nonverbal part, with the number questions in the nonverbal part.
 
 - **The verbal part** includes questions about following directions, understanding how words relate, completing sentences, and reasoning with information given in words.
 - **The nonverbal part** includes pictures and figures: finding patterns, working out what comes next, spotting the shape that is different, and reasoning about numbers and quantities.

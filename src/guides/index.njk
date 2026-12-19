@@ -1,0 +1,27 @@
+---
+layout: base.njk
+brand: cognitakids
+title: 'Parent Guides to Gifted Testing | Cognita Kids'
+description: 'Plain-language parent guides to the CogAT, NNAT and OLSAT: what the tests measure, how to read CogAT scores, and how to prepare calmly, with free practice for every grade.'
+permalink: /guides/
+canonical: 'https://theshepherdstore.com/guides/'
+---
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><span aria-current="page">Parent guides</span></li>
+</ol></nav>
+<h1>Parent Guides to Gifted Testing</h1>
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">Calm, plain answers</h2>
+<p>Short guides for parents whose child is about to take the CogAT, NNAT or OLSAT. They explain what the tests are, how to read the results and how to practice without cramming. Each guide links to free practice for every grade.</p>
+</section>
+<ul class="cp-cards" style="grid-template-columns:1fr">
+{% for g in collections.guide | sort(false, false, 'order') %}<li><a href="{{ g.url }}" style="flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;gap:4px"><span>{{ g.data.guideTitle }}</span><span style="font:400 15px Inter,sans-serif;color:#33415C">{{ g.data.description }}</span></a></li>
+{% endfor %}</ul>
+{% set appFor = "ALL" %}{% include "app-card.njk" %}
+<section class="cp-notes" aria-label="Notices">
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and Naglieri Nonverbal Ability Test® are registered trademarks of NCS Pearson, Inc. or its affiliates. OLSAT® and Otis-Lennon School Ability Test® are registered trademarks of Pearson Education, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC, Riverside Insights or Pearson. All practice questions are original.</p>
+</section>
+</main>

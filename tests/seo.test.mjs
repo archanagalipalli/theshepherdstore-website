@@ -167,34 +167,41 @@ test('no analytics, cookies or third-party scripts on practice pages', () => {
   }
 });
 
-test('guide drafts are not built, not in the sitemap and not linked from live pages', () => {
-  assert.ok(existsSync(join(root, 'src/_drafts/guides/README.md')));
-  const drafts = readdirSync(join(root, 'src/_drafts/guides')).filter((f) => f.endsWith('.md') && f !== 'README.md');
-  assert.equal(drafts.length, 4);
-  assert.ok(!existsSync(join(out, '_drafts')) && !existsSync(join(out, 'guides')));
-  const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
-  const files = walk(out).filter((f) => /\.(html|xml|txt)$/.test(f));
-  for (const f of files) {
-    const txt = readFileSync(f, 'utf8');
-    assert.doesNotMatch(txt, /\/guides\//, f);
-    for (const d of drafts) {
-      const slug = readFileSync(join(root, 'src/_drafts/guides', d), 'utf8').match(/^slug: (.+)$/m)[1];
-      assert.ok(!txt.includes(slug), `${f} mentions draft ${slug}`);
-    }
+const GUIDES = ['what-is-the-cogat', 'cogat-scores-explained', 'how-to-prepare-for-the-cogat', 'nnat-vs-olsat'];
+
+test('parent guides are built, in the sitemap, linked from the hub, with one notice, breadcrumb and Article markup', () => {
+  const sm = readFileSync(join(out, 'sitemap.xml'), 'utf8');
+  assert.ok(sm.includes('/guides/</loc>'));
+  const hub = readFileSync(join(out, 'guides/index.html'), 'utf8');
+  for (const slug of GUIDES) {
+    const f = join(out, 'guides', slug, 'index.html');
+    assert.ok(existsSync(f), slug);
+    const h = readFileSync(f, 'utf8');
+    assert.ok(sm.includes(`/guides/${slug}/</loc>`), slug + ' sitemap');
+    assert.ok(hub.includes(`href="/guides/${slug}/"`), slug + ' hub link');
+    assert.equal((h.match(/not affiliated with, sponsored by, or endorsed by/g) || []).length, 1, slug + ' notice');
+    assert.equal((h.match(/<h1[ >]/g) || []).length, 1, slug + ' h1');
+    const ld = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    assert.ok(ld.some((x) => x['@type'] === 'Article'), slug + ' Article');
+    assert.ok(ld.some((x) => x['@type'] === 'BreadcrumbList' && x.itemListElement.length === 3), slug + ' breadcrumb');
+    assert.match(h, /rel="canonical" href="https:\/\/theshepherdstore\.com\/guides\//);
+    assert.match(h, /\]?href="\/(cogat|nnat|olsat)-practice-test\//);
+    const words = h.match(/<article>([\s\S]*?)<\/article>/)[1].replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+    assert.ok(words >= 700 && words <= 1200, `${slug} ${words} words`);
   }
+  assert.ok(!existsSync(join(out, '_drafts')));
 });
 
-test('guide drafts: front matter limits and word counts', () => {
-  const dir = join(root, 'src/_drafts/guides');
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.md') && x !== 'README.md')) {
-    const txt = readFileSync(join(dir, f), 'utf8');
-    const fm = Object.fromEntries([...txt.match(/^---\n([\s\S]*?)\n---/)[1].matchAll(/^(\w+): "?(.*?)"?$/gm)].map((m) => [m[1], m[2]]));
-    assert.ok(fm.title.length <= 60, f + ' title ' + fm.title.length);
-    assert.ok(fm.description.length <= 155, f + ' description ' + fm.description.length);
-    assert.ok(fm.slug && fm.targetQuery, f);
-    const words = txt.replace(/^---[\s\S]*?---/, '').split(/\s+/).filter(Boolean).length;
-    assert.ok(words >= 700 && words <= 1100, `${f} has ${words} words`);
-    assert.match(txt, /not affiliated with, sponsored by, or endorsed by/);
-    assert.match(txt, /\]\(\/(cogat|nnat|olsat)-practice-test\//);
+test('NNAT/OLSAT guide makes no claim that the app has NNAT or OLSAT; broken links check for guide pages', () => {
+  const h = readFileSync(join(out, 'guides/nnat-vs-olsat/index.html'), 'utf8');
+  const card = h.match(/<aside class="app-card"[\s\S]*?<\/aside>/)[0];
+  assert.doesNotMatch(card, /NNAT|OLSAT/);
+  for (const slug of GUIDES) {
+    const t = readFileSync(join(out, 'guides', slug, 'index.html'), 'utf8');
+    for (const m of t.matchAll(/href="(\/[^"#?]*)"/g)) {
+      const p = m[1];
+      if (/\.(png|pdf|css|js|svg)$/.test(p)) continue;
+      assert.ok(existsSync(join(out, p, p.endsWith('/') ? 'index.html' : '')), `${slug} links to missing ${p}`);
+    }
   }
 });
