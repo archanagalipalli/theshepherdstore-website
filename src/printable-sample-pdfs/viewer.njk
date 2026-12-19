@@ -38,11 +38,15 @@ eleventyComputed:
 </div>
 </section>
 
+{% set appFor = it.code %}{% include "app-card.njk" %}
+
 <section aria-labelledby="view" class="pdf-view">
 <h2 id="view">View the PDF</h2>
 <iframe class="pdf-frame" src="{{ it.file }}" title="{{ it.label }} {{ it.code }}-style printable practice test (PDF)" loading="lazy"></iframe>
 <p class="pdf-note">If the PDF does not show, use "Open the PDF" above.</p>
 </section>
+
+{% include "app-card.njk" %}
 
 <nav class="cp-grades" aria-label="Other grades">
 <ul>

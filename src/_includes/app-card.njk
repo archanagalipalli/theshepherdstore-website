@@ -1,0 +1,11 @@
+<style>
+.app-card{box-sizing:border-box;margin:20px 0;padding:18px 20px;border:2px solid #14213D;border-radius:14px;background:#FFF6DB}
+.app-card h2,.app-card h3{margin:0 0 6px;font:800 21px Nunito,sans-serif}
+.app-card p{margin:0 0 12px;color:#33415C}
+.app-card .cp-btn{margin:0}
+</style>
+<aside class="app-card" aria-label="Cognita Kids app">
+<h3>{% if appFor == 'CogAT' %}Practice on iPhone and iPad too{% else %}Get the Cognita Kids app{% endif %}</h3>
+<p>{% if appFor == 'CogAT' %}The Cognita Kids app has a free 60-question CogAT practice test for every grade, Kindergarten to Grade 8, with a score report for parents and every answer explained.{% else %}The Cognita Kids app for iPhone and iPad has free CogAT practice for every grade, Kindergarten to Grade 8, with a score report for parents and every answer explained.{% endif %}</p>
+<a class="cp-btn cp-btn-primary" href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Download the Cognita Kids app</a>
+</aside>

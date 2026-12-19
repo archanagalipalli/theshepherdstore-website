@@ -17,7 +17,7 @@ test('hub lists every PDF page under CogAT, NNAT and OLSAT', () => {
   for (const id of ['cogat', 'nnat', 'olsat']) assert.ok(h.includes(`id="${id}"`));
 });
 
-test('each grade page embeds a real PDF that exists, with open and download links, one notice, no app link', () => {
+test('each grade page embeds a real PDF that exists, with open and download links, one notice, app card with no NNAT/OLSAT claim', () => {
   for (const [t, keys] of Object.entries(SETS)) for (const k of keys) {
     const h = read(`/printable-sample-pdfs/${t}/${k}/index.html`);
     const m = h.match(/<iframe class="pdf-frame" src="([^"]+)"/);
@@ -28,7 +28,9 @@ test('each grade page embeds a real PDF that exists, with open and download link
     assert.ok(h.includes('Open the PDF') && h.includes(' download>'));
     assert.equal((h.match(/registered trademarks? of/g) || []).length, 1, `${t} ${k} notice`);
     assert.ok(h.includes(MARKS[t]));
-    assert.ok(!h.includes('apps.apple.com'), 'no app link');
+    assert.ok(h.includes('apps.apple.com/app/id6838017651'), 'app link');
+    assert.equal((h.match(/class="app-card"/g) || []).length, 2, 'two app cards');
+    if (t !== 'cogat') assert.ok(!/NNAT|OLSAT/.test(h.match(/<aside class="app-card"[\s\S]*?<\/aside>/)[0]), 'app card makes no NNAT/OLSAT claim');
     assert.ok(h.includes(`/${t}-practice-test/${k}/`), 'links to the online practice');
   }
 });
