@@ -39,6 +39,10 @@ function svgNode(markup) {
   svg.querySelectorAll('*').forEach((n) => [...n.attributes].forEach((a) => {
     if (/^on/i.test(a.name) || /^\s*javascript:/i.test(a.value)) n.removeAttribute(a.name);
   }));
+  // The picture's own width/height ratio, so CSS can cap the height without letting the SVG viewport grow wider than its
+  // viewBox (a wider viewport would show neighbouring artwork beside the crop).
+  const vb = (svg.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number);
+  if (vb.length === 4 && vb[2] > 0 && vb[3] > 0) svg.setAttribute('style', `--ar:${Math.round((vb[2] / vb[3]) * 10000) / 10000}`);
   return document.importNode(svg, true);
 }
 
@@ -150,7 +154,18 @@ function questionView() {
     if (it.kind === 'series') {
       wrap.append(h('div', { class: 'cp-stem cp-series', role: 'group', 'aria-label': 'Number series: ' + it.stem.join(', ') + ', then what comes next' },
         h('ol', { 'aria-hidden': 'true' }, it.stem.map((n) => h('li', null, n)), h('li', { class: 'cp-series-q' }, '?'))));
-    } else wrap.append(h('div', { class: 'cp-stem' }, it.stem.map((l) => h('p', null, l))));
+    } else {
+      const grid = P.stemGrid(it, S.data.test);
+      if (grid && grid.length > 1) {
+        // Several rows: a real table, so columns line up and screen readers can read it row by row.
+        wrap.append(h('div', { class: 'cp-stem cp-stem-grid' },
+          h('table', { class: 'cp-grid-table', 'aria-label': 'Question rows' },
+            h('tbody', null, grid.map((row) => h('tr', null, row.map((c) => h('td', { class: c === '?' ? 'cp-q-cell' : null }, c))))))));
+      } else if (grid) {
+        // One row of items: each item is its own cell and the row wraps on a narrow screen.
+        wrap.append(h('div', { class: 'cp-stem cp-stem-row' }, h('p', null, grid[0].map((c, i) => [i ? ' ' : '', h('span', { class: 'cp-cell' + (c === '?' ? ' cp-q-cell' : '') }, c)]).flat())));
+      } else wrap.append(h('div', { class: 'cp-stem' }, it.stem.map((l) => h('p', null, l))));
+    }
   }
   if (it.picture) {
     const defs = svgNode(P.buildDefsSvg(it, S.data.icons));
@@ -165,7 +180,7 @@ function questionView() {
       rows = h('div', { class: 'cp-split' });
       split.boxes.forEach((b, i) => {
         const r = svgNode(P.buildPictureSvg(it, S.data.icons, 'stem', i === 0 ? 'Question picture, first row' : 'Question picture, second row', false, b));
-        if (r) { r.setAttribute('style', `width:${Math.round((b[2] / split.boxes[0][2]) * 1000) / 10}%`); rows.append(r); }
+        if (r) { r.setAttribute('style', (r.getAttribute('style') || '') + `;width:${Math.round((b[2] / split.boxes[0][2]) * 1000) / 10}%`); rows.append(r); }
       });
     }
     if (svg) wrap.append(h('div', { class: 'cp-pic cp-pic-stem' + (rows ? ' cp-has-split' : '') }, svg, rows));

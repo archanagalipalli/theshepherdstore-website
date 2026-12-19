@@ -28,6 +28,13 @@
 .cp-prompt{font-size:20px;font-weight:600;color:#14213D;margin:8px 0}
 .cp-stem{font-size:22px;margin:8px 0;padding:12px;background:#EEF4FF;border-radius:10px;color:#14213D}
 .cp-stem p{margin:4px 0}
+.cp-stem-grid{padding:8px;overflow-x:auto}
+.cp .cp-grid-table{border-collapse:separate;border-spacing:6px;width:auto;margin:0 auto;font-size:22px;font-variant-numeric:tabular-nums}
+.cp .cp-grid-table td{min-width:2.2em;padding:6px 14px;border:2px solid #B9C6DE;vertical-align:middle;border-radius:8px;background:#fff;text-align:center;font-weight:700;overflow-wrap:anywhere}
+.cp .cp-grid-table td.cp-q-cell,.cp-cell.cp-q-cell{border-style:dashed;color:#4A5878}
+.cp-stem-row p{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0}
+.cp-cell{display:inline-block;min-width:2.2em;padding:6px 12px;border:2px solid #B9C6DE;border-radius:8px;background:#fff;text-align:center;font-weight:700;font-size:22px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+@media (max-width:420px){.cp .cp-grid-table{border-spacing:4px;font-size:19px}.cp .cp-grid-table td{padding:6px 7px;font-size:19px;min-width:1.8em}.cp-cell{padding:5px 8px;font-size:19px}}
 .cp-pic{margin:12px 0;text-align:center}
 .cp-pic svg{max-width:100%;height:auto;max-height:240px;width:auto}
 .cp-pic-stem svg{width:auto;max-width:520px;max-height:260px}
@@ -87,7 +94,7 @@ fieldset.cp-choices legend{padding:0;font-weight:600;color:#14213D;margin-bottom
 .cp-choice input:checked+.cp-tile.is-wrong .cp-badge{background:#A32020;color:#fff}
 .cp-pics.cp-big{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 .cp-pics.cp-big .cp-tile{min-height:180px}
-.cp-pics.cp-big .cp-tile svg{width:100%;max-height:200px}
+.cp-pics.cp-big .cp-tile svg{width:min(100%,calc(200px*var(--ar,1)));max-height:none}
 
 .cp-series ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .cp-series li{min-width:48px;padding:8px 12px;border:2px solid #B9C6DE;border-radius:10px;background:#fff;text-align:center;font-weight:700;font-size:22px}

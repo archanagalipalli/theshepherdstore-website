@@ -159,6 +159,19 @@ export function spokenText(item) {
   return parts.filter(Boolean).join(' ');
 }
 
+// Number-grid / number-rule rows ("17   13", "1   2   3   ?") keep their columns when the stem has 2 or more spaces between
+// cells. Returns an array of rows, each an array of cell strings, or null when the stem should stay plain text.
+// CogAT stems are never changed (Grade 3-8 word lists use the same 3-space gap and keep their current look), number
+// series have their own boxes, and a stem with no wide gap is left alone.
+export function stemGrid(item, test = '') {
+  if (!item || /^cogat$/i.test(test) || item.kind === 'series') return null;
+  const st = item.stem;
+  if (!Array.isArray(st) || !st.length || !st.every((r) => typeof r === 'string')) return null;
+  if (!st.some((r) => /\S {2,}\S/.test(r))) return null;
+  const rows = st.map((r) => r.trim().split(/ {2,}/).filter((c) => c !== ''));
+  return rows.every((r) => r.length) ? rows : null;
+}
+
 // Letter badge for choice position.
 export const choiceLetter = (i) => String.fromCharCode(65 + i);
 
