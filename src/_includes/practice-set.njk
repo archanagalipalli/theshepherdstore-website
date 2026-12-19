@@ -25,6 +25,7 @@
 
 <noscript><p class="cp-noscript">The interactive practice needs JavaScript. You can browse the <a href="/{{ t.slug }}/">other free {{ t.code }} practice levels</a> instead.</p></noscript>
 
+{% set promoTest = t.code %}{% include "practice-promo.njk" %}
 <section id="practice" class="cp-app" aria-label="Practice" data-src="{{ g.file }}" data-set="{{ g.setId }}" data-test="{{ t.code }}" data-hub="/{{ t.slug }}/" data-early="{{ 'yes' if g.early else 'no' }}">
 <div id="cp-root" class="cp-card"><p class="cp-muted">Loading the practice...</p></div>
 <div id="cp-live" class="cp-sr" role="status" aria-live="polite" aria-atomic="true"></div>

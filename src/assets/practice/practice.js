@@ -10,6 +10,8 @@ const TEST = app.dataset.test || 'CogAT';
 const HUB = app.dataset.hub || '/cogat-practice-test/';
 const canSpeak = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
 
+const APP_URL = 'https://apps.apple.com/app/id6838017651';
+const ETSY_URL = 'https://www.etsy.com/shop/CognitaKids';
 let S = null;
 let ui = { view: 'start', reviewOpen: false, forceDirections: false };
 
@@ -156,10 +158,20 @@ function questionView() {
   }
   if (it.picture) {
     const svg = svgNode(P.buildPictureSvg(it, S.data.icons, 'stem', 'Question picture', false));
-    if (svg) wrap.append(h('div', { class: 'cp-pic cp-pic-stem' }, svg));
+    // Wide figure rows are shown as two bigger rows on phones (CSS picks which version is visible).
+    const split = P.splitStemBox(it.picture.stemBox, it.prompt);
+    let rows = null;
+    if (split) {
+      rows = h('div', { class: 'cp-split' });
+      split.boxes.forEach((b, i) => {
+        const r = svgNode(P.buildPictureSvg(it, S.data.icons, 'stem', i === 0 ? 'Question picture, first row' : 'Question picture, second row', false, b));
+        if (r) { r.setAttribute('style', `width:${Math.round((b[2] / split.boxes[0][2]) * 1000) / 10}%`); rows.append(r); }
+      });
+    }
+    if (svg) wrap.append(h('div', { class: 'cp-pic cp-pic-stem' + (rows ? ' cp-has-split' : '') }, svg, rows));
   }
   const fs = h('fieldset', { class: 'cp-choices' }, h('legend', null, 'Choices'));
-  const grid = h('div', { class: layout });
+  const grid = h('div', { class: layout + (layout.startsWith('cp-pics') ? ' cp-n' + it.choices.length : '') });
   it.choices.forEach((c, i) => {
     const letter = P.choiceLetter(i);
     const tile = h('span', { class: 'cp-tile' + (res && c.id === res.correctId ? ' is-right' : '') + (res && !res.correct && c.id === res.chosenId ? ' is-wrong' : '') },
@@ -236,21 +248,60 @@ function doRestart() {
   draw('#cp-q-heading', 'Practice restarted. All answers cleared.');
 }
 
-function resultsView() {
-  const sc = P.score(S);
-  const rows = (list, first) => h('table', null,
-    h('thead', null, h('tr', null, h('th', { scope: 'col' }, first), h('th', { scope: 'col' }, 'Correct'))),
-    h('tbody', null, list.map((r) => h('tr', null, h('th', { scope: 'row' }, r.title || r.battery), h('td', null, `${r.correct} of ${r.total}`)))));
-  const review = P.answerReview(S).map((r) => {
+const STATUS = {
+  correct: { icon: '\u2713', word: 'Correct' },
+  incorrect: { icon: '\u2717', word: 'Not quite' },
+  skipped: { icon: '\u2013', word: 'Skipped' },
+  unanswered: { icon: '\u25CB', word: 'Not answered' },
+};
+const rowStatus = (r) => (r.outcome === 'skipped' ? (r.status === 'skipped' ? 'skipped' : 'unanswered') : r.outcome);
+
+function goToQuestion(r) {
+  S = { ...P.goTo(S, r.index), finished: false, checked: Object.fromEntries(S.order.map((id) => [id, true])) };
+  ui.fromResults = true; ui.view = 'question'; ui.forceDirections = false;
+  draw('#cp-q-heading', `Question ${r.number}`);
+}
+
+function reviewRows(onlyReview) {
+  const rows = P.answerReview(S).map((r) => ({ r, st: rowStatus(r) })).filter(({ st }) => !onlyReview || st !== 'correct');
+  if (!rows.length) return [h('li', { class: 'cp-rv-none' }, 'Nothing to review. Every question was answered correctly.')];
+  return rows.map(({ r, st }) => {
     const it = S.itemById[r.id];
     const letter = (id) => { const i = it.choices.findIndex((c) => c.id === id); return i < 0 ? '' : `${P.choiceLetter(i)}${it.choices[i].text ? ': ' + it.choices[i].text : ''}`; };
-    const mark = r.outcome === 'correct' ? '\u2713 Correct' : r.outcome === 'incorrect' ? '\u2717 Incorrect' : '\u2013 Skipped';
-    return h('div', { class: 'cp-ans' },
-      h('h4', { style: 'margin:0;color:#14213D' }, `Question ${r.number}: ${mark}`),
-      h('p', { style: 'margin:4px 0' }, r.chosenId ? `Your answer: ${letter(r.chosenId)}. ` : 'No answer given. ', `Correct answer: ${letter(r.correctId)}.`),
-      h('p', { style: 'margin:4px 0' }, r.explanation),
-      h('div', { class: 'cp-row' }, btn('Go to this question', () => { S = { ...P.goTo(S, r.index), finished: false, checked: Object.fromEntries(S.order.map((id) => [id, true])) }; ui.fromResults = true; ui.view = 'question'; ui.forceDirections = false; draw('#cp-q-heading', `Question ${r.number}`); })));
+    const lt = (id) => { const i = it.choices.findIndex((c) => c.id === id); return i < 0 ? '\u2013' : P.choiceLetter(i); };
+    const m = STATUS[st];
+    return h('li', null, h('details', { class: 'cp-rv cp-rv-' + st },
+      h('summary', null,
+        h('span', { class: 'cp-rv-num' }, `Question ${r.number}`),
+        h('span', { class: 'cp-rv-st' }, h('span', { 'aria-hidden': 'true' }, m.icon + ' '), m.word),
+        h('span', { class: 'cp-rv-ans' }, (r.chosenId ? `Your answer: ${lt(r.chosenId)}` : 'No answer'))),
+      h('div', { class: 'cp-rv-body' },
+        h('p', null, r.chosenId ? `Your answer: ${letter(r.chosenId)}. ` : 'No answer given. ', h('strong', null, `Correct answer: ${letter(r.correctId)}.`)),
+        h('p', null, r.explanation),
+        h('button', { type: 'button', class: 'cp-btn', 'aria-label': `Go to question ${r.number}`, onclick: () => goToQuestion(r) }, `Go to question ${r.number}`))));
   });
+}
+
+function promoCard() {
+  const link = (href, text) => h('a', { href, target: '_blank', rel: 'noopener' }, text);
+  return h('div', { class: 'cp-more-card' },
+    h('h3', null, 'Want more practice?'),
+    TEST === 'CogAT'
+      ? h('p', null, 'Try the ', link(APP_URL, 'Cognita Kids app for iPhone and iPad'), ' or ', link(ETSY_URL, 'printable practice tests on Etsy'), '.')
+      : h('p', null, 'Find ', link(ETSY_URL, `printable ${TEST}-style practice tests on Etsy`), '.'));
+}
+
+function resultsView() {
+  const sc = P.score(S);
+  const table = (list, first) => h('table', null,
+    h('thead', null, h('tr', null, h('th', { scope: 'col' }, first), h('th', { scope: 'col' }, 'Correct'))),
+    h('tbody', null, list.map((r) => h('tr', null, h('th', { scope: 'row' }, r.title || r.battery), h('td', null, `${r.correct} of ${r.total}`)))));
+  const restart = () => confirmDialog('Restart and clear all answers? This cannot be undone. Use this on a shared device.', 'Restart', doRestart);
+  const back = () => { S = { ...S, finished: false }; ui.view = 'question'; draw('#cp-q-heading'); };
+  const list = h('ul', { class: 'cp-rv-list', id: 'cp-rv-list' }, reviewRows(!!ui.onlyReview));
+  const filter = h('label', { class: 'cp-filter' },
+    h('input', { type: 'checkbox', id: 'cp-filter', checked: !!ui.onlyReview, onchange: (e) => { ui.onlyReview = e.target.checked; list.replaceChildren(...reviewRows(ui.onlyReview)); announce(ui.onlyReview ? 'Showing only questions to review.' : 'Showing all questions.'); } }),
+    'Show only questions to review');
   return h('div', null,
     h('h2', { id: 'cp-results-heading', tabindex: '-1', class: 'cp-q' }, 'Your practice results'),
     h('p', { class: 'cp-score' }, `${sc.correct} of ${sc.total}`),
@@ -258,13 +309,15 @@ function resultsView() {
       h('div', { class: 'cp-stat' }, h('b', null, sc.correct), 'Correct'),
       h('div', { class: 'cp-stat' }, h('b', null, sc.incorrect), 'Incorrect'),
       h('div', { class: 'cp-stat' }, h('b', null, sc.skipped), 'Skipped or unanswered')),
+    h('div', { class: 'cp-row cp-res-actions' }, btn('Back to the questions', back), btn('Restart', restart, 'cp-btn-primary')),
     h('p', { class: 'cp-honest' }, `Practice scores show strengths and next steps. They don\u2019t predict official ${TEST}\u00AE scores.`),
-    h('h3', null, 'By area'), rows(sc.byBattery, 'Area'),
-    h('h3', null, 'By question type'), rows(sc.bySection, 'Question type'),
-    h('h3', null, 'Every answer, with explanations'), ...review,
-    h('div', { class: 'cp-row' },
-      btn('Back to the questions', () => { S = { ...S, finished: false }; ui.view = 'question'; draw('#cp-q-heading'); }),
-      btn('Restart', () => confirmDialog('Restart and clear all answers? This cannot be undone. Use this on a shared device.', 'Restart', doRestart), 'cp-btn-primary')));
+    h('h3', null, 'By area'), table(sc.byBattery, 'Area'),
+    h('h3', null, 'By question type'), table(sc.bySection, 'Question type'),
+    promoCard(),
+    h('h3', { id: 'cp-rv-heading' }, 'Every answer, with explanations'),
+    h('p', { class: 'cp-muted cp-rv-hint' }, 'Tap a question to see its explanation.'),
+    filter, list,
+    h('div', { class: 'cp-row' }, btn('Restart', restart)));
 }
 
 // ---- boot ----

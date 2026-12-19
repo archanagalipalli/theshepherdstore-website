@@ -50,6 +50,7 @@ eleventyComputed:
 
 <noscript><p class="cp-noscript">The interactive practice needs JavaScript.{% if g.printable %} You can <a href="{{ g.printable }}">download the printable PDF of the same free sample</a> instead.{% else %} You can browse the <a href="/cogat-practice-test/">other free CogAT practice grades</a> or get more practice with the options below.{% endif %}</p></noscript>
 
+{% set promoTest = "CogAT" %}{% include "practice-promo.njk" %}
 <section id="practice" class="cp-app" aria-label="Practice" data-src="{{ g.file }}" data-set="{{ g.setId }}"{% if g.printable %} data-pdf="{{ g.printable }}"{% endif %} data-early="{{ 'yes' if g.early else 'no' }}">
 <div id="cp-root" class="cp-card"><p class="cp-muted">Loading the practice...</p></div>
 <div id="cp-live" class="cp-sr" role="status" aria-live="polite" aria-atomic="true"></div>

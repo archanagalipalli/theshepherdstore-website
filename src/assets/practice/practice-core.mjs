@@ -141,6 +141,8 @@ export function answerReview(s) {
       index: i, number: it.number, id, prompt: it.prompt, explanation: it.explanation,
       chosenId: chosen, correctId: it.correctChoiceIds[0],
       outcome: !chosen ? 'skipped' : isCorrect(it, chosen) ? 'correct' : 'incorrect',
+      // Why there is no answer: pressed Skip, or the question was never answered.
+      status: chosen ? 'answered' : s.skipped[id] ? 'skipped' : 'unanswered',
     };
   });
 }
@@ -185,10 +187,10 @@ export function buildDefs(iconIds, icons) {
 }
 
 // part: 'stem' or a choice id. Returns a standalone SVG string showing only that part.
-export function buildPictureSvg(item, icons, part = 'stem', label, withDefs = true) {
+export function buildPictureSvg(item, icons, part = 'stem', label, withDefs = true, boxOverride = null) {
   const pic = item.picture;
   if (!pic) return '';
-  const box = part === 'stem' ? pic.stemBox : (item.choices.find((c) => c.id === part) || {}).box;
+  const box = boxOverride || (part === 'stem' ? pic.stemBox : (item.choices.find((c) => c.id === part) || {}).box);
   if (!box) return '';
   const m = pic.svg.match(OPEN_SVG);
   if (!m) return '';
@@ -204,4 +206,23 @@ export function buildPictureSvg(item, icons, part = 'stem', label, withDefs = tr
 export function choiceLabel(item, choiceId) {
   const i = item.choices.findIndex((c) => c.id === choiceId);
   return i < 0 ? '' : `Choice ${choiceLetter(i)}`;
+}
+
+// Wide figure rows (5 or more equal cells in one picture, or an analogy of two pairs) are tiny on a phone. This returns two viewBox crops,
+// the first cells and the rest, cut through the middle of the gap between cells so no neighbouring artwork shows.
+// Returns null when the row is short enough to stay as one picture.
+export function splitStemBox(box, prompt = '') {
+  if (!box || box.length !== 4) return null;
+  const [x, y, w, h] = box;
+  // "The first two figures go together" analogies are two pairs (A -> B | C -> ?) with a divider line in the middle.
+  if (/first two (figures|pictures|shapes) go together/i.test(prompt) && w / h > 3) {
+    const m = w * 0.03;
+    return { cells: [2, 2], boxes: [[x, y, w / 2 - m, h], [x + w / 2 + m, y, w / 2 - m, h]] };
+  }
+  const n = Math.floor(w / h + 0.1);
+  if (n < 5) return null;
+  const per = Math.ceil(n / 2);
+  const cell = w / (n + 0.11 * (n - 1));
+  const cut = x + per * 1.11 * cell - 0.055 * cell;
+  return { cells: [per, n - per], boxes: [[x, y, cut - x, h], [cut, y, x + w - cut, h]] };
 }

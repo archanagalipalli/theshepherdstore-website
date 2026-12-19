@@ -157,8 +157,9 @@ test('no app links or app claims, no analytics or third-party scripts on any NNA
     assert.doesNotMatch(h, /gtag|googletagmanager|google-analytics|analytics|plausible|fbq|hotjar|clarity\.ms|doubleclick|localStorage|sessionStorage|document\.cookie/i, p + ' analytics');
     const scripts = [...h.matchAll(/<script\b([^>]*)>/g)].map((m) => m[1]);
     for (const a of scripts) assert.ok(/type="application\/ld\+json"|src="\/assets\/practice\/practice\.js"/.test(a), `${p} unexpected script: ${a}`);
-    for (const m of h.matchAll(/(?:src|href)="(https?:)?\/\/([^/"]+)/g)) assert.ok(['fonts.googleapis.com', 'fonts.gstatic.com', 'theshepherdstore.com'].includes(m[2]), `${p} external host ${m[2]}`);
-    assert.doesNotMatch(h, /etsy\.com|teacherspayteachers/i, p);
+    for (const m of h.matchAll(/(?:src|href)="(https?:)?\/\/([^/"]+)/g)) assert.ok(['fonts.googleapis.com', 'fonts.gstatic.com', 'theshepherdstore.com', 'www.etsy.com'].includes(m[2]), `${p} external host ${m[2]}`);
+    assert.doesNotMatch(h, /teacherspayteachers/i, p);
+    for (const m of h.matchAll(/href="(https?:\/\/[^"]*etsy\.com[^"]*)"/g)) assert.equal(m[1], 'https://www.etsy.com/shop/CognitaKids', p + ' etsy link has no tracking parameters');
   }
 });
 
