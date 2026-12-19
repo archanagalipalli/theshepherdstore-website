@@ -1,0 +1,113 @@
+{
+ "cogat": {
+  "grade-1": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-1-free-practice-test.pdf",
+   "pages": 43,
+   "bytes": 279666
+  },
+  "grade-2": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-2-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 250058
+  },
+  "grade-3": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-3-free-practice-test.pdf",
+   "pages": 36,
+   "bytes": 128642
+  },
+  "grade-4": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-4-free-practice-test.pdf",
+   "pages": 35,
+   "bytes": 127692
+  },
+  "grade-5": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-5-free-practice-test.pdf",
+   "pages": 36,
+   "bytes": 135012
+  },
+  "grade-6": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-6-free-practice-test.pdf",
+   "pages": 35,
+   "bytes": 133247
+  },
+  "grade-7": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-7-free-practice-test.pdf",
+   "pages": 36,
+   "bytes": 129439
+  },
+  "grade-8": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-grade-8-free-practice-test.pdf",
+   "pages": 36,
+   "bytes": 128667
+  },
+  "kindergarten": {
+   "file": "/assets/printable-pdfs/cognita-kids-cogat-kindergarten-free-practice-test.pdf",
+   "pages": 43,
+   "bytes": 285622
+  }
+ },
+ "nnat": {
+  "grade-1": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-grade-1-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 2511350
+  },
+  "grade-2": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-grade-2-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 2457807
+  },
+  "grade-3-4": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-grade-3-4-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 2594453
+  },
+  "grade-5-6": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-grade-5-6-free-practice-test.pdf",
+   "pages": 40,
+   "bytes": 2658103
+  },
+  "grade-7-8": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-grade-7-8-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 2728461
+  },
+  "kindergarten": {
+   "file": "/assets/printable-pdfs/cognita-kids-nnat-kindergarten-free-practice-test.pdf",
+   "pages": 39,
+   "bytes": 2466242
+  }
+ },
+ "olsat": {
+  "grade-1": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-grade-1-free-practice-test.pdf",
+   "pages": 32,
+   "bytes": 3046619
+  },
+  "grade-2": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-grade-2-free-practice-test.pdf",
+   "pages": 32,
+   "bytes": 2618515
+  },
+  "grade-3": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-grade-3-free-practice-test.pdf",
+   "pages": 26,
+   "bytes": 1213897
+  },
+  "grade-4-5": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-grade-4-5-free-practice-test.pdf",
+   "pages": 26,
+   "bytes": 1213569
+  },
+  "grade-6-8": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-grade-6-8-free-practice-test.pdf",
+   "pages": 27,
+   "bytes": 1338048
+  },
+  "kindergarten": {
+   "file": "/assets/printable-pdfs/cognita-kids-olsat-kindergarten-free-practice-test.pdf",
+   "pages": 30,
+   "bytes": 3002727
+  }
+ }
+}

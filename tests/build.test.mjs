@@ -38,7 +38,7 @@ test('grade pages: titles, level label, printable only for Grade 2, no TPT', () 
   for (const k of KEYS) {
     const h = read(`/cogat-practice-test/${k}/`);
     assert.equal(/Level \d/.test(h), k === 'grade-2', k + ' level label');
-    assert.equal(h.includes('Free_Sample.pdf'), k === 'grade-2', k + ' printable');
+    assert.equal(h.includes('cognita-kids-cogat-grade-2-free-practice-test.pdf'), k === 'grade-2', k + ' printable');
     assert.doesNotMatch(h, /teacherspayteachers/i);
     assert.match(h, /apps\.apple\.com\/app\/id6838017651/);
     assert.match(h, /etsy\.com\/shop\/CognitaKids/);

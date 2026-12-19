@@ -1,0 +1,40 @@
+---
+layout: base.njk
+brand: cognitakids
+title: 'Free Printable Practice Test PDFs | CogAT, NNAT, OLSAT | Cognita Kids'
+description: 'Free printable sample PDFs for CogAT-style, NNAT-style and OLSAT-style practice, Kindergarten to Grade 8. 60 original questions, an answer sheet, an answer key and a score tracker in each.'
+permalink: /printable-sample-pdfs/
+canonical: 'https://theshepherdstore.com/printable-sample-pdfs/'
+---
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><span aria-current="page">Printable sample PDFs</span></li>
+</ol></nav>
+
+<h1>Free Printable Sample PDFs</h1>
+
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">Choose a test and grade</h2>
+<p>Each free PDF has 60 original practice questions, a printable answer sheet, an answer key with an explanation for every question, and a score tracker. Pick a test, then a grade, to view the PDF here. You can print it or save it. There is no sign-up, login or payment.</p>
+<p>Prefer to practice on a screen? Try the <a href="/free-practice-tests/">free online practice questions</a>.</p>
+</section>
+{% for grp in printableSamples.groups %}
+<section aria-labelledby="{{ grp.test }}">
+<h2 id="{{ grp.test }}">{{ grp.code }}-style printable PDFs</h2>
+<ul class="cp-cards">
+{% for it in grp.list %}<li><a href="{{ it.url }}">{{ it.label }}</a></li>
+{% endfor %}</ul>
+</section>
+{% endfor %}
+<section class="cp-more" aria-labelledby="more">
+<h2 id="more">Want more practice?</h2>
+<p>These PDFs are free samples. Full-length printable practice tests are in our Etsy shop.</p>
+<div class="cp-buttons"><a class="cp-btn" href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">Printable tests on Etsy</a></div>
+</section>
+
+<section class="cp-notes" aria-label="Notices">
+<p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and Naglieri Nonverbal Ability Test® are registered trademarks of NCS Pearson, Inc. or its affiliates. OLSAT® and Otis-Lennon School Ability Test® are registered trademarks of Pearson Education, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC, Riverside Insights or Pearson. All questions are original.</p>
+</section>
+</main>

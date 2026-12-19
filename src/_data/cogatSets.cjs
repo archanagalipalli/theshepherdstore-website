@@ -6,8 +6,8 @@ const manifest = require('./practiceManifest.json').cogat;
 
 const ORDER = ['kindergarten', 'grade-1', 'grade-2', 'grade-3', 'grade-4', 'grade-5', 'grade-6', 'grade-7', 'grade-8'];
 const BATTERY = { verbal: 'Verbal', quant: 'Quantitative', nonverbal: 'Nonverbal' };
-// The printable PDF exists only for Grade 2 so far.
-const PRINTABLE = { 'grade-2': '/CognitaKids_CogAT_Grade2_Free_Sample.pdf' };
+// Grade 2 links to its printable PDF of the same 60 questions (see printablePdfs.json).
+const PRINTABLE = { 'grade-2': '/assets/printable-pdfs/cognita-kids-cogat-grade-2-free-practice-test.pdf' };
 
 module.exports = ORDER.map((key, i) => {
   const m = manifest[key];

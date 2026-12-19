@@ -1,0 +1,58 @@
+---
+layout: base.njk
+brand: cognitakids
+pagination:
+  data: printableSamples.items
+  size: 1
+  alias: it
+permalink: '{{ it.url }}'
+eleventyComputed:
+  title: 'Free {{ it.label }} {{ it.code }}-Style Printable Practice Test PDF | Cognita Kids'
+  description: 'Free printable {{ it.label }} {{ it.code }}-style practice test (PDF): 60 original questions with an answer sheet, answer key and score tracker. View it here, print it or save it.'
+  canonical: 'https://theshepherdstore.com{{ it.url }}'
+---
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<style>
+.pdf-frame{width:100%;height:80vh;min-height:520px;border:2px solid #D5DEEE;border-radius:12px;background:#F6F8FC}
+.pdf-view{display:none;margin:16px 0}
+@media (min-width:760px){.pdf-view{display:block}}
+.pdf-note{font-size:14px;color:#4A5878}
+</style>
+<main class="cp" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><a href="/printable-sample-pdfs/">Printable sample PDFs</a></li>
+<li><a href="/printable-sample-pdfs/#{{ it.test }}">{{ it.code }}</a></li>
+<li><span aria-current="page">{{ it.label }}</span></li>
+</ol></nav>
+
+<h1>Free {{ it.label }} {{ it.code }}-Style Printable Practice Test</h1>
+
+<section class="cp-intro" aria-labelledby="about">
+<h2 id="about">About this PDF</h2>
+<p>This free {{ it.pages }}-page PDF has 60 original {{ it.code }}-style practice questions for {{ it.label }}, a printable answer sheet, an answer key with an explanation for every question, and a score tracker. It is {{ it.mb }} MB. Scores are for practice only.</p>
+<div class="cp-buttons">
+<a class="cp-btn cp-btn-primary" href="{{ it.file }}" target="_blank" rel="noopener">Open the PDF</a>
+<a class="cp-btn" href="{{ it.file }}" download>Download the PDF</a>
+<a class="cp-btn" href="{{ it.practiceUrl }}">Practice the same questions online</a>
+</div>
+</section>
+
+<section aria-labelledby="view" class="pdf-view">
+<h2 id="view">View the PDF</h2>
+<iframe class="pdf-frame" src="{{ it.file }}" title="{{ it.label }} {{ it.code }}-style printable practice test (PDF)" loading="lazy"></iframe>
+<p class="pdf-note">If the PDF does not show, use "Open the PDF" above.</p>
+</section>
+
+<nav class="cp-grades" aria-label="Other grades">
+<ul>
+{% if it.prev %}<li><a href="{{ it.prev.url }}">Previous: {{ it.prev.label }}</a></li>
+{% endif %}<li><a href="/printable-sample-pdfs/#{{ it.test }}">All {{ it.code }} PDFs</a></li>
+{% if it.next %}<li><a href="{{ it.next.url }}">Next: {{ it.next.label }}</a></li>
+{% endif %}</ul>
+</nav>
+
+<section class="cp-notes" aria-label="Notices">
+<p>{{ it.notice }}</p>
+</section>
+</main>
