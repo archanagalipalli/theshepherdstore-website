@@ -10,6 +10,7 @@ eleventyComputed:
   title: 'Free {{ g.label }} CogAT Practice Questions | Cognita Kids'
   description: 'Free {{ g.label }} CogAT-style practice: {{ g.itemCount }} original questions across {{ g.sectionCount }} question types. Untimed, with explanations. No email, login or payment.'
   canonical: 'https://theshepherdstore.com{{ g.url }}'
+  shareImage: '/assets/share/{{ g.setId }}.png'
   jsonld:
     "@context": 'https://schema.org'
     "@type": LearningResource
@@ -56,6 +57,8 @@ eleventyComputed:
 <div id="cp-live" class="cp-sr" role="status" aria-live="polite" aria-atomic="true"></div>
 </section>
 
+{% include "practice-sample.njk" %}
+
 <section class="cp-more" aria-labelledby="more">
 <h2 id="more">For parents and teachers</h2>
 <div class="cp-buttons">
@@ -65,6 +68,7 @@ eleventyComputed:
 {% endif %}</div>
 </section>
 
+{% include "practice-faq.njk" %}
 <nav class="cp-grades" aria-label="Other grades">
 <ul>
 {% if g.prev %}<li><a href="{{ g.prev.url }}">Previous: {{ g.prev.label }}</a></li>
