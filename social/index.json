@@ -3,7 +3,8 @@
   "week1/schedule.json",
   "week2/schedule.json",
   "week3/schedule.json",
-  "week4/schedule.json"
+  "week4/schedule.json",
+  "week5/schedule.json"
  ],
  "note": "Daily posting task reads every schedule listed here."
 }
