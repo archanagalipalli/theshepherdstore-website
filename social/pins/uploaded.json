@@ -143,49 +143,69 @@
       "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b03_cursive_500.jpg",
       "publish_utc": "now",
       "uploaded_on": "2026-12-18",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-18"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b04_math_facts_350.jpg",
       "publish_utc": "now",
       "uploaded_on": "2026-12-18",
-      "status": "submitted"
+      "status": "verified",
+      "verified_on": "2026-12-18"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4/w4pin06_test_morning.jpg",
+      "publish_utc": "now",
+      "uploaded_on": "2026-12-18",
+      "status": "verified",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b07_sight_word_cards.jpg",
+      "publish_utc": "2026-12-19T17:00:00",
+      "uploaded_on": "2026-12-18",
+      "status": "verified",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b08_dino_coloring.jpg",
+      "publish_utc": "2026-12-19T20:00:00",
+      "uploaded_on": "2026-12-18",
+      "status": "verified",
+      "verified_on": "2026-12-18"
+    },
+    {
+      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b05_valentine_logic.jpg",
+      "publish_utc": "now",
+      "uploaded_on": "2026-12-18",
+      "status": "submitted"
+    },
+    {
+      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b06_visual_schedule.jpg",
       "publish_utc": "now",
       "uploaded_on": "2026-12-18",
       "status": "submitted"
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4/w4pin02_fish_bird.jpg",
-      "publish_utc": "2026-12-18T23:00:00",
+      "publish_utc": "now",
       "uploaded_on": "2026-12-18",
-      "status": "submitted"
+      "status": "submitted",
+      "attempts": 2
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4/w4pin11_free_grade2.jpg",
       "publish_utc": "2026-12-19T13:00:00",
       "uploaded_on": "2026-12-18",
-      "status": "submitted"
-    },
-    {
-      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b07_sight_word_cards.jpg",
-      "publish_utc": "2026-12-19T17:00:00",
-      "uploaded_on": "2026-12-18",
-      "status": "submitted"
-    },
-    {
-      "media_url": "https://theshepherdstore.com/social/pins/week4b/w4b08_dino_coloring.jpg",
-      "publish_utc": "2026-12-19T20:00:00",
-      "uploaded_on": "2026-12-18",
-      "status": "submitted"
+      "status": "submitted",
+      "attempts": 2
     },
     {
       "media_url": "https://theshepherdstore.com/social/pins/week4/w4pin07_three_questions.jpg",
       "publish_utc": "2026-12-19T23:00:00",
       "uploaded_on": "2026-12-18",
-      "status": "submitted"
+      "status": "submitted",
+      "attempts": 2
     }
   ]
 }
