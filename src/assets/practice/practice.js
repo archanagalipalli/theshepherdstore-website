@@ -47,7 +47,30 @@ function speak(text) {
   window.speechSynthesis.speak(new window.SpeechSynthesisUtterance(text));
 }
 const stopSpeech = () => { if (canSpeak) window.speechSynthesis.cancel(); };
-const readBtn = (text) => (canSpeak ? btn('Read aloud', () => speak(text), '', { 'aria-label': 'Read aloud' }) : null);
+const ICONS = {
+  speaker: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  next: '<path d="M9 5l7 7-7 7"/>',
+  skip: '<path d="M5 5l7 7-7 7M12 5l7 7-7 7"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
+  restart: '<path d="M20 12a8 8 0 11-2.6-5.9"/><path d="M20 4v5h-5"/>',
+  flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+  check: '<path d="M5 12l5 5 9-10"/>',
+};
+// Button with a small icon. iconOnly hides the words (kept for screen readers and as a tooltip).
+const ibtn = (icon, label, onclick, cls = '', extra = {}, opts = {}) => {
+  const b = h('button', { type: 'button', class: 'cp-btn cp-ib ' + (opts.iconOnly ? 'cp-ib-only ' : '') + cls, onclick, 'aria-label': label, ...(opts.iconOnly ? { 'data-tip': label } : { title: label }), ...extra });
+  const span = document.createElement('span');
+  span.className = 'cp-ico';
+  span.setAttribute('aria-hidden', 'true');
+  span.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + ICONS[icon] + '</svg>';
+  const text = document.createElement('span');
+  text.className = opts.iconOnly ? 'cp-sr' : 'cp-ib-text';
+  text.textContent = label;
+  if (opts.after) b.append(text, span); else b.append(span, text);
+  return b;
+};
+const readBtn = (text) => (canSpeak ? ibtn('speaker', 'Read aloud', () => speak(text), 'cp-read', {}, { iconOnly: true }) : null);
 
 // ---- confirm dialog ----
 function confirmDialog(message, okLabel, onOk) {
@@ -162,25 +185,31 @@ function questionView() {
       h('p', null, res.explanation)));
   }
 
-  const row = h('div', { class: 'cp-row' });
+  // One main button: Submit (reveals the answer) while an answer is waiting to be checked, then Next (or Finish on the last question).
+  const last = P.isLast(S);
+  const needsCheck = S.mode === P.MODES.EACH && !res;
+  const row = h('div', { class: 'cp-row cp-act' });
   const rb = readBtn(P.spokenText(it));
   if (rb) row.append(rb);
-  if (S.mode === P.MODES.EACH && !res) row.append(btn('Check answer', () => {
-    S = P.checkAnswer(S);
-    const r = P.checkResult(S);
-    draw('#cp-feedback', r.correct ? 'Correct.' : 'Not quite. See the explanation.');
-  }, 'cp-btn-primary', { disabled: !chosen, id: 'cp-check' }));
+  if (needsCheck) {
+    row.append(ibtn('check', 'Submit', () => {
+      S = P.checkAnswer(S);
+      const r = P.checkResult(S);
+      draw('#cp-feedback', r.correct ? 'Correct.' : 'Not quite. See the explanation.');
+    }, 'cp-btn-primary cp-grow', { disabled: !chosen, id: 'cp-check' }));
+  } else if (last) {
+    row.append(ibtn('flag', 'Finish', tryFinish, 'cp-btn-primary cp-grow', { id: 'cp-main' }));
+  } else {
+    row.append(ibtn('next', 'Next', () => go(() => P.next(S)), 'cp-btn-primary cp-grow', { id: 'cp-main' }, { after: true }));
+  }
   wrap.append(row);
 
-  const nav = h('div', { class: 'cp-row cp-spread' },
-    btn('Back', () => go(() => P.back(S)), '', { disabled: P.isFirst(S) }),
-    btn('Skip', () => go(() => P.skip(S)), '', { disabled: P.isLast(S) || !!chosen }),
-    P.isLast(S) ? null : btn('Next', () => go(() => P.next(S)), 'cp-btn-primary'),
-    btn('Finish', tryFinish, P.isLast(S) ? 'cp-btn-primary' : ''));
+  const nav = h('div', { class: 'cp-nav' },
+    ibtn('back', 'Back', () => go(() => P.back(S)), '', { disabled: P.isFirst(S) }),
+    ibtn('skip', 'Skip', () => go(() => P.skip(S)), '', { disabled: last || !!chosen }));
+  if (!last) nav.append(ibtn('flag', 'Finish', tryFinish, ''));
+  nav.append(ibtn('restart', 'Restart', () => confirmDialog('Restart and clear all answers? This cannot be undone. Use this on a shared device.', 'Restart', doRestart), 'cp-quiet', {}, { iconOnly: true }));
   wrap.append(nav);
-  wrap.append(h('div', { class: 'cp-row' },
-    btn('Section directions', () => { ui.forceDirections = true; draw('#cp-q-heading'); }),
-    btn('Restart', () => confirmDialog('Restart and clear all answers? This cannot be undone. Use this on a shared device.', 'Restart', doRestart))));
   wrap.append(modeFieldset());
   return wrap;
 }

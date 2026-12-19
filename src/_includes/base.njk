@@ -29,7 +29,7 @@
 </div>
 </header>{{ content | safe }}<footer>
 <div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: #4A5878">
-{% if b.footnote %}<p style="margin: 0">{{ b.footnote }}</p>{% endif %}
+{% set ownNotice = page.url and (page.url.startsWith('/cogat-practice-test/') or page.url.startsWith('/nnat-practice-test/') or page.url.startsWith('/olsat-practice-test/') or page.url.startsWith('/free-practice-tests/')) %}{% if b.footnote and not ownNotice %}<p style="margin: 0">{{ b.footnote }}</p>{% endif %}
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px">
 <p style="margin: 0">© 2026 The Shepherd Store LLC. {% for a in apps %}{{ a.name }}{% if not loop.last %}{% if loop.revindex0 == 1 %} and {% else %}, {% endif %}{% endif %}{% endfor %} are brands of The Shepherd Store LLC.</p>
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px">
