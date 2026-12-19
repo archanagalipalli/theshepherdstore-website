@@ -1,9 +1,15 @@
 ---
-title: "What Is the CogAT? A Parent's Guide"
+layout: guide.njk
+brand: cognitakids
+tags: guide
+order: 1
+appFor: CogAT
+guideTitle: "What Is the CogAT? A Parent's Guide"
+title: "What Is the CogAT? A Parent's Guide | Cognita Kids"
 description: "What the CogAT measures, who takes it, how schools use the results, and what parents can do. A plain-language guide with free practice links."
-slug: what-is-the-cogat
-targetQuery: "what is the cogat test"
-status: draft
+permalink: /guides/what-is-the-cogat/
+canonical: https://theshepherdstore.com/guides/what-is-the-cogat/
+jsonld: {"@context": "https://schema.org", "@type": "Article", "headline": "What Is the CogAT? A Parent's Guide", "description": "What the CogAT measures, who takes it, how schools use the results, and what parents can do. A plain-language guide with free practice links.", "datePublished": "2026-12-18", "author": {"@type": "Organization", "name": "Cognita Kids"}, "publisher": {"@type": "Organization", "name": "The Shepherd Store LLC"}, "mainEntityOfPage": "https://theshepherdstore.com/guides/what-is-the-cogat/"}
 ---
 
 # What Is the CogAT? A Parent's Guide

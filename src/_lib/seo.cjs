@@ -28,9 +28,14 @@ function shareMeta(shareImage, brand, title) {
   return { url: SITE + file, alt: alt.replace(/\s+/g, ' '), width: 1200, height: 630 };
 }
 
-function breadcrumbLd(url, cogatSets, nnatSets, olsatSets) {
+function breadcrumbLd(url, cogatSets, nnatSets, olsatSets, guideTitle) {
   if (!url) return null;
   const items = [['Home', '/']];
+  if (url.startsWith('/guides/')) {
+    items.push(['Parent guides', '/guides/']);
+    if (url !== '/guides/') items.push([guideTitle || url, url]);
+    return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })) };
+  }
   const hub = [['Free practice tests', '/free-practice-tests/']];
   if (url === '/free-practice-tests/') items.push(...hub);
   else {

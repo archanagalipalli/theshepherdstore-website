@@ -1,0 +1,33 @@
+---
+layout: base.njk
+---
+<link rel="stylesheet" href="/assets/practice/practice.css">
+<style>
+.guide{max-width:760px}
+.guide h1{margin:0 0 16px}
+.guide h2{margin:28px 0 8px}
+.guide p,.guide li{line-height:1.6}
+.guide table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}
+.guide th,.guide td{border:1px solid #D5DEEE;padding:8px 10px;text-align:left;vertical-align:top}
+.guide th{background:#F6F8FC}
+.guide-more li{padding:4px 0}
+</style>
+<main class="cp guide" id="main">
+<nav aria-label="Breadcrumb" class="cp-crumbs"><ol>
+<li><a href="/cognitakids/">Cognita Kids</a></li>
+<li><a href="/guides/">Parent guides</a></li>
+<li><span aria-current="page">{{ guideTitle }}</span></li>
+</ol></nav>
+<article>
+{{ content | safe }}
+</article>
+{% include "app-card.njk" %}
+<section class="guide-more" aria-labelledby="more-guides">
+<h2 id="more-guides">More parent guides</h2>
+<ul>
+{% for g in collections.guide | sort(false, false, 'order') %}{% if g.url != page.url %}<li><a href="{{ g.url }}">{{ g.data.guideTitle }}</a></li>
+{% endif %}{% endfor %}<li><a href="/free-practice-tests/">Free practice tests by grade</a></li>
+<li><a href="/printable-sample-pdfs/">Free printable sample PDFs</a></li>
+</ul>
+</section>
+</main>

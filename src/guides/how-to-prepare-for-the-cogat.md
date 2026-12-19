@@ -1,9 +1,15 @@
 ---
-title: "How to Prepare Your Child for the CogAT, by Grade"
+layout: guide.njk
+brand: cognitakids
+tags: guide
+order: 3
+appFor: CogAT
+guideTitle: "How to Prepare Your Child for the CogAT, by Grade"
+title: "How to Prepare Your Child for the CogAT, by Grade | Cognita Kids"
 description: "Calm, practical CogAT prep for grades K-2, 3-5 and 6-8: short daily practice, games that build reasoning, and free practice sets for every grade."
-slug: how-to-prepare-for-the-cogat
-targetQuery: "how to prepare for cogat"
-status: draft
+permalink: /guides/how-to-prepare-for-the-cogat/
+canonical: https://theshepherdstore.com/guides/how-to-prepare-for-the-cogat/
+jsonld: {"@context": "https://schema.org", "@type": "Article", "headline": "How to Prepare Your Child for the CogAT, by Grade", "description": "Calm, practical CogAT prep for grades K-2, 3-5 and 6-8: short daily practice, games that build reasoning, and free practice sets for every grade.", "datePublished": "2026-12-18", "author": {"@type": "Organization", "name": "Cognita Kids"}, "publisher": {"@type": "Organization", "name": "The Shepherd Store LLC"}, "mainEntityOfPage": "https://theshepherdstore.com/guides/how-to-prepare-for-the-cogat/"}
 ---
 
 # How to Prepare Your Child for the CogAT, by Grade

@@ -22,7 +22,7 @@
 {% if share %}<meta name="twitter:image" content="{{ share.url }}">
 <meta name="twitter:image:alt" content="{{ share.alt }}">
 {% endif %}{% if jsonld %}<script type="application/ld+json">{{ jsonld | dump | safe }}</script>
-{% endif %}{% set crumbs = page.url | breadcrumbLd(cogatSets, nnatSets, olsatSets) %}{% if crumbs %}<script type="application/ld+json">{{ crumbs | dump | safe }}</script>
+{% endif %}{% set crumbs = page.url | breadcrumbLd(cogatSets, nnatSets, olsatSets, guideTitle) %}{% if crumbs %}<script type="application/ld+json">{{ crumbs | dump | safe }}</script>
 {% endif %}{% set faqs = page.url | faqFor(cogatSets, nnatSets, olsatSets) | faqLd %}{% if faqs %}<script type="application/ld+json">{{ faqs | dump | safe }}</script>
 {% endif %}{% if redirect %}<meta http-equiv="refresh" content="0; url={{ redirect }}">{% endif %}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,7 @@
 </div>
 </header>{{ content | safe }}<footer>
 <div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: #4A5878">
-{% set ownNotice = page.url and (page.url.startsWith('/cogat-practice-test/') or page.url.startsWith('/nnat-practice-test/') or page.url.startsWith('/olsat-practice-test/') or page.url.startsWith('/free-practice-tests/') or page.url.startsWith('/printable-sample-pdfs/')) %}{% if b.footnote and not ownNotice %}<p style="margin: 0">{{ b.footnote }}</p>{% endif %}
+{% set ownNotice = page.url and (page.url.startsWith('/cogat-practice-test/') or page.url.startsWith('/nnat-practice-test/') or page.url.startsWith('/olsat-practice-test/') or page.url.startsWith('/free-practice-tests/') or page.url.startsWith('/printable-sample-pdfs/') or page.url.startsWith('/guides/')) %}{% if b.footnote and not ownNotice %}<p style="margin: 0">{{ b.footnote }}</p>{% endif %}
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px">
 <p style="margin: 0">© 2026 The Shepherd Store LLC. {% for a in apps %}{{ a.name }}{% if not loop.last %}{% if loop.revindex0 == 1 %} and {% else %}, {% endif %}{% endif %}{% endfor %} are brands of The Shepherd Store LLC.</p>
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px">

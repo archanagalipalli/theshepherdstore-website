@@ -1,9 +1,15 @@
 ---
-title: "CogAT Scores Explained: SAS, Percentile, Stanine"
+layout: guide.njk
+brand: cognitakids
+tags: guide
+order: 2
+appFor: CogAT
+guideTitle: "CogAT Scores Explained: SAS, Percentile, Stanine"
+title: "CogAT Scores Explained: SAS, Percentile, Stanine | Cognita Kids"
 description: "A plain guide to CogAT score reports: what the SAS, percentile rank and stanine mean, how to read them, and why districts use them differently."
-slug: cogat-scores-explained
-targetQuery: "cogat scores explained"
-status: draft
+permalink: /guides/cogat-scores-explained/
+canonical: https://theshepherdstore.com/guides/cogat-scores-explained/
+jsonld: {"@context": "https://schema.org", "@type": "Article", "headline": "CogAT Scores Explained: SAS, Percentile, Stanine", "description": "A plain guide to CogAT score reports: what the SAS, percentile rank and stanine mean, how to read them, and why districts use them differently.", "datePublished": "2026-12-18", "author": {"@type": "Organization", "name": "Cognita Kids"}, "publisher": {"@type": "Organization", "name": "The Shepherd Store LLC"}, "mainEntityOfPage": "https://theshepherdstore.com/guides/cogat-scores-explained/"}
 ---
 
 # CogAT Scores Explained: SAS, Percentile Rank and Stanine
@@ -21,7 +27,7 @@ For many children these give similar results. For a child who is notably younger
 
 ## Standard age score (SAS)
 
-The SAS is the main score. It is a scale where 100 is the average for the comparison group. Scores above 100 are above average and scores below 100 are below average. The scale is set up so that the typical spread of scores is 16 points.
+The SAS is the main score. It is a scale where 100 is the average for the comparison group. Scores above 100 are above average and scores below 100 are below average. The scale is set up so that scores typically spread out by 16 points (its standard deviation).
 
 You will see an SAS for each of the three batteries (verbal, quantitative and nonverbal). Reports also commonly show combined scores that put two or all three batteries together. The labels differ a little from report to report, so check the key printed on yours.
 
@@ -29,7 +35,7 @@ A useful habit is to look at the three battery scores side by side. A child whos
 
 ## Percentile rank (PR)
 
-The percentile rank says what share of the comparison group scored at or below your child. A percentile rank of 80 means your child scored as well as or better than about 80 out of every 100 children in the comparison group. It does not mean your child answered 80 percent of the questions correctly. That mix-up is the most common one parents make.
+The percentile rank says what share of the comparison group scored lower than your child. A percentile rank of 80 means your child scored higher than about 80 out of every 100 children in the comparison group. It does not mean your child answered 80 percent of the questions correctly. That mix-up is the most common one parents make.
 
 Two things are worth remembering:
 
@@ -49,7 +55,7 @@ They describe the same result in three ways:
 | Score | What it tells you | Scale |
 | --- | --- | --- |
 | SAS | How far above or below average | Centered on 100 |
-| Percentile rank | Share of the group at or below your child | 1 to 99 |
+| Percentile rank | Share of the group who scored lower | 1 to 99 |
 | Stanine | A broad band | 1 to 9 |
 
 If a report shows one of these, you can usually find the others on the same page. They should agree with each other. A high SAS comes with a high percentile and a high stanine.
