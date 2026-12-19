@@ -29,7 +29,7 @@ test('each grade page embeds a real PDF that exists, with open and download link
     assert.equal((h.match(/registered trademarks? of/g) || []).length, 1, `${t} ${k} notice`);
     assert.ok(h.includes(MARKS[t]));
     assert.ok(h.includes('apps.apple.com/app/id6838017651'), 'app link');
-    assert.equal((h.match(/class="app-card"/g) || []).length, 2, 'two app cards');
+    assert.equal((h.match(/class="app-card"/g) || []).length, 1, 'one app card');
     if (t !== 'cogat') assert.ok(!/NNAT|OLSAT/.test(h.match(/<aside class="app-card"[\s\S]*?<\/aside>/)[0]), 'app card makes no NNAT/OLSAT claim');
     assert.ok(h.includes(`/${t}-practice-test/${k}/`), 'links to the online practice');
   }
