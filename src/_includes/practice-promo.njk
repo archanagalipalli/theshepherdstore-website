@@ -1,0 +1,13 @@
+{% if promoTest == 'CogAT' %}<aside class="cp-promo" aria-label="More practice from Cognita Kids">
+<p>Want more CogAT practice?</p>
+<p class="cp-promo-links"><a href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Cognita Kids app for iPhone and iPad</a> <a href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">printable practice tests on Etsy</a></p>
+</aside>
+{% elif promoTest == 'ALL' %}<aside class="cp-promo" aria-label="More practice from Cognita Kids">
+<p>Want more practice? There is more CogAT practice in the app, and printable tests for all three on Etsy.</p>
+<p class="cp-promo-links"><a href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Cognita Kids app for iPhone and iPad</a> <a href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">printable practice tests on Etsy</a></p>
+</aside>
+{% else %}<aside class="cp-promo" aria-label="More practice from Cognita Kids">
+<p>Want more {{ promoTest }}-style practice?</p>
+<p class="cp-promo-links"><a href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">printable {{ promoTest }}-style practice tests on Etsy</a></p>
+</aside>
+{% endif %}

@@ -8,6 +8,7 @@
 
 <h1>Free {{ t.code }} Practice Questions</h1>
 
+{% set promoTest = t.code %}{% include "practice-promo.njk" %}
 <section class="cp-intro" aria-labelledby="what">
 <h2 id="what">What {{ t.code }}-style practice covers</h2>
 <p>{{ t.what }}</p>
