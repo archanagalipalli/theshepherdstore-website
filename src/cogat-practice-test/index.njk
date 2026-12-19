@@ -5,6 +5,7 @@ title: 'Free CogAT Practice Questions, Kindergarten to Grade 8 | Cognita Kids'
 description: 'Free CogAT-style practice for Kindergarten and Grades 1 to 8: 60 original questions per grade across nine question types. Untimed, with explanations. No email, login or payment.'
 permalink: /cogat-practice-test/
 canonical: 'https://theshepherdstore.com/cogat-practice-test/'
+shareImage: '/assets/share/hub-cogat.png'
 ---
 {% set early = cogatSets[0] %}{% set later = cogatSets[3] %}
 <link rel="stylesheet" href="/assets/practice/practice.css">
@@ -45,15 +46,7 @@ canonical: 'https://theshepherdstore.com/cogat-practice-test/'
 </ul>
 </section>
 
-<section class="cp-faq" aria-labelledby="faq">
-<h2 id="faq">Questions parents ask</h2>
-<details open><summary>Is this the real CogAT?</summary><p>No. These are original practice questions written in the style of CogAT. Practice scores do not predict official CogAT scores.</p></details>
-<details open><summary>Does my child need an account or an app?</summary><p>No. There is no login, email sign-up or payment, and nothing to install. The same free sample is also in the Cognita Kids iOS app.</p></details>
-<details open><summary>Who reads the questions?</summary><p>For Kindergarten, Grade 1 and Grade 2, an adult reads the directions and questions aloud. For Grades 3 to 8, a child can read the questions, and a parent can use the Read aloud button if the device supports it.</p></details>
-<details open><summary>Is it timed?</summary><p>No. Take as long as you need, and use the review list to go back to any question.</p></details>
-<details open><summary>Is my child's data stored?</summary><p>No. Answers stay in the page while it is open. We do not use cookies or stored data for the practice, and closing the page clears everything.</p></details>
-<details open><summary>Can I get more practice?</summary><p>Yes. The <a href="https://apps.apple.com/app/id6838017651" target="_blank" rel="noopener">Cognita Kids app</a> and the <a href="https://www.etsy.com/shop/CognitaKids" target="_blank" rel="noopener">Cognita Kids Etsy shop</a> have more.</p></details>
-</section>
+{% include "practice-faq.njk" %}
 
 <section class="cp-notes" aria-label="Notices">
 <p>CogAT® is a registered trademark of Riverside Assessments, LLC. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC or Riverside Insights. All questions are original.</p>

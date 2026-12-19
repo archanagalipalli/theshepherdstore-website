@@ -36,14 +36,7 @@
 </ul>
 </section>
 
-<section class="cp-faq" aria-labelledby="faq">
-<h2 id="faq">Questions parents ask</h2>
-<details open><summary>Is this the real {{ t.code }}?</summary><p>No. These are original practice questions written in the style of the {{ t.code }}. Practice scores do not predict official {{ t.code }} scores.</p></details>
-<details open><summary>Does my child need an account?</summary><p>No. There is no login, email sign-up or payment, and nothing to install.</p></details>
-<details open><summary>Who reads the questions?</summary><p>For Kindergarten, Grade 1 and Grade 2, an adult reads the directions and questions aloud. For older grades, a child can read the questions, and a parent can use the Read aloud button if the device supports it.</p></details>
-<details open><summary>Is it timed?</summary><p>No. Take as long as you need, and use the review list to go back to any question.</p></details>
-<details open><summary>Is my child's data stored?</summary><p>No. Answers stay in the page while it is open. We do not use cookies or stored data for the practice, and closing the page clears everything.</p></details>
-</section>
+{% include "practice-faq.njk" %}
 
 <section class="cp-notes" aria-label="Notices">
 <p>{{ t.trademark }}</p>

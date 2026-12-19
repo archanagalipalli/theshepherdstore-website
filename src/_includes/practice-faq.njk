@@ -1,0 +1,5 @@
+{% set faqItems = page.url | faqFor(cogatSets, nnatSets, olsatSets) %}{% if faqItems %}<section class="cp-faq" aria-labelledby="faq">
+<h2 id="faq">Questions parents ask</h2>
+{% for f in faqItems %}<details open><summary>{{ f.q }}</summary><p>{{ f.a | safe }}</p></details>
+{% endfor %}</section>
+{% endif %}

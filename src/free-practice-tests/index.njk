@@ -5,6 +5,7 @@ title: 'Free Practice Tests for Kids | Cognita Kids'
 description: 'Free practice tests from Cognita Kids. CogAT-style, NNAT-style and OLSAT-style practice for Kindergarten to Grade 8 is available now.'
 permalink: /free-practice-tests/
 canonical: 'https://theshepherdstore.com/free-practice-tests/'
+shareImage: '/assets/share/hub-free-practice-tests.png'
 ---
 <link rel="stylesheet" href="/assets/practice/practice.css">
 <main class="cp" id="main">
@@ -44,6 +45,8 @@ canonical: 'https://theshepherdstore.com/free-practice-tests/'
 {% for g in olsatSets %}<li><a href="{{ g.url }}">{{ g.label }}</a></li>
 {% endfor %}</ul>
 </section>
+
+{% include "practice-faq.njk" %}
 
 <section class="cp-notes" aria-label="Notices">
 <p>CogAT® is a registered trademark of Riverside Assessments, LLC. NNAT® and Naglieri Nonverbal Ability Test® are registered trademarks of NCS Pearson, Inc. or its affiliates. OLSAT® and Otis-Lennon School Ability Test® are registered trademarks of Pearson Education, Inc. or its affiliates. Cognita Kids is a brand of The Shepherd Store LLC and is not affiliated with, sponsored by, or endorsed by Riverside Assessments, LLC, Riverside Insights or Pearson. All questions are original.</p>

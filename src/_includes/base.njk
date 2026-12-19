@@ -7,7 +7,23 @@
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
 {% if canonical %}<link rel="canonical" href="{{ canonical }}">
+{% endif %}{% set b = brands[brand or "company"] %}{% set share = shareImage | shareMeta(brand, title) %}<meta property="og:site_name" content="{{ b.name }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ ogTitle or (title | replace(' | Cognita Kids', '')) }}">
+<meta property="og:description" content="{{ description }}">
+{% if canonical %}<meta property="og:url" content="{{ canonical }}">
+{% endif %}{% if share %}<meta property="og:image" content="{{ share.url }}">
+<meta property="og:image:width" content="{{ share.width }}">
+<meta property="og:image:height" content="{{ share.height }}">
+<meta property="og:image:alt" content="{{ share.alt }}">
+{% endif %}<meta name="twitter:card" content="{{ 'summary_large_image' if share else 'summary' }}">
+<meta name="twitter:title" content="{{ ogTitle or (title | replace(' | Cognita Kids', '')) }}">
+<meta name="twitter:description" content="{{ description }}">
+{% if share %}<meta name="twitter:image" content="{{ share.url }}">
+<meta name="twitter:image:alt" content="{{ share.alt }}">
 {% endif %}{% if jsonld %}<script type="application/ld+json">{{ jsonld | dump | safe }}</script>
+{% endif %}{% set crumbs = page.url | breadcrumbLd(cogatSets, nnatSets, olsatSets) %}{% if crumbs %}<script type="application/ld+json">{{ crumbs | dump | safe }}</script>
+{% endif %}{% set faqs = page.url | faqFor(cogatSets, nnatSets, olsatSets) | faqLd %}{% if faqs %}<script type="application/ld+json">{{ faqs | dump | safe }}</script>
 {% endif %}{% if redirect %}<meta http-equiv="refresh" content="0; url={{ redirect }}">{% endif %}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
@@ -19,7 +35,7 @@
 
 <header style="border-bottom: 1px solid #E3E8F0">
 <div style="max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
-{% set b = brands[brand or "company"] %}<a href="{{ b.home }}" style="font-family: Nunito, sans-serif; font-weight: 800; font-size: 26px; text-decoration: none; color: #14213D; display: flex; align-items: center; gap: 10px">
+<a href="{{ b.home }}" style="font-family: Nunito, sans-serif; font-weight: 800; font-size: 26px; text-decoration: none; color: #14213D; display: flex; align-items: center; gap: 10px">
 {{ b.logo | safe }}
 {{ b.name }}
 </a>
